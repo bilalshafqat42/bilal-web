@@ -124,5 +124,22 @@ export const caseStudyDepth: Record<string, DepthBlock[]> = {
         "Both captures are on this page in full. The mobile one is shown in a phone frame rather than cropped to a landscape box, because a 367 by 5,317 pixel capture cropped to 16:9 shows only a top strip that looks like any desktop page and tells you nothing about the work.",
       ],
     },
+    // Added 2026-11-30 (audit: page was 708 words). Every fact below is read
+    // off the delivered capture: the size bands, the low-rise description,
+    // the terracotta detailing, the Q4 2025 completion line and the map.
+    {
+      heading: "Two buyers inside one unit mix",
+      paragraphs: [
+        "The headline range, 428 to 1,209 square feet, hides a gap. The studios run from 428 to 536 square feet and the one-bedroom apartments from 811 to 1,209. Nothing sits in between, so the page is really speaking to two different people: an investor buying the smallest unit for rental yield, and an owner-occupier who wants a proper bedroom in a quieter building.",
+        "The property features section therefore states both size bands separately rather than quoting one range. A single range would tell the investor the studios might be larger than they are, and tell the one-bedroom buyer nothing useful at all. The estimated completion date sits directly under the gallery, where a buyer checking the timeline finds it without scrolling back up.",
+      ],
+    },
+    {
+      heading: "Selling a low-rise building in a high-rise district",
+      paragraphs: [
+        "Jumeirah Village Triangle is surrounded by towers, and Cavendish Square is low-rise. The page turns that into the pitch rather than apologising for it: understated design, terracotta detailing, a rooftop garden and an outdoor cinema that only work because the building is small enough for residents to share them.",
+        "The location section uses a custom map instead of an embedded one. It marks the site against Dubai Marina, Palm Jumeirah, Mall of the Emirates, Downtown Dubai and the airport, the comparison a buyer in Jumeirah Village Triangle is actually making, and shows the developer's other launches on the same map so the portfolio reads as one family.",
+      ],
+    },
   ],
 };
