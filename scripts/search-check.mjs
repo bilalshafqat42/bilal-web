@@ -143,7 +143,11 @@ const MUST_NOT_FIND = [
   // to "consumer brand" rather than relaxing the fixture.
   "best restaurants",
   "football scores",
-  "hotel booking",
+  // Was "hotel booking" until 2026-11-30. The Homemaid sub-page "Booking and
+  // payments system" made "booking" a real topic on the site, so unlike
+  // "cheap" it cannot be reworded away. The fixture now tests the same idea
+  // (travel) without the site's own word.
+  "hotel reviews",
 ];
 
 const index = buildIndex();
