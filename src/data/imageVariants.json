@@ -136,6 +136,45 @@
    1800
   ]
  },
+ "/portfolio/4direction/4direction-card.avif": {
+  "w": 1600,
+  "v": "d2c27674",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600
+  ]
+ },
+ "/portfolio/4direction/4direction-haven-views-hero.avif": {
+  "w": 1600,
+  "v": "a8fd68f7",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600
+  ]
+ },
+ "/portfolio/4direction/4direction-website.avif": {
+  "w": 1440,
+  "v": "32412301",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1440
+  ]
+ },
  "/portfolio/aks-chemicals/aks-chemicals-card.avif": {
   "w": 1600,
   "v": "3e7b722b",

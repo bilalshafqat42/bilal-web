@@ -32,7 +32,10 @@ type PublishedCaseStudy = {
 };
 
 export const PUBLISHED_CASE_STUDIES: readonly PublishedCaseStudy[] = [
-  // Single-page, as Texdale. Published 2026-11-06. First because it sits
+  // Single-page, as Texdale. Published 2026-11-30 (2024 work). First because
+  // it sits first in caseStudies.ts.
+  { client: "4direction-developments", mobileApp: false, projects: [] },
+  // Single-page, as Texdale. Published 2026-11-06. Was first because it sits
   // first in caseStudies.ts, and the build checks the order matches.
   {
     client: "aks-chemicals",

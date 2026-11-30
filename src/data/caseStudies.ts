@@ -1081,63 +1081,163 @@ export const clients: Client[] = [
     keywords: [],
   },
   {
-    // Added 2026-10-19 (roadmap 415). A Dubai developer whose website Bilal
-    // develops as a freelancer. Unlike the three drafts above, the copy here is
-    // written from what the live site shows (WordPress with Elementor, the
-    // DLRC and Majan community pages, construction updates, media centre,
-    // channel partner and register-interest form) and the capture is real,
-    // taken from https://4direction.ae on 2026-10-19. Still a draft because
-    // three things are Bilal's to confirm: what he built versus maintains,
-    // the dates, and the client's permission to show the work.
+    // Rewritten 2026-11-30 from Bilal's own 2024 captures of the homepage and
+    // the Haven Views project page. Bilal confirmed on 2026-11-30 that he
+    // designed and built the site from scratch in 2024 (WordPress with
+    // Elementor, as the live site showed on 2026-10-19) and ran their SEO and
+    // content, Google Ads (no Meta ads, corrected 2026-11-30) and social
+    // media, plus UI/UX design. The company has since
+    // moved to a new Odoo website that is not his work, so there is no siteUrl
+    // and the page describes the 2024 site in the past tense.
+    //
+    // Deliberately absent: the company's headline figures (theirs to state),
+    // the leadership photographs on their About page, any campaign figure or
+    // result, and prices.
     slug: "4direction-developments",
     name: "4Direction Developments",
     industry: "Real Estate & Property",
-    draft: true,
-    title: "4Direction Developments: Property Developer Website in Dubai",
+    ogImage: "/portfolio/4direction/og-4direction.jpg",
+    ogImageAlt: "The 4Direction Developments homepage hero from 2024: We Deliver the Exceptional, over a render of apartment balconies looking onto parkland",
+    title: "4Direction: Real Estate Website and Marketing in Dubai",
     description:
-      "WordPress website development for 4Direction Developments, a Dubai property developer: project and community pages, construction updates and lead capture.",
-    headline: "The website behind a Dubai developer's projects and enquiries",
+      "A website built from scratch for 4Direction Developments, a Dubai property developer, plus UI/UX design, SEO, content, Google Ads and social media.",
+    headline: "A developer website, SEO and campaigns for a Dubai property developer",
     intro:
-      "4Direction Developments is a property developer building residential projects in Dubailand Residence Complex and Majan, with investments across the UAE, Saudi Arabia and Russia. I develop their website as a freelancer. TBC: since when, and whether the build was from scratch.",
+      "4Direction Developments is a Dubai property developer that began as a brokerage in 2006, with projects such as Haven Views in Dubailand and Barari Gardens in Majan. In 2024 I designed and built their website from a blank page and ran their SEO and content, Google Ads and social media as a freelancer, so one person carried the brand from the first search to the enquiry form.",
     facts: [
       { label: "Client", value: "4Direction Developments" },
-      { label: "Sector", value: "Residential real estate" },
-      { label: "Market", value: "Dubai" },
-      { label: "Scope", value: "Website development" },
+      { label: "Sector", value: "Residential property developer" },
+      { label: "Market", value: "Dubai, UAE" },
+      { label: "Year", value: "2024" },
+      { label: "Role", value: "UI/UX, website, SEO and Google Ads" },
     ],
     scopeIntro:
-      "A developer's website has two jobs: show buyers and brokers every project clearly, and turn that interest into an enquiry the sales team can follow up. The site is structured around both.",
+      "A developer's website has two jobs: show buyers, investors and brokers every project clearly, and turn that interest into an enquiry the sales team can act on. Everything else, from search to social media, was there to feed those two jobs.",
     scope: [
       {
-        heading: "Project and community pages",
-        body: "A page for each project and for the DLRC and Majan communities, so buyers and brokers can compare unit types and locations without asking the sales team first.",
+        heading: "UI/UX design",
+        body: "A dark green and gold design for the homepage, with large renders, short statements and an enquiry button never far away. The project pages switch to a lighter, editorial layout, so each development reads as its own product within the same brand.",
       },
       {
-        heading: "Construction updates and media centre",
-        body: "Construction progress and company news in one place, filtered by topic, so off-plan buyers can follow their project and the developer has fresh content to share.",
+        heading: "WordPress build from scratch",
+        body: "Built on WordPress with Elementor, so the team could add a project, post a construction update or publish news without waiting for a developer.",
+      },
+      {
+        heading: "Project pages",
+        body: "A page for each development, starting with Haven Views in Dubailand: a hero slider, the location story, interiors and amenities, the latest developments and a register-interest form at the end.",
       },
       {
         heading: "Lead capture",
-        body: "A register-your-interest form on the homepage that asks whether the visitor is a broker, investor or end user and which unit size they want, plus a separate channel partner page for agents.",
+        body: "A register-your-interest form that asks whether the visitor is a broker, an investor or an end user, and which unit type they want, from studio to three bedrooms, so the sales team knew who they were calling before they called. A separate Become Agent route in the main menu gave brokers their own way in.",
       },
       {
-        heading: "WordPress and Elementor",
-        body: "Built on WordPress with Elementor, so the team can add a project or post an update without a developer.",
+        heading: "SEO and content",
+        body: "Search titles and descriptions for every page, and a News and Blogs section with articles on why Dubai is a prime investment destination, investing in Dubailand and the company's story since 2006, written around what investors search for.",
+      },
+      {
+        heading: "Google Ads campaigns",
+        body: "Google Ads search campaigns for the developments, sending people to the project pages and the register-interest form rather than to the homepage.",
+      },
+      {
+        heading: "Social media and creatives",
+        body: "Social media posts and creatives in the same green and gold identity as the website, so the brand looked the same wherever a buyer or broker met it.",
       },
     ],
+    services: [
+      "ui-ux-design",
+      "website-app-development",
+      "digital-marketing",
+      "google-ads",
+    ],
     website: {
-      heading: "The website",
-      body: "The homepage as it stands today. Scroll inside the frame to view the complete page.",
+      heading: "The website, 2024",
+      body: "The homepage as I designed and built it in 2024: the hero, who 4Direction are, the projects, why invest in Dubai, media and news, and the register-interest form. The company has since moved to a new website, so this capture is the record of the work.",
       capture: {
         src: "/portfolio/4direction/4direction-website.avif",
         width: 1440,
-        height: 6977,
-        alt: "Full-page view of the 4Direction Developments homepage: hero with apartments ready in six months, company figures, projects, media and the register-interest form",
-        label: "4Direction Developments, homepage",
+        height: 5535,
+        alt: "Full-page view of the 4Direction Developments homepage from 2024: the We Deliver the Exceptional hero, who we are, global footprint, the Haven Views and Barari Gardens projects, why invest in Dubai, media and news, and the register-interest form",
+        label: "4Direction Developments, homepage (2024)",
       },
+      cardImage: { src: "/portfolio/4direction/4direction-card.avif", width: 1600, height: 1000 },
     },
+    showcase: [
+      {
+        at: "scope",
+        kind: "screens",
+        eyebrow: "Project pages",
+        heading: "A page for every development, starting with Haven Views",
+        body: "Each project page tells one development's story in order: the render and the promise, the location, the interiors, the lifestyle, then the form. A buyer who arrives from an ad never has to go looking for the next step.",
+        desktop: {
+          src: "/portfolio/4direction/4direction-haven-views-hero.avif",
+          width: 1600,
+          height: 1000,
+          alt: "The Haven Views project page on a desktop: Elevating the future of Dubailand living, Haven Views, over a render of the building, with an Inquire Now button",
+          label: "Haven Views, Dubailand",
+        },
+        points: [
+          { title: "Its own look", body: "A lighter, editorial layout, distinct from the green homepage, so each development feels like its own launch." },
+          { title: "Location first", body: "Where the project is and why it matters, before the interiors and amenities." },
+          { title: "One next step", body: "Inquire Now in the hero and a full register-interest form at the end." },
+          { title: "Fresh content", body: "News and blog articles on the same page, so the project page kept changing." },
+        ],
+      },
+    ],
+    depth: [
+      {
+        heading: "An enquiry form that sorts the lead before the call",
+        paragraphs: [
+          "A developer gets three very different people through the same form: brokers looking for stock to sell, investors comparing returns, and families looking for a home. Asking which one they are, and which unit size they want, takes two clicks and tells the sales team how to open the conversation.",
+          "The same form sits at the end of the homepage and every project page, so it does not matter where a buyer lands from an ad or a search. The next step is always the same, and always in the same place.",
+        ],
+      },
+      {
+        heading: "One person from the first search to the form",
+        paragraphs: [
+          "The website, the search work, the ads and the social media were planned and run by one person. I work as a [digital marketing freelancer in Dubai](/), so the client dealt with the person doing the work, and the message a buyer saw in an ad was the same one they found on the page.",
+          "There are no performance figures on this page. The results belong to 4Direction Developments, and none are published without their agreement.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What did Bilal Shafqat do for 4Direction Developments?",
+        answer:
+          "In 2024 he designed and built their website from scratch on WordPress, including the homepage, project pages and the register-interest form, and ran their SEO and content, Google Ads, and social media.",
+      },
+      {
+        question: "Is this the current 4Direction website?",
+        answer:
+          "No. The captures on this page show the website as it was designed and built in 2024. The company has since moved to a new website, which is not part of this work.",
+      },
+      {
+        question: "Why was the website built on WordPress?",
+        answer:
+          "So the marketing team could add projects, post construction updates and publish news themselves with Elementor, without waiting for a developer each time.",
+      },
+      {
+        question: "What does the register-interest form ask?",
+        answer:
+          "Name, phone, email and a message, whether the visitor is a broker, an investor or an end user, and which unit type they are interested in, from studio to three bedrooms.",
+      },
+      {
+        question: "Are there results or figures for this work?",
+        answer:
+          "Not on this page. The results belong to 4Direction Developments and are not published without their agreement. The website captures are shown in full.",
+      },
+    ],
+    ctaLead: "Launching a development and need the website and campaigns behind it?",
     projects: [],
-    keywords: [],
+    keywords: [
+      "real estate developer website Dubai",
+      "property developer website design",
+      "WordPress website development Dubai",
+      "real estate SEO Dubai",
+      "Google Ads for real estate Dubai",
+      "real estate social media Dubai",
+      "digital marketing case study Dubai",
+      "4Direction Developments",
+    ],
   },
   {
     // Published 2026-11-06. Bilal designed and built the new site himself (his
