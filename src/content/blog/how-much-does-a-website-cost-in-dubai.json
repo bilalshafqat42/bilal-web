@@ -2,9 +2,9 @@
   "slug": "how-much-does-a-website-cost-in-dubai",
   "title": "How Much Does a Website Cost in Dubai? An Honest Breakdown",
   "metaTitle": "How Much Does a Website Cost in Dubai? (2026)",
-  "description": "How much does a website cost in Dubai in 2026? What moves the price and what the quote leaves out, from a digital marketer who builds sites.",
+  "description": "How much does a website cost in Dubai in 2026? Website design and development costs, what moves the price and what the quote leaves out.",
   "published": "2026-10-01",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-30",
   "tags": [
     "Dubai",
     "Web Development",
@@ -178,6 +178,26 @@
     },
     {
       "t": "h2",
+      "v": "Website design cost in Dubai vs website development cost"
+    },
+    {
+      "t": "p",
+      "v": "Website design cost in Dubai and website development cost in Dubai are often quoted as two separate lines, and the words get used loosely. Website design cost covers how the site looks and works for a visitor: the page layouts, the user journey, the mobile version and the visual style, usually delivered as designs you approve before anything is built. Website development cost covers turning that design into a working site: the build, the content management system, forms, integrations, speed, hosting setup and testing."
+    },
+    {
+      "t": "list",
+      "v": [
+        "Design-led projects, such as a brand site with few features, spend most of the budget on layouts, imagery and copy.",
+        "Development-led projects, such as bookings, payments, customer accounts, an Arabic version or a CRM connection, spend most of it on the build and the testing.",
+        "Templates buy both ready-made, which is why they are cheap and why they look like other sites."
+      ]
+    },
+    {
+      "t": "p",
+      "v": "When you compare quotes, ask each provider to show the website design cost and the website development cost on separate lines. If one quote has a large design line and a thin development line, check that the features you need are actually included, and the reverse. A quote that will not split them is harder to compare. What each half involves is set out on the [[web design|/services/web-design]] and [[website development|/services/website-app-development]] pages."
+    },
+    {
+      "t": "h2",
       "v": "What the quote usually leaves out"
     },
     {
@@ -298,8 +318,8 @@
     },
     {
       "t": "p",
-      "v": "Last updated 24 November 2026. AED figures are general market guidance, not a quote and not a market survey."
+      "v": "Last updated 30 November 2026. AED figures are general market guidance, not a quote and not a market survey."
     }
   ],
-  "words": 1572
+  "words": 1790
 }
