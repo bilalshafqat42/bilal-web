@@ -147,7 +147,7 @@ const MUST_NOT_FIND = [
   // payments system" made "booking" a real topic on the site, so unlike
   // "cheap" it cannot be reworded away. The fixture now tests the same idea
   // (travel) without the site's own word.
-  "hotel reviews",
+  "hotel reservations",
 ];
 
 const index = buildIndex();
