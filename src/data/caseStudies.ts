@@ -1085,7 +1085,8 @@ export const clients: Client[] = [
     // the Haven Views project page. Bilal confirmed on 2026-11-30 that he
     // designed and built the site from scratch in 2024 (WordPress with
     // Elementor, as the live site showed on 2026-10-19) and ran their SEO and
-    // content, Google and Meta ads, and social media. The company has since
+    // content, Google Ads (no Meta ads, corrected 2026-11-30) and social
+    // media, plus UI/UX design. The company has since
     // moved to a new Odoo website that is not his work, so there is no siteUrl
     // and the page describes the 2024 site in the past tense.
     //
@@ -1099,22 +1100,22 @@ export const clients: Client[] = [
     ogImageAlt: "The 4Direction Developments homepage hero from 2024: We Deliver the Exceptional, over a render of apartment balconies looking onto parkland",
     title: "4Direction: Real Estate Website and Marketing in Dubai",
     description:
-      "A website built from scratch for 4Direction Developments, a Dubai property developer, plus SEO, content, Google and Meta ads and social media.",
+      "A website built from scratch for 4Direction Developments, a Dubai property developer, plus UI/UX design, SEO, content, Google Ads and social media.",
     headline: "A developer website, SEO and campaigns for a Dubai property developer",
     intro:
-      "4Direction Developments is a Dubai property developer that began as a brokerage in 2006, with projects such as Haven Views in Dubailand and Barari Gardens in Majan. In 2024 I designed and built their website from a blank page and ran their SEO and content, Google and Meta ads and social media as a freelancer, so one person carried the brand from the first search to the enquiry form.",
+      "4Direction Developments is a Dubai property developer that began as a brokerage in 2006, with projects such as Haven Views in Dubailand and Barari Gardens in Majan. In 2024 I designed and built their website from a blank page and ran their SEO and content, Google Ads and social media as a freelancer, so one person carried the brand from the first search to the enquiry form.",
     facts: [
       { label: "Client", value: "4Direction Developments" },
       { label: "Sector", value: "Residential property developer" },
       { label: "Market", value: "Dubai, UAE" },
       { label: "Year", value: "2024" },
-      { label: "Role", value: "Website, SEO, ads and social, end to end" },
+      { label: "Role", value: "UI/UX, website, SEO and Google Ads" },
     ],
     scopeIntro:
       "A developer's website has two jobs: show buyers, investors and brokers every project clearly, and turn that interest into an enquiry the sales team can act on. Everything else, from search to social media, was there to feed those two jobs.",
     scope: [
       {
-        heading: "Website design",
+        heading: "UI/UX design",
         body: "A dark green and gold design for the homepage, with large renders, short statements and an enquiry button never far away. The project pages switch to a lighter, editorial layout, so each development reads as its own product within the same brand.",
       },
       {
@@ -1134,8 +1135,8 @@ export const clients: Client[] = [
         body: "Search titles and descriptions for every page, and a News and Blogs section with articles on why Dubai is a prime investment destination, investing in Dubailand and the company's story since 2006, written around what investors search for.",
       },
       {
-        heading: "Google Ads and Meta campaigns",
-        body: "Google Ads and Meta campaigns on Facebook and Instagram for the developments, sending people to the project pages and the register-interest form rather than to the homepage.",
+        heading: "Google Ads campaigns",
+        body: "Google Ads search campaigns for the developments, sending people to the project pages and the register-interest form rather than to the homepage.",
       },
       {
         heading: "Social media and creatives",
@@ -1143,13 +1144,10 @@ export const clients: Client[] = [
       },
     ],
     services: [
+      "ui-ux-design",
+      "website-app-development",
       "digital-marketing",
-      "seo",
       "google-ads",
-      "facebook-ads",
-      "social-media-marketing",
-      "web-design",
-      "wordpress-development",
     ],
     website: {
       heading: "The website, 2024",
@@ -1205,7 +1203,7 @@ export const clients: Client[] = [
       {
         question: "What did Bilal Shafqat do for 4Direction Developments?",
         answer:
-          "In 2024 he designed and built their website from scratch on WordPress, including the homepage, project pages and the register-interest form, and ran their SEO and content, Google and Meta ads, and social media.",
+          "In 2024 he designed and built their website from scratch on WordPress, including the homepage, project pages and the register-interest form, and ran their SEO and content, Google Ads, and social media.",
       },
       {
         question: "Is this the current 4Direction website?",
@@ -1235,7 +1233,7 @@ export const clients: Client[] = [
       "property developer website design",
       "WordPress website development Dubai",
       "real estate SEO Dubai",
-      "Google Ads and Meta ads for real estate",
+      "Google Ads for real estate Dubai",
       "real estate social media Dubai",
       "digital marketing case study Dubai",
       "4Direction Developments",
