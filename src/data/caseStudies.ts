@@ -1100,7 +1100,7 @@ export const clients: Client[] = [
     ogImageAlt: "The 4Direction Developments homepage hero from 2024: We Deliver the Exceptional, over a render of apartment balconies looking onto parkland",
     title: "4Direction: Real Estate Website and Marketing in Dubai",
     description:
-      "A website built from scratch for 4Direction Developments, a Dubai property developer, plus UI/UX design, SEO, content, Google Ads and social media.",
+      "UI/UX and a website built from scratch for 4Direction Developments, a Dubai property developer, plus SEO, Google Ads and social media.",
     headline: "A developer website, SEO and campaigns for a Dubai property developer",
     intro:
       "4Direction Developments is a Dubai property developer that began as a brokerage in 2006, with projects such as Haven Views in Dubailand and Barari Gardens in Majan. In 2024 I designed and built their website from a blank page and ran their SEO and content, Google Ads and social media as a freelancer, so one person carried the brand from the first search to the enquiry form.",
