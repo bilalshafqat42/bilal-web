@@ -11,7 +11,7 @@ their logos were not cleared (roadmap 416).
 The paths mirror `public/`. To publish one, `git mv` it back to the same path
 under `public/`, run `npm run image-variants`, and commit what it writes.
 
-- `portfolio/4direction/`: 4Direction Developments draft case study
+- `portfolio/4direction/4direction-website.avif`: an October 2026 capture of a later 4Direction site, kept for reference. The published case study (2026-11-30) uses Bilal's own 2024 captures in public/portfolio/4direction/
 - `portfolio/aks-chemicals/`: AKS Chemicals draft case study
 - `portfolio/refine/logo/`, `portfolio/tomorrow/logo/`: client logo row
   entries with `cleared: false` (src/components/portfolio/ClientLogoRow.tsx)
