@@ -53,7 +53,10 @@ export const TRACKED = [
   // /how-to-choose-a-mobile-app-developer-in-dubai (roadmap 414), not the
   // mobile hub, which keeps "mobile app development dubai".
   ["/services/ios-app-development", "ios developer dubai"],
-  ["/services/android-app-development", "android developer dubai"],
+  // Retargeted to "android app development in dubai" (commit e532b80):
+  // Search Console gave the page ~484 impressions across Android queries,
+  // led by that phrase, while the mobile hub had 1. Tracker followed late.
+  ["/services/android-app-development", "android app development dubai"],
   ["/services/app-backend-development", "app back end development dubai"],
   ["/services/crm-marketing-automation", "crm consultant dubai"],
   ["/services/crm-integration", "crm integration dubai"],
