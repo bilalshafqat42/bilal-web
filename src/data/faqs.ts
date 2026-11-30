@@ -38,6 +38,50 @@ export const faqGroups: FaqGroup[] = [
       },
     ],
   },
+  // Added 2026-11-30. The questions people put to a chatbot before hiring
+  // ("how much", "what do you do", "can you do X in Dubai"). Prices stay off
+  // the site on purpose: every quote is custom, sent by Bilal himself.
+  {
+    id: "services-and-quotes",
+    title: "Services, costs and quotes",
+    items: [
+      {
+        question: "What does a freelance digital marketer in Dubai actually do for you?",
+        answer:
+          "Plans and runs the marketing that brings in enquiries, and fixes what stops them turning into customers. With me that covers SEO, Google Ads, Meta and LinkedIn ads, social media, email and WhatsApp marketing, plus the website, landing pages, tracking and CRM behind them. You can hire one piece or the whole chain.",
+      },
+      {
+        question: "How much does a freelance digital marketer in Dubai cost?",
+        answer:
+          "It depends on the scope, so there is no price list. A landing page, a monthly ads retainer and a CRM build are different jobs. You get a free call first, then a fixed price in writing before any work starts, sized to your goal and your budget. Quotes exclude ad spend, which goes to Google or Meta separately.",
+      },
+      {
+        question: "How do I get a quote?",
+        answer:
+          "Message me on WhatsApp or use the contact form with three things: what you want to achieve, any deadline, and links to what already exists (website, ad accounts, social profiles). I reply with questions or a time for a call, and the written quote follows that conversation.",
+      },
+      {
+        question: "Can you run WhatsApp marketing campaigns in the UAE?",
+        answer:
+          "Yes, on the official WhatsApp Business Platform through Meta, not bulk-sending tools that get numbers banned. That means approved message templates, a contact list people agreed to, an opt-out in every message, and replies routed to a shared inbox so nobody is left waiting.",
+      },
+      {
+        question: "Do you build websites and apps as well as marketing?",
+        answer:
+          "Yes. Websites in Next.js, WordPress, Wix, Squarespace and Strapi, and mobile apps for iOS and Android, including React Native. Building the site and running the marketing together means tracking is set up correctly from day one rather than added after launch.",
+      },
+      {
+        question: "Can you set up a CRM for a Dubai real estate company?",
+        answer:
+          "Yes. I set up and connect CRMs such as Zoho, HubSpot and Salesforce, and build custom ones when an off-the-shelf tool does not fit. For property developers that usually means leads from ads and the website landing in the CRM automatically, assigned to an agent, with live unit availability where the sales team needs it.",
+      },
+      {
+        question: "How soon will I see results?",
+        answer:
+          "Paid ads produce enquiries within the first weeks once tracking is in place, and the first month is mostly learning what works. SEO is slower: new pages usually take a few months to settle in Google. Anyone promising page one in a week is selling something else.",
+      },
+    ],
+  },
   {
     id: "location-and-hours",
     title: "Location, hours and timezones",
@@ -81,7 +125,7 @@ export const faqGroups: FaqGroup[] = [
       {
         question: "Do you work with any particular industry?",
         answer:
-          "No. The published case studies cover three sectors, a UK and Dubai property developer, a UK textile chemicals manufacturer and a Dubai recruitment agency, and the services are industry-neutral. A Google Ads campaign or a Next.js build is judged on execution, not sector.",
+          "No. The published case studies cover property development in the UK and Dubai, textile chemicals, recruitment, home services and events in the UAE, and the services are industry-neutral. A Google Ads campaign or a Next.js build is judged on execution, not sector.",
       },
       {
         question: "Do you rebuild everything, or improve what we have?",
