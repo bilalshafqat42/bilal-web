@@ -4756,13 +4756,35 @@ export const clients: Client[] = [
               }
             ]
           },
+          // Added 2026-12-01 (audit: page was 653 words). Every claim below is
+          // read from the Homemaid source: the area page template, the
+          // language alternates in src/i18n/metadata.js and the parameters
+          // the /book page accepts.
           {
             type: "text",
-            eyebrow: "03 Results",
+            eyebrow: "03 Local SEO",
+            heading: "Twenty-three area pages that are more than a name swap",
+            paragraphs: [
+              "Area pages fail when they are one template with the district name changed, because Google sees through it and so do the people reading. Each Homemaid area page has its own introduction, a cleaning tip and the types of homes found there, written for that district and editable by the Homemaid team in their own admin panel, so the pages can be kept current without a developer.",
+              "Every area page links to the six closest areas Homemaid covers, worked out from the map rather than picked by hand. That gives a visitor a way to the right page if they live on the edge of a district, and gives Google a clear picture of which parts of Dubai the business serves. Each page also carries its own Service structured data naming the area served.",
+              "The Arabic site is a second set of pages, not a translation layer. Each page tells Google about its English and Arabic versions, so an Arabic search can return the Arabic page directly."
+            ]
+          },
+          {
+            type: "text",
+            eyebrow: "04 Landing links",
+            heading: "Links that carry the choice into the booking",
+            paragraphs: [
+              "The booking page reads the service, the area, the home size and the package from the link that opened it. So an ad, an area page or a social post can send someone straight into a booking with their choice already made, rather than to a home page where they have to start again. Every extra tap between an ad and a booking is a place to lose someone who was ready to pay."
+            ]
+          },
+          {
+            type: "text",
+            eyebrow: "05 Results",
             heading: "Why there are no figures on this page",
             paragraphs: [
               "The campaign results belong to Homemaid and are not published without their agreement. What is shown here is the set-up: how the campaigns are structured, where they land and the creative that runs on them.",
-              "Because the website, the booking system and the campaigns were built by the same person, every ad can be traced to a booking. That is the part most small businesses are missing when they ask whether their marketing is working."
+              "Because the website, the booking system and the campaigns were built by the same person, each ad points at a link that already knows the service and the area. That is the part most small businesses are missing when they ask whether their marketing is working."
             ]
           }
         ],
