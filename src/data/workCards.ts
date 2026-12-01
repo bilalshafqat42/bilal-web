@@ -37,6 +37,21 @@ export type WorkCard = {
 };
 
 export const workCards: Record<string, WorkCard> = {
+  // Added 2026-12-01. Replaced AKS Chemicals on the homepage showcase: a Dubai
+  // developer backs the Dubai positioning better than a Pakistan client.
+  "4direction-developments": {
+    slug: "4direction-developments",
+    title: "4Direction Developments",
+    href: "/portfolio/4direction-developments",
+    summary: "UI/UX and a website built from scratch for a Dubai property developer, plus SEO, Google Ads and social media.",
+    image: {
+      src: "/portfolio/4direction/4direction-card.avif",
+      width: 1600,
+      height: 1000,
+      alt: "The 4Direction Developments website hero: We Deliver the Exceptional, beside a lit apartment building at dusk",
+      focus: "left",
+    },
+  },
   homemaid: {
     slug: "homemaid",
     title: "Homemaid",

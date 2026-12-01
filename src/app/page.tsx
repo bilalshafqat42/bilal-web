@@ -91,7 +91,7 @@ export default function Home() {
           id="work-carousel"
           eyebrow="Selected work"
           heading="Real briefs, real launches. A closer look at five of them."
-          cards={cardsFor(["aks-chemicals", "texdale", "homemaid", "nextgen-hr", "leos-developments"])}
+          cards={cardsFor(["4direction-developments", "texdale", "homemaid", "nextgen-hr", "leos-developments"])}
           cta={{ href: "/portfolio", label: `See all ${caseStudyCount()} case studies` }}
         />
         <Results />
