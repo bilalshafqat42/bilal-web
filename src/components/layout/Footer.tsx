@@ -116,9 +116,12 @@ export default function Footer() {
             />
             <p className="mt-5 text-sm leading-relaxed text-muted">
               Bilal Shafqat is a{" "}
-              {/* `py-1` grows the inline link's tap area without changing the
+              {/* Points at the vs-agency article since 2026-12-03: Google ranks
+                  that article, not the homepage, for this phrase, so every
+                  keyword link on the site now backs the same page.
+                  `py-1` grows the inline link's tap area without changing the
                   paragraph's line height. */}
-              <Link href="/" className="py-1 text-ink underline-offset-4 transition-colors hover:text-gold hover:underline">
+              <Link href="/freelance-digital-marketer-vs-agency-dubai" className="py-1 text-ink underline-offset-4 transition-colors hover:text-gold hover:underline">
                 freelance digital marketer in Dubai
               </Link>
               : paid marketing, websites and apps, design, and the CRM automation
