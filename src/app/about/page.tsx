@@ -132,7 +132,7 @@ export default function AboutPage() {
           standfirst={
             <>
               I&apos;m Bilal Shafqat, a{" "}
-              <Link href="/" className="text-ink underline decoration-gold/40 underline-offset-[6px] hover:text-gold">
+              <Link href="/freelance-digital-marketer-vs-agency-dubai" className="text-ink underline decoration-gold/40 underline-offset-[6px] hover:text-gold">
                 freelance digital marketer in Dubai
               </Link>
               . I run the campaign and build the page it lands on. Companies usually hire an agency for

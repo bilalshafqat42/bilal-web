@@ -172,7 +172,7 @@ export default function PortfolioPage() {
                 Every project here was planned, designed, built and marketed by one
                 person. I work as a{" "}
                 <Link
-                  href="/"
+                  href="/freelance-digital-marketer-vs-agency-dubai"
                   className="font-semibold text-ink underline decoration-gold/50 decoration-2 underline-offset-4 transition-colors hover:text-gold"
                 >
                   freelance digital marketer in Dubai
