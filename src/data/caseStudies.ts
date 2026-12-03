@@ -1227,7 +1227,341 @@ export const clients: Client[] = [
       },
     ],
     ctaLead: "Launching a development and need the website and campaigns behind it?",
-    projects: [],
+    // 2026-12-03: split into sub-pages like Texdale and Homemaid (Bilal: UI/UX,
+    // web development and social media). UI/UX and web development are built
+    // from Bilal's own slides (~/Desktop/4Direction-Case-Study), with the
+    // "2026" labels and the company's figures removed or blurred at his
+    // request (the work is 2024; figures stay off the page). Slide 09 "The
+    // numbers" and the closing slide are not used. Social media follows when
+    // its creatives arrive.
+    subPages: true,
+    projectsIntro: {
+      eyebrow: "The work",
+      heading: "The design and the build, page by page",
+      body: "The interface and the website each have their own page, with the decisions behind them. Both were done by one person, so what was designed is what went live.",
+    },
+    projects: [
+      {
+        slug: "ui-ux-design",
+        name: "UI/UX design",
+        kind: "design",
+        eyebrow: "UI and UX design",
+        genre: "UI/UX design case study",
+        service: "ui-ux-design",
+        metaTitle: "4Direction UI/UX Design: Developer Website Case Study",
+        ogImage: "/portfolio/4direction/og-4direction-ui-ux.jpg",
+        cardImage: "/portfolio/4direction/case-study/4d-ui-01-cover.avif",
+        cardImageAlt: "4Direction UI and UX case study cover: We deliver the exceptional, beside the homepage on a laptop",
+        cardImageFit: "contain",
+        cardBlurb: "UI and UX for a Dubai property developer: two design directions on one grid, a deep green and gold system, and type that carries the brand.",
+        headline: "UI and UX design for a Dubai property developer's website",
+        summary: "How the 4Direction website was designed in 2024: the brief, two design directions built on the same content, the route that was taken forward, the colour and the type.",
+        facts: [
+          { label: "Client", value: "4Direction Developments" },
+          { label: "Scope", value: "UX, UI, art direction" },
+          { label: "Directions", value: "2, one taken forward" },
+          { label: "Year", value: "2024" },
+        ],
+        story: [
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-01-cover.avif",
+              width: 3200,
+              height: 2000,
+              alt: "4Direction UI and UX case study cover: the headline We deliver the exceptional, beside the homepage hero on a laptop",
+              caption: "We deliver the exceptional: the 4Direction homepage.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "01 Overview",
+            heading: "A track record with nowhere to go",
+            paragraphs: [
+              "4Direction Developments began as a Dubai brokerage in 2006 and grew into a property developer, with projects such as Haven Views in Dubailand and Barari Gardens in Majan. Almost twenty years of work had built a strong story, and the old website told none of it.",
+              "So the brief was to make the track record the argument and the projects the proof. A broker or an investor should be able to understand who 4Direction is, see the developments and register interest without picking up the phone.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-02-overview.avif",
+              width: 3200,
+              height: 2000,
+              alt: "4Direction overview slide: client 4Direction Developments, sector real estate development, location Al Barsha 1 Dubai, in market since 2006, scope UX UI art direction and build, under the headline Twenty years of proof, and nowhere to put it",
+              caption: "The brief: twenty years of proof, and nowhere to put it.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "02 Two directions",
+            heading: "Same company, two ways to say it",
+            paragraphs: [
+              "Two design directions were built on identical copy, the same navigation and the same grid, so the client compared the voice and nothing else. The register form and the footer were shared too.",
+              "Direction A spoke like a hospitality brand and led with a building, Haven Views, in the hero. Direction B spoke like a developer and led with the promise, We Deliver the Exceptional, then the track record. Putting them side by side made the choice a conversation about who the website was talking to, rather than about taste.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-03-two-directions.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Two design directions side by side: A, editorial and light, with the Haven Views building in the hero, and B, corporate and dark, with the We Deliver the Exceptional hero",
+              caption: "Two routes on one grid: editorial and light, or corporate and dark.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "03 Direction A",
+            heading: "Paper, serif capitals and room to breathe",
+            paragraphs: [
+              "Direction A used cream grounds, a high-contrast serif in wide capitals and alternating bands that let the renders carry the page. It reads like a hotel brochure, which suits a single development better than a company.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-04-direction-a.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Direction A, editorial and light: a Global Footprint and Local Expertise band in wide serif capitals beside a skyline photograph, and two interior bands below, with the client's figures blurred",
+              caption: "Direction A: a hospitality register. The client's figures are blurred.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "04 Direction B",
+            heading: "Deep green, with gold kept for what matters",
+            paragraphs: [
+              "Direction B is the route that was taken forward. One dark green ground runs the whole page, a geometric sans does the talking, and gold is kept for figures, buttons and calls to action, so the eye goes to the facts and the next step.",
+              "The project pages keep a lighter, editorial layout, so each development still reads as its own launch inside the same brand.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-05-direction-b.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Direction B, corporate and dark: a deep green section with the company's figures set in gold, blurred here, above the project rail and the register-your-interest form",
+              caption: "Direction B, the route that shipped. The client's figures are blurred.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "05 Colour",
+            heading: "A dark garden, lit in champagne",
+            paragraphs: [
+              "The green came from the landscaping in the renders rather than from a brand book, so the website and the buildings looked like they belonged together. Six colours run the system: three greens, champagne, paper and a muted grey.",
+              "Champagne is rationed to figures, buttons and the second half of a headline. Paper on green passes accessibility contrast at body size, while champagne is only used for large display text, where it stays readable.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-06-colour.avif",
+              width: 3200,
+              height: 2000,
+              alt: "The 4Direction colour palette: Canopy, Deep and Green, Champagne, Paper and Mist, with notes on how each direction and the contrast rules use them",
+              caption: "Six colours, with gold rationed to figures and actions.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "06 Typography",
+            heading: "The type is what separates the two",
+            paragraphs: [
+              "Direction A speaks in wide serif capitals, set for section headings only and never for body text. Direction B uses a geometric sans at a medium weight with tight spacing, for headings, figures and the full stop that ends every title. Body text and labels stay light in both, so the headings do the work.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-ui-07-typography.avif",
+              width: 1600,
+              height: 1000,
+              alt: "Typography for the two directions: HAVEN VIEWS in a high-contrast serif for Direction A, and Who We Are in a geometric sans for Direction B, with the heading, figure and body sizes listed beneath",
+              caption: "Two voices on one grid: a serif for A, a geometric sans for B.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "07 Results",
+            heading: "Why there are no figures on this page",
+            paragraphs: [
+              "The company's own figures appear on its website, and they are blurred here: they belong to 4Direction Developments, as do any results from the work. What is shown is the design, the decisions and the reasons for them.",
+              "The interface was designed by the same person who built the site and ran the marketing, as a [freelance digital marketer in Dubai](/freelance-digital-marketer-vs-agency-dubai), so the design was made with the ads and the enquiry form in mind from the first sketch.",
+            ],
+          },
+        ],
+        storyCta: {
+          heading: "Need a website that sells your track record?",
+          body: "I design and build websites for developers and growing businesses, and run the marketing that sends people to them.",
+          service: "ui-ux-design",
+        },
+        faqs: [
+          {
+            question: "Why design two directions for one website?",
+            answer: "So the client chose between two clear ideas of who the website was talking to, rather than reacting to colours. Both used the same content and grid, so the only difference was the voice.",
+          },
+          {
+            question: "Which direction went live?",
+            answer: "Direction B, corporate and dark: a deep green page with a geometric sans and gold kept for figures and actions. The project pages kept a lighter, editorial layout.",
+          },
+          {
+            question: "Where did the colours come from?",
+            answer: "From the landscaping in the project renders, not from a brand book, so the website and the buildings looked like one brand.",
+          },
+        ],
+        keywords: [
+          "UI UX design Dubai",
+          "real estate website design",
+          "property developer website design",
+          "4Direction Developments",
+        ],
+        ctaLead: "Need a website designed around your track record?",
+      },
+      {
+        slug: "web-development",
+        name: "Web development",
+        kind: "website",
+        eyebrow: "Website build",
+        genre: "Website development case study",
+        service: "wordpress-development",
+        metaTitle: "4Direction Website Build: WordPress Developer Site, Dubai",
+        ogImage: "/portfolio/4direction/og-4direction-web.jpg",
+        cardImage: "/portfolio/4direction/case-study/4d-web-02-projects.avif",
+        cardImageAlt: "4Direction web development slide: Two launched, one held back, with the Haven Views, Barari Gardens and unannounced project cards",
+        cardImageFit: "contain",
+        cardBlurb: "A WordPress website built from scratch for a Dubai developer: project pages, a register-interest form that sorts the lead, and SEO from launch.",
+        headline: "A WordPress website built from scratch for a Dubai property developer",
+        summary: "How the 4Direction website was built in 2024: four phases from discovery to launch, a project rail, the components that close the page, a form that sorts the lead, and the full homepage as it went live.",
+        facts: [
+          { label: "Client", value: "4Direction Developments" },
+          { label: "Platform", value: "WordPress with Elementor" },
+          { label: "Built", value: "From scratch" },
+          { label: "Year", value: "2024" },
+        ],
+        landingPage: {
+          heading: "The homepage, as it went live in 2024",
+          body: "The full homepage: the hero, who 4Direction are, the projects, why invest in Dubai, media and news, and the register-interest form. The company has since moved to a new website that is not part of this work, so this capture is the record. Scroll inside the frame to see the whole page.",
+          capture: {
+            src: "/portfolio/4direction/4direction-website.avif",
+            width: 1440,
+            height: 5535,
+            alt: "Full-page view of the 4Direction Developments homepage from 2024: the We Deliver the Exceptional hero, who we are, the projects, why invest in Dubai, media and news, and the register-interest form",
+            label: "4Direction Developments, homepage (2024)",
+          },
+          heroCrop: { src: "/portfolio/4direction/4direction-card.avif", width: 1600, height: 1000 },
+        },
+        story: [
+          {
+            type: "text",
+            eyebrow: "01 Process",
+            heading: "From a brokerage story to a developer's website",
+            paragraphs: [
+              "The build ran in four phases, and each ended with something the client could react to: a content map, two design directions, a clickable prototype, then the live website with enquiries going to the sales team.",
+              "Discovery came first: input from the company's leadership, what buyers and brokers need from a developer's website, and a scan of competing developers. It produced a positioning note and a content map before a single screen was designed, so the design started from what each page had to prove.",
+              "It was built on WordPress with Elementor from a blank page, so the 4Direction team could add a project, post a construction update or publish news without waiting for a developer. One rule held throughout: only the client's own renders, never stock photographs of Dubai standing in for a project.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-web-01-scope.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Project scope slide: four phases, Discovery, Directions, Design system and Build and launch, with the output of each, and notes on the deciding choice, the constraint and what success looks like",
+              caption: "Four phases, each ending in something the client could react to.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "02 Projects",
+            heading: "Two launched, one held back",
+            paragraphs: [
+              "The project rail shows each development at its true stage. Haven Views in Dubailand, the live launch, takes the centre; Barari Gardens in Majan sits beside it; and a development not yet announced is held as a Coming Soon card, so the rail never looks thin.",
+              "Every project card ends in the same place: the register-interest form, with the project already chosen.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-web-02-projects.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Projects slide: Haven Views in Dubailand, Barari Gardens in Majan and an unannounced development shown as a Coming Soon card, with notes on card states and imagery",
+              caption: "Launched, launching and unannounced, each with its own card.",
+            },
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/4direction-haven-views-hero.avif",
+              width: 1600,
+              height: 1000,
+              alt: "The Haven Views project page on a desktop: Elevating the future of Dubailand living, Haven Views, over a render of the building, with an Inquire Now button",
+              caption: "The Haven Views project page: the render, the promise and Inquire Now.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "03 Components",
+            heading: "Two icon grids and one form do the closing",
+            paragraphs: [
+              "Why Choose 4Direction sits beside Why Invest in Dubai, so the developer and the market make the case together. Then one form asks what kind of buyer the visitor is: a broker, an investor or an end user, and which unit type they want, from studio to three bedrooms. The sales team knows who they are calling before they call.",
+              "On a phone the same page stacks into one column, with the menu, the Become Agent route for brokers and the form all within reach of a thumb.",
+            ],
+          },
+          {
+            type: "full",
+            image: {
+              src: "/portfolio/4direction/case-study/4d-web-03-components.avif",
+              width: 3200,
+              height: 2000,
+              alt: "Components slide: Why Choose 4Direction and Why Invest in Dubai icon grids, the register-your-interest form with buyer type and unit type, and the homepage and menu on two phones",
+              caption: "The reasons, the form and the mobile layout.",
+            },
+          },
+          {
+            type: "text",
+            eyebrow: "04 Search",
+            heading: "Built to be found from the first day",
+            paragraphs: [
+              "Every page launched with its own search title and description, and a News and Blogs section gave the site fresh pages on the questions investors ask, such as why Dubai is a prime investment destination and what it means to invest in Dubailand.",
+              "Google Ads search campaigns then sent people to the project pages and the form rather than to the homepage, so an ad and the page it led to said the same thing.",
+            ],
+          },
+        ],
+        storyCta: {
+          heading: "Need a website your team can update themselves?",
+          body: "I build websites in WordPress, Next.js and other platforms, with the tracking and the forms set up before launch.",
+          service: "wordpress-development",
+        },
+        faqs: [
+          {
+            question: "Why WordPress for a property developer's website?",
+            answer: "So the marketing team could add projects, post construction updates and publish news themselves with Elementor, without waiting for a developer each time.",
+          },
+          {
+            question: "What does the register-interest form ask?",
+            answer: "Name, phone, email and a message, whether the visitor is a broker, an investor or an end user, and which unit type they want, from studio to three bedrooms.",
+          },
+          {
+            question: "Is this the current 4Direction website?",
+            answer: "No. This is the website as it was built in 2024. The company has since moved to a new website, which is not part of this work.",
+          },
+        ],
+        keywords: [
+          "WordPress developer Dubai",
+          "real estate website development Dubai",
+          "property developer website",
+          "4Direction Developments",
+        ],
+        ctaLead: "Need a website built for your developments?",
+      },
+    ],
     keywords: [
       "real estate developer website Dubai",
       "property developer website design",

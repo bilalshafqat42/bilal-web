@@ -34,7 +34,13 @@ type PublishedCaseStudy = {
 export const PUBLISHED_CASE_STUDIES: readonly PublishedCaseStudy[] = [
   // Single-page, as Texdale. Published 2026-11-30 (2024 work). First because
   // it sits first in caseStudies.ts.
-  { client: "4direction-developments", mobileApp: false, projects: [] },
+  // Split into sub-pages on 2026-12-03, like Texdale; still one case study.
+  {
+    client: "4direction-developments",
+    mobileApp: false,
+    projects: ["ui-ux-design", "web-development"],
+    countAsOne: true,
+  },
   // Single-page, as Texdale. Published 2026-11-06. Was first because it sits
   // first in caseStudies.ts, and the build checks the order matches.
   {

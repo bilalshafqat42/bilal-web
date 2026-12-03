@@ -78,6 +78,8 @@ const SUB_TAGS: Record<string, string[]> = {
   // Added 2026-11-27 for the Homemaid sub-pages.
   "ui-ux-design": ["UI / UX Design", "Web Designing"],
   "paid-marketing": ["Paid Marketing", "Social Media Marketing"],
+  // Added 2026-12-03 for the 4Direction web development sub-page.
+  "wordpress-development": ["Web Development", "Web Designing"],
 };
 
 function buildCards(): Card[] {

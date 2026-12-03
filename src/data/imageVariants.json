@@ -230,6 +230,145 @@
    1440
   ]
  },
+ "/portfolio/4direction/case-study/4d-ui-01-cover.avif": {
+  "w": 3200,
+  "v": "b4ffe2f4",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-02-overview.avif": {
+  "w": 3200,
+  "v": "f6a6586e",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-03-two-directions.avif": {
+  "w": 3200,
+  "v": "b057ee95",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-04-direction-a.avif": {
+  "w": 3200,
+  "v": "1cf54859",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-05-direction-b.avif": {
+  "w": 3200,
+  "v": "c530f365",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-06-colour.avif": {
+  "w": 3200,
+  "v": "7f198351",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-ui-07-typography.avif": {
+  "w": 1600,
+  "v": "b260392e",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-web-01-scope.avif": {
+  "w": 3200,
+  "v": "d874f732",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-web-02-projects.avif": {
+  "w": 3200,
+  "v": "0071456d",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
+ "/portfolio/4direction/case-study/4d-web-03-components.avif": {
+  "w": 3200,
+  "v": "3f535bc7",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1080,
+   1280,
+   1600,
+   3200
+  ]
+ },
  "/portfolio/aks-chemicals/aks-chemicals-card.avif": {
   "w": 1600,
   "v": "3e7b722b",

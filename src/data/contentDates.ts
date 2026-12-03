@@ -189,6 +189,8 @@ export const CLIENT_CONTENT_DATES: Record<string, string> = {
   "aks-chemicals": "2026-11-17",
   // Published 2026-11-12; split into four sub-pages 2026-11-27.
   homemaid: "2026-11-27",
+  // Published 2026-11-30; split into sub-pages 2026-12-03.
+  "4direction-developments": "2026-12-03",
 };
 
 export function clientContentDate(clientSlug: string): string {
