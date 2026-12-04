@@ -1271,7 +1271,7 @@ export const serviceDepth: Record<string, Depth> = {
   "wordpress-development": {
     blocks: [
       {
-        heading: "What a WordPress developer in Dubai should be building",
+        heading: "What a freelance WordPress developer in Dubai should be building",
         paragraphs: [
           "WordPress runs a large share of the web, which is both why it is a safe choice and why so much of it is badly built. The platform is fine. What goes wrong is the assembly: a multipurpose theme that ships with forty layouts you will never use, a page builder layered on top, and a plugin for every small job. Each one adds weight, updates and another way for the site to break.",
           "The build I do starts from the design and the content, not from a theme. A custom theme carries only what your pages need, and the editing screens are shaped around what your team actually changes: a project, a price, a team member, a landing page. That is what keeps a WordPress site fast and tidy two years after launch.",
@@ -1311,6 +1311,13 @@ export const serviceDepth: Record<string, Depth> = {
         question: "Is WordPress good for SEO?",
         answer:
           "It gives you everything SEO needs: editable titles and descriptions, clean URLs, sitemaps and full control of the HTML. It does not do SEO for you, and an SEO plugin showing all green is not the same as a page that ranks. The bigger risks are speed and the duplicate pages that tags and archives create, and both are build decisions.",
+      },
+      {
+        // Added 2026-12-04 for "freelance wordpress developer dubai" (50
+        // impressions at position 60, keyword missing from the page body).
+        question: "Why hire a freelance WordPress developer in Dubai rather than an agency?",
+        answer:
+          "You speak to the person who builds the site, so nothing is lost between a salesperson, a project manager and a developer, and the same person sets up the tracking and the forms your campaigns depend on. An agency is the better choice when you need several specialists at once or cover across a large team. I have compared the two in [freelance digital marketer vs agency in Dubai](/freelance-digital-marketer-vs-agency-dubai).",
       },
       {
         question: "Can WordPress handle English and Arabic?",

@@ -1,0 +1,192 @@
+{
+  "slug": "how-to-get-recommended-by-chatgpt",
+  "title": "How to Get Your Business Recommended by ChatGPT in Dubai",
+  "metaTitle": "How to Get Recommended by ChatGPT: A Dubai Guide",
+  "description": "How to get your business recommended by ChatGPT: what it reads, what makes it name you, and a simple test to see where you stand today.",
+  "published": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "tags": [
+    "AI",
+    "Digital Marketing",
+    "Dubai"
+  ],
+  "image": {
+    "src": "/blog/how-to-get-recommended-by-chatgpt/card.jpg",
+    "alt": "How to get recommended by ChatGPT. Card reading: ChatGPT names a few businesses, make sure yours is one",
+    "width": 1200,
+    "height": 630
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "v": "\"Who is the best interior designer in Dubai Marina?\" \"Which clinic in JLT does teeth whitening?\" More people now type questions like these into ChatGPT instead of Google. ChatGPT searches the web, reads a handful of pages and names a few businesses. If yours is not one of them, that customer never sees you."
+    },
+    {
+      "t": "p",
+      "v": "OpenAI does not publish a list of what makes ChatGPT recommend one business over another. What follows is what OpenAI does document, plus what I see in the logs of my own website and in the checks I run for clients. Six steps, in the order I would do them."
+    },
+    {
+      "t": "h2",
+      "v": "How does ChatGPT decide which business to recommend?"
+    },
+    {
+      "t": "list",
+      "v": [
+        "It can only recommend a business whose website it can read. OpenAI says sites that block its search crawler, OAI-SearchBot, will not be shown in ChatGPT search answers.",
+        "It answers from the pages it finds for the question, so a business that ranks for that question on the open web has a head start.",
+        "It looks for pages that state clearly what a business does, where and for whom.",
+        "It is more confident naming a business that other websites also describe, such as directories, reviews and articles."
+      ]
+    },
+    {
+      "t": "h2",
+      "v": "Step 1: make sure ChatGPT can read your website"
+    },
+    {
+      "t": "p",
+      "v": "This is the step most businesses fail without knowing. A line in robots.txt, a firewall setting or a site that only shows its text after JavaScript runs can all keep ChatGPT out, however good the content is. I have written up the four checks, with a five-minute test, in [[can ChatGPT see your website|/can-chatgpt-see-your-website]]. Do those first. Nothing below matters until they pass."
+    },
+    {
+      "t": "h2",
+      "v": "Step 2: say plainly who you are, what you do and where"
+    },
+    {
+      "t": "p",
+      "v": "ChatGPT matches questions to pages. A homepage that says \"we deliver excellence\" matches nothing. A homepage that says \"physiotherapy clinic in Al Barsha for sports injuries and back pain\" matches exactly the question a patient types."
+    },
+    {
+      "t": "list",
+      "v": [
+        "One page per service, each naming the service and the area in its main heading.",
+        "Your business name, area, phone number and opening hours written as text, not only in an image or a map.",
+        "An about page that says who runs the business and how long it has been doing this work.",
+        "Structured data on the homepage that names your business and links to your profiles elsewhere, so the different mentions are recognised as one business."
+      ]
+    },
+    {
+      "t": "h2",
+      "v": "Step 3: be described the same way everywhere"
+    },
+    {
+      "t": "p",
+      "v": "When ChatGPT finds your business on your website, on Google Business Profile, on Bing Places and on a directory such as Clutch, and all four agree on the name, the area and what you do, that is a strong signal it has the right business. When one says Dubai, another says Sharjah and a third lists a service you stopped offering, it has less reason to name you."
+    },
+    {
+      "t": "p",
+      "v": "Go through every profile you have and make the name, phone number, area, website and one-line description match. It is dull work, and it is one of the cheapest improvements on this list."
+    },
+    {
+      "t": "h2",
+      "v": "Step 4: get mentioned on websites ChatGPT already reads"
+    },
+    {
+      "t": "p",
+      "v": "A business that only describes itself is less convincing than one that others describe too. The mentions that help are genuine ones on sites with their own readers:"
+    },
+    {
+      "t": "list",
+      "v": [
+        "Reviews on Google and on directories in your industry, from real customers.",
+        "Directory and association listings, such as a chamber of commerce or a professional body.",
+        "Local press, industry articles and \"best of\" lists written by people who know the market.",
+        "Helpful answers on forums and Q&A sites where your customers ask questions, written to help rather than to sell.",
+        "Partners and suppliers who link to you because they work with you."
+      ]
+    },
+    {
+      "t": "p",
+      "v": "Fake reviews and paid lists of links are a bad trade. They can get a listing removed, and they do not hold up when someone asks ChatGPT a follow-up question."
+    },
+    {
+      "t": "h2",
+      "v": "Step 5: rank on Google and Bing for the questions people ask"
+    },
+    {
+      "t": "p",
+      "v": "ChatGPT builds its answers from pages it finds on the web, and the pages that rank well in search are the ones most often found. That makes ordinary SEO the foundation here, not something separate. Register your site in Google Search Console and in Bing Webmaster Tools, submit your sitemap to both, and fix anything either one reports. Bing is easy to forget in the UAE and costs nothing to set up."
+    },
+    {
+      "t": "p",
+      "v": "If Google is the part you are working on, [[how to appear in Google AI Overviews|/how-to-appear-in-google-ai-overviews]] sets out what Google itself says about its AI answers."
+    },
+    {
+      "t": "h2",
+      "v": "Step 6: write pages that answer the exact questions"
+    },
+    {
+      "t": "p",
+      "v": "Think of the questions customers ask you before they buy: how much, how long, which option, is it worth it, who does this near me. Each one deserves a heading phrased the way people say it and an answer in the first two sentences underneath. Pages built like this are easy for ChatGPT to quote, because the answer is already in a form it can use."
+    },
+    {
+      "t": "p",
+      "v": "Prices are the clearest example. A business that writes \"from AED [amount], depending on X and Y\" gives ChatGPT something to say. One that writes \"contact us for a quote\" usually gets left out of the answer to \"how much does it cost\"."
+    },
+    {
+      "t": "h2",
+      "v": "How to check whether ChatGPT recommends you"
+    },
+    {
+      "t": "list",
+      "v": [
+        "Open a temporary chat in ChatGPT so your own history does not colour the answer.",
+        "Ask the question a customer would, for example \"best [service] in [area] Dubai\", and a few variations of it.",
+        "Note who it names and which websites it cites as sources.",
+        "Ask \"why did you recommend them?\" The answer often tells you what the others have that you do not.",
+        "Repeat once a month with the same questions and keep the results, so you can see change rather than guess at it."
+      ]
+    },
+    {
+      "t": "p",
+      "v": "In Google Analytics, open the Traffic acquisition report and look for sources that contain chatgpt or openai. That tells you whether the recommendations are turning into visits."
+    },
+    {
+      "t": "h2",
+      "v": "What this looks like on my own website"
+    },
+    {
+      "t": "p",
+      "v": "I log every AI assistant that opens a page on this website. In the 90 days to 4 December 2026, AI assistants opened pages here 6,835 times because someone had asked them a question. The pages they open most are the ones that answer one clear question: the homepage, the services pages, the about page and the portfolio. None of that came from a trick. It came from steps 1, 2 and 6 above, done properly."
+    },
+    {
+      "t": "p",
+      "v": "If you would like these checks run on your own site, the [[free website health check|/free-website-health-check]] covers the technical part, and it is part of my work as a [[freelance digital marketer in Dubai|/freelance-digital-marketer-vs-agency-dubai]] for businesses that want to be found in ChatGPT as well as on Google."
+    },
+    {
+      "t": "h2",
+      "v": "Frequently asked questions"
+    },
+    {
+      "t": "h3",
+      "v": "Can I pay to be recommended by ChatGPT?"
+    },
+    {
+      "t": "p",
+      "v": "Not in the way you can pay for a Google ad. ChatGPT's search answers name businesses based on what it finds on the web, so the route in is the six steps above rather than a payment."
+    },
+    {
+      "t": "h3",
+      "v": "Does an llms.txt file get me recommended?"
+    },
+    {
+      "t": "p",
+      "v": "It does no harm, and I have one on this website. But it is a proposal rather than a standard, and it will not make up for a site that is hard to read or a business nobody else mentions."
+    },
+    {
+      "t": "h3",
+      "v": "How long does it take to start appearing in ChatGPT answers?"
+    },
+    {
+      "t": "p",
+      "v": "A fix that unblocks the crawler can show within days. Being described the same way everywhere and earning mentions on other websites takes months, in the same way that ranking on Google does."
+    },
+    {
+      "t": "h3",
+      "v": "Is getting recommended by ChatGPT different from SEO?"
+    },
+    {
+      "t": "p",
+      "v": "Mostly it is the same work seen from a different angle. Clear pages, a fast site, accurate profiles and genuine mentions help both. The main differences are that ChatGPT cannot read content that only appears after JavaScript runs, and that it favours pages that answer a question directly."
+    }
+  ],
+  "words": 1200
+}

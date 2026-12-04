@@ -1,0 +1,163 @@
+{
+  "slug": "how-to-appear-in-google-ai-overviews",
+  "title": "How to Appear in Google AI Overviews: What Google Actually Says",
+  "metaTitle": "How to Appear in Google AI Overviews (2026 Guide)",
+  "description": "How to appear in Google AI Overviews and AI Mode, from Google's own guidance: what it needs, what it does not, and how to see your traffic.",
+  "published": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "tags": [
+    "AI",
+    "Digital Marketing",
+    "Dubai"
+  ],
+  "image": {
+    "src": "/blog/how-to-appear-in-google-ai-overviews/card.jpg",
+    "alt": "How to appear in Google AI Overviews. Card reading: the clicks go to the links beside the AI answer",
+    "width": 1200,
+    "height": 630
+  },
+  "blocks": [
+    {
+      "t": "p",
+      "v": "Search for almost any question on Google now and the first thing you see is often an AI Overview: a written answer at the top, with a few websites linked beside it. Those links are where the clicks go. Being one of them is worth more than ranking fifth underneath."
+    },
+    {
+      "t": "p",
+      "v": "There is a lot of advice about how to get there, and much of it is guesswork. Google has published its own guidance, so this article starts from that and adds what I see on my own website and on client sites in Dubai."
+    },
+    {
+      "t": "h2",
+      "v": "How do you appear in Google AI Overviews?"
+    },
+    {
+      "t": "list",
+      "v": [
+        "Your page must be indexed by Google and allowed to show a snippet. Google states this as the requirement to be a supporting link.",
+        "There is no special markup to add. Google says structured data is not required for its AI features and there is no special schema for them.",
+        "The pages that get linked are the ones that answer the question well, which is the same work as ranking in normal results.",
+        "AI Overviews draw on several related searches at once, so a page that covers a topic thoroughly has more chances to be used."
+      ]
+    },
+    {
+      "t": "h2",
+      "v": "What Google says a page needs"
+    },
+    {
+      "t": "p",
+      "v": "In its guidance on AI features, Google says that to be eligible as a supporting link in AI Overviews or AI Mode, \"a page must be indexed and eligible to be shown in Google Search with a snippet\". In plain terms: Google has found the page, decided to keep it, and nothing on the page tells Google not to quote from it."
+    },
+    {
+      "t": "p",
+      "v": "Google also lists what you do not need to do. Structured data is not required for its generative AI search, and there is no special schema.org markup for it. That is worth knowing, because a fair amount of what is sold as \"AI optimisation\" is exactly that."
+    },
+    {
+      "t": "h2",
+      "v": "Step 1: check that your pages are indexed"
+    },
+    {
+      "t": "p",
+      "v": "Open Google Search Console, paste the address of an important page into the search bar at the top and read the result. If it says the page is not indexed, that page cannot appear in an AI Overview however good it is. The Pages report shows the full list of what Google has left out and why. Fix those first."
+    },
+    {
+      "t": "p",
+      "v": "If you have never set up Search Console, do it today. It is free, and it is the only place Google tells you directly what it thinks of your site."
+    },
+    {
+      "t": "h2",
+      "v": "Step 2: make sure Google is allowed to quote you"
+    },
+    {
+      "t": "p",
+      "v": "Some sites stop Google quoting them without meaning to. Google's controls page explains that \"nosnippet\" and \"max-snippet\" can stop your content being used as a direct input to its AI features, and that \"noindex\" removes a page from Search, including its AI features. These are sometimes switched on by an SEO plugin, a theme or a developer who meant to apply them to one page and applied them to all."
+    },
+    {
+      "t": "p",
+      "v": "View the source of a key page and search for \"robots\". If you find nosnippet, a very small max-snippet or noindex on a page you want found, that is your problem."
+    },
+    {
+      "t": "p",
+      "v": "Google-Extended is a separate setting. Google says it does not affect a site's inclusion in Google Search and is not a ranking signal, so blocking it to keep your content out of Gemini training will not remove you from AI Overviews."
+    },
+    {
+      "t": "h2",
+      "v": "Step 3: answer the question in the first two sentences"
+    },
+    {
+      "t": "p",
+      "v": "AI Overviews are written to answer a question, so the pages they cite tend to contain a clean answer. Put the question in a heading in the words people use, and the answer directly underneath it, before any background. \"How much does a website cost in Dubai?\" followed by a range and what decides it is easy to use. Three paragraphs of introduction before the answer is not."
+    },
+    {
+      "t": "h2",
+      "v": "Step 4: cover the whole topic, not one phrase"
+    },
+    {
+      "t": "p",
+      "v": "Google describes a technique it calls query fan-out: the model runs \"a set of concurrent, related queries\" to gather more information before it writes the answer. Someone asking about the cost of a website also gets results for what changes the price, what is included and how long it takes. A page that answers all of those has several ways in. A page that repeats one keyword has one."
+    },
+    {
+      "t": "p",
+      "v": "This is also why a good FAQ at the end of a page helps. Each question is another related search the page can answer."
+    },
+    {
+      "t": "h2",
+      "v": "Step 5: give Google a reason to trust the page"
+    },
+    {
+      "t": "p",
+      "v": "Google has always preferred pages written by someone who knows the subject, and its AI answers are no different. Say who wrote the page and why they know. Use real examples, real figures you can stand behind and dates on anything that changes. Keep your Google Business Profile accurate, and earn mentions and reviews from other websites. None of this is new, and that is the point: AI Overviews reward the same things good SEO always has."
+    },
+    {
+      "t": "h2",
+      "v": "How to see whether AI Overviews send you traffic"
+    },
+    {
+      "t": "p",
+      "v": "Google says Search Console shows how people find your content through AI experiences like AI Overviews and AI Mode. Check the Performance report regularly, and compare clicks with impressions for your main questions. A page with many impressions and few clicks may be shown in an AI Overview that answers the question without the visitor needing to click, which is a reason to make sure the page gives them a reason to."
+    },
+    {
+      "t": "p",
+      "v": "My guide to [[getting recommended by ChatGPT|/how-to-get-recommended-by-chatgpt]] covers the same idea for ChatGPT, and [[can ChatGPT see your website|/can-chatgpt-see-your-website]] covers the technical checks that decide whether AI tools can read your site at all."
+    },
+    {
+      "t": "p",
+      "v": "If you want this done for your business, it is part of my [[SEO work in Dubai|/services/seo]], and the [[free website health check|/free-website-health-check]] is a good place to start."
+    },
+    {
+      "t": "h2",
+      "v": "Frequently asked questions"
+    },
+    {
+      "t": "h3",
+      "v": "Can I opt into AI Overviews?"
+    },
+    {
+      "t": "p",
+      "v": "There is no form or setting to opt in. If your page is indexed and eligible to show a snippet, it can be used. What you can do is make it the best answer to the question."
+    },
+    {
+      "t": "h3",
+      "v": "Do I need special schema markup for AI Overviews?"
+    },
+    {
+      "t": "p",
+      "v": "No. Google says structured data is not required for its AI features and there is no special markup for them. Structured data is still useful for other search features, so keep what you have."
+    },
+    {
+      "t": "h3",
+      "v": "Do AI Overviews appear in the UAE?"
+    },
+    {
+      "t": "p",
+      "v": "Yes, they appear in Google results here. Search a few of the questions your customers ask, in English and in Arabic, to see how often an AI Overview shows for your topic and which websites it links to."
+    },
+    {
+      "t": "h3",
+      "v": "Can I stop Google using my content in AI Overviews?"
+    },
+    {
+      "t": "p",
+      "v": "Yes. Google says nosnippet and max-snippet can stop your content being used as a direct input, and noindex removes a page from Search entirely. Each of these also affects your normal search results, so use them with care."
+    }
+  ],
+  "words": 1051
+}

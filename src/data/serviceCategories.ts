@@ -598,12 +598,12 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     shortTitle: "WordPress",
     accent: "violet",
     parent: "cms-development",
-    headline: "A WordPress developer in Dubai who builds the theme, not the plugin pile",
+    headline: "A freelance WordPress developer in Dubai who builds the theme, not the plugin pile",
     intro:
-      "Most slow, fragile WordPress sites were not built, they were assembled: a bought theme, a page builder on top, and twenty plugins doing jobs nobody remembers adding. As a WordPress developer in Dubai, I build the other kind, with the WordPress website design in Dubai and the build done by the same person: a theme made for your business, editing your marketing team can use without breaking the layout, and the tracking and CRM forms wired in from the first day.",
+      "Most slow, fragile WordPress sites were not built, they were assembled: a bought theme, a page builder on top, and twenty plugins doing jobs nobody remembers adding. As a freelance WordPress developer in Dubai, I build the other kind, with the WordPress website design in Dubai and the build done by the same person: a theme made for your business, editing your marketing team can use without breaking the layout, and the tracking and CRM forms wired in from the first day.",
     metaTitle: "Freelance WordPress Developer in Dubai | Bilal Shafqat",
     metaDescription:
-      "WordPress developer in Dubai: custom themes with Elementor and ACF, fast pages your team can edit, and lead forms that feed your CRM.",
+      "Freelance WordPress developer in Dubai: custom themes with Elementor and ACF, pages your team can edit, and lead forms that feed your CRM.",
     depthHeading: "How a WordPress build works in practice",
     related: {
       heading: "Other CMS options",
@@ -651,7 +651,7 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     headline: "A Wix developer in Dubai for owners who want to run the site themselves",
     intro:
       "Wix is the right call more often than developers admit. If you own a small business, update the site yourself and need it live in weeks rather than months, a Wix site set up properly will serve you well. As a Wix developer in Dubai, my job is the part owners usually skip: the structure, SEO and tracking that decide whether the site brings enquiries or just exists.",
-    metaTitle: "Freelance Wix Developer in Dubai | Bilal Shafqat",
+    metaTitle: "Wix Developer in Dubai (Freelance) | Bilal Shafqat",
     metaDescription:
       "Wix developer in Dubai for small businesses: sites you can run yourself, campaign landing pages, and SEO, GA4 and Meta Pixel set up properly.",
     depthHeading: "How a Wix site is built in practice",
@@ -671,6 +671,13 @@ export const megaMenuGroups: MegaMenuGroup[] = [
         question: "Can a Wix site rank on Google?",
         answer:
           "Yes. Wix lets you set titles, descriptions, URLs, redirects and structured data per page, which covers what most small sites need. What holds Wix sites back is usually the content rather than the platform: pages with no clear subject, images with no text, and a homepage trying to rank for everything at once.",
+      },
+      {
+        // Added 2026-12-04 for "wix developer dubai" (position 14): owners
+        // searching it often have a site already and want it fixed.
+        question: "Can you take over or fix my existing Wix site?",
+        answer:
+          "Yes, and it is often the better value than starting again. I review the site first: the page titles and descriptions, the structure, the speed, the forms and whether any tracking works. Then you get a short list of what to fix, in order of what it will change, and I either make the changes or show you how. A rebuild only makes sense if the structure itself is wrong.",
       },
       {
         question: "Can I move away from Wix later?",
@@ -693,7 +700,7 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     headline: "A Squarespace developer in Dubai for design-led sites that still bring enquiries",
     intro:
       "Squarespace is the platform for businesses whose work sells on how it looks: architects, interior designers, photographers, studios and consultancies with a strong brand. Its templates are well designed and hard to make ugly, which is why so many sites look the same. As a Squarespace developer in Dubai, I make it look like yours, then set up the lead capture and tracking it does not do for you.",
-    metaTitle: "Freelance Squarespace Developer in Dubai | Bilal Shafqat",
+    metaTitle: "Squarespace Developer in Dubai (Freelance) | Bilal Shafqat",
     metaDescription:
       "Squarespace developer in Dubai for portfolio and brochure sites: design you can maintain, lead capture, and GA4 and Meta Pixel tracking.",
     depthHeading: "How a Squarespace site is built in practice",
@@ -713,6 +720,12 @@ export const megaMenuGroups: MegaMenuGroup[] = [
         question: "Squarespace or WordPress?",
         answer:
           "Squarespace if you want a polished site you never have to maintain and it will stay small. WordPress if several people will publish often, you need custom content types such as listings, or you want full control of speed, code and hosting. WordPress gives you more and asks more of you in return.",
+      },
+      {
+        // Added 2026-12-04 for "squarespace developers in dubai" (position 13).
+        question: "Can you redesign or improve my existing Squarespace site?",
+        answer:
+          "Yes. Most Squarespace sites do not need moving to another platform, they need the template made to look like your brand, clearer pages and an enquiry route that works. I review the site first and tell you what to keep, what to change and what it will do for enquiries, so you decide with the full picture.",
       },
       {
         question: "Can I update a Squarespace site myself?",

@@ -4,7 +4,7 @@
   "metaTitle": "Can ChatGPT See Your Website? 4 Checks to Run Today",
   "description": "Can ChatGPT see your website? Four checks: robots.txt, firewall, JavaScript and clear answers, with a five-minute test you can run yourself.",
   "published": "2026-11-18",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-04",
   "tags": [
     "AI",
     "Digital Marketing",
@@ -161,6 +161,14 @@
     },
     {
       "t": "h3",
+      "v": "Is my website visible to ChatGPT?"
+    },
+    {
+      "t": "p",
+      "v": "Open your site's page source and search for a sentence from your homepage. If it is there, and robots.txt and your firewall do not block OAI-SearchBot, ChatGPT can read your website. Being readable is the first step. Being named in its answers is the next, which I cover in [[how to get recommended by ChatGPT|/how-to-get-recommended-by-chatgpt]]."
+    },
+    {
+      "t": "h3",
       "v": "How do I know if ChatGPT can see my website?"
     },
     {
@@ -192,5 +200,5 @@
       "v": "Partly. Most of what helps one helps the other: fast pages, clear answers, text in the page rather than in images. The main difference is JavaScript. Google runs it and the AI crawlers do not, so a site can rank on Google and still be invisible to ChatGPT."
     }
   ],
-  "words": 1004
+  "words": 1059
 }

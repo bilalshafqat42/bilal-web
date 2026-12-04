@@ -12,6 +12,8 @@
  * To add a post: `node scripts/new-post.mjs <slug>` writes the file and the two
  * lines here. See docs/adding-a-blog-post.md.
  */
+import p_how_to_get_recommended_by_chatgpt from "./how-to-get-recommended-by-chatgpt.json";
+import p_how_to_appear_in_google_ai_overviews from "./how-to-appear-in-google-ai-overviews.json";
 import p_what_is_browserstack from "./what-is-browserstack.json";
 import p_how_to_use_browserstack from "./how-to-use-browserstack.json";
 import p_browserstack_pros_and_cons from "./browserstack-pros-and-cons.json";
@@ -96,6 +98,8 @@ import p_8_must_have_free_icon_libraries_for_designers from "./8-must-have-free-
 
 /** Untyped here; `src/data/blogPosts.ts` applies the `BlogPost` type. */
 export const postsInOrder = [
+  p_how_to_get_recommended_by_chatgpt,
+  p_how_to_appear_in_google_ai_overviews,
   p_what_is_browserstack,
   p_how_to_use_browserstack,
   p_browserstack_pros_and_cons,

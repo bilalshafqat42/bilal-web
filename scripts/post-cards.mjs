@@ -80,6 +80,16 @@ export const CARDS = {
     lines: ["Let AI *draft* the work.", "Keep a person *on send.*"],
     kicker: "AI marketing automation",
   },
+  "chatgpt-recommend": {
+    slug: "how-to-get-recommended-by-chatgpt",
+    lines: ["ChatGPT names *a few* businesses.", "Make sure *yours* is one."],
+    kicker: "How to get recommended by ChatGPT",
+  },
+  "ai-overviews": {
+    slug: "how-to-appear-in-google-ai-overviews",
+    lines: ["The clicks go to *the links*", "*beside* the AI answer."],
+    kicker: "How to appear in Google AI Overviews",
+  },
   "chatgpt-see": {
     slug: "can-chatgpt-see-your-website",
     lines: ["If ChatGPT cannot *read* your site,", "it cannot *recommend* you."],

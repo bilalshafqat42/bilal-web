@@ -109,6 +109,28 @@
    1200
   ]
  },
+ "/blog/how-to-appear-in-google-ai-overviews/card.jpg": {
+  "w": 1200,
+  "v": "a77ab02d",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1200
+  ]
+ },
+ "/blog/how-to-get-recommended-by-chatgpt/card.jpg": {
+  "w": 1200,
+  "v": "bd13e259",
+  "widths": [
+   256,
+   384,
+   640,
+   800,
+   1200
+  ]
+ },
  "/blog/how-to-use-browserstack/card.jpg": {
   "w": 1200,
   "v": "13cf441a",

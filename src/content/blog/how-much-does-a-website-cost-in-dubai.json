@@ -4,7 +4,7 @@
   "metaTitle": "How Much Does a Website Cost in Dubai? (2026)",
   "description": "How much does a website cost in Dubai in 2026? Website design and development costs, what moves the price and what the quote leaves out.",
   "published": "2026-10-01",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-04",
   "tags": [
     "Dubai",
     "Web Development",
@@ -90,7 +90,7 @@
     },
     {
       "t": "p",
-      "v": "Wix, Squarespace and the WordPress theme market. You are paying for software rather than for a person. The subscription itself is modest, usually a few hundred dirhams a year, and the real cost is your own time plus whatever you pay someone to make it look like it was not assembled from a template."
+      "v": "[[Wix|/services/wix-development]], [[Squarespace|/services/squarespace-development]] and the [[WordPress|/services/wordpress-development]] theme market. You are paying for software rather than for a person. The subscription itself is modest, usually a few hundred dirhams a year, and the real cost is your own time plus whatever you pay someone to make it look like it was not assembled from a template."
     },
     {
       "t": "p",
@@ -135,6 +135,26 @@
     {
       "t": "p",
       "v": "One more distinction worth making before you compare quotes: design and build are separate skills, even when one person does both. [[Web design|/services/web-design]] decides what the site says and how it leads a visitor to an enquiry. [[Website development|/services/website-app-development]] makes it work. Ask any supplier which of the two they are actually doing."
+    },
+    {
+      "t": "h2",
+      "v": "How much does a WordPress, Wix or Squarespace website cost in Dubai?"
+    },
+    {
+      "t": "p",
+      "v": "The platform changes the running cost more than the build cost. Wix and Squarespace charge a yearly plan that includes hosting, security and updates, so there is little to maintain, and the price of the build comes from the design, the copy and how much needs setting up. WordPress itself is free, but you pay for hosting, any premium theme or plugin licences, and someone to keep it updated every month."
+    },
+    {
+      "t": "list",
+      "v": [
+        "Wix suits an owner who will run a small site alone and wants it live quickly. A [[Wix developer in Dubai|/services/wix-development]] earns their fee on structure, SEO and tracking rather than on the design.",
+        "Squarespace suits a business that sells on how it looks, such as a studio or a consultancy. A [[Squarespace developer in Dubai|/services/squarespace-development]] makes the template look like your brand and sets up the enquiry route.",
+        "WordPress suits a team that publishes often or needs structured content such as listings. A [[freelance WordPress developer in Dubai|/services/wordpress-development]] costs more up front than a Wix setup, and gives you more control in return."
+      ]
+    },
+    {
+      "t": "p",
+      "v": "Who builds it still decides most of the price. A WordPress site from a template and a WordPress site built around your business are two very different quotes on the same platform. The [[CMS comparison|/services/cms-development]] sets the four platforms I build on side by side."
     },
     {
       "t": "h2",
@@ -199,6 +219,37 @@
     {
       "t": "p",
       "v": "When you compare quotes, ask each provider to show the website design cost and the website development cost on separate lines. If one quote has a large design line and a thin development line, check that the features you need are actually included, and the reverse. A quote that will not split them is harder to compare. What each half involves is set out on the [[web design|/services/web-design]] and [[website development|/services/website-app-development]] pages."
+    },
+    {
+      "t": "h2",
+      "v": "What a website costs to run each year"
+    },
+    {
+      "t": "p",
+      "v": "The build is a one-off. These costs come back every year, and a quote that only shows the build makes a website look cheaper than it is:"
+    },
+    {
+      "t": "list",
+      "v": [
+        "The domain name, renewed every year",
+        "Hosting, or the Wix or Squarespace plan, which includes it",
+        "Licences for a premium theme, plugins or fonts, many of which renew yearly",
+        "Business email, if it is not already part of another subscription",
+        "Updates and security, monthly on WordPress, so a plugin does not become the way in",
+        "Small changes: a new page, a new offer, a price update, a seasonal campaign page"
+      ]
+    },
+    {
+      "t": "p",
+      "v": "Ask for these as a yearly figure next to the build price. It is the only fair way to compare a Wix quote with a WordPress quote, because one includes running costs in the plan and the other does not."
+    },
+    {
+      "t": "h2",
+      "v": "Is an online shop more expensive than a business website?"
+    },
+    {
+      "t": "p",
+      "v": "Yes, usually by a clear margin. A shop adds a payment gateway, product data, stock, delivery zones and charges, order emails, tax invoices and a returns process, and every one of them has to be tested with real orders before launch. Adding products later also takes ongoing time. If you only need people to enquire or book a call, a business website with a good enquiry form is the cheaper and faster route."
     },
     {
       "t": "h2",
@@ -306,6 +357,14 @@
     },
     {
       "t": "h3",
+      "v": "Is a Wix or Squarespace website cheaper than WordPress?"
+    },
+    {
+      "t": "p",
+      "v": "Usually cheaper to build, and not always cheaper to own. The plan includes hosting and updates, so there is less to pay for each month. WordPress costs more to set up and maintain but does more, and the right choice depends on who will edit the site and what it has to do rather than on the first quote."
+    },
+    {
+      "t": "h3",
       "v": "كم تكلفة تطبيق الويب في دبي؟"
     },
     {
@@ -322,8 +381,8 @@
     },
     {
       "t": "p",
-      "v": "Last updated 30 November 2026. AED figures are general market guidance, not a quote and not a market survey."
+      "v": "Last updated 4 December 2026. AED figures are general market guidance, not a quote and not a market survey."
     }
   ],
-  "words": 1790
+  "words": 2279
 }
