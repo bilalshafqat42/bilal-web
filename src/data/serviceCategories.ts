@@ -699,11 +699,11 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     parent: "cms-development",
     headline: "A Squarespace developer in Dubai for design-led sites that still bring enquiries",
     intro:
-      "Squarespace is the platform for businesses whose work sells on how it looks: architects, interior designers, photographers, studios and consultancies with a strong brand. Its templates are well designed and hard to make ugly, which is why so many sites look the same. As a Squarespace developer in Dubai, I make it look like yours, then set up the lead capture and tracking it does not do for you.",
+      "Squarespace is the platform for businesses whose work sells on how it looks: architects, interior designers, photographers, studios and consultancies with a strong brand. Its templates are well designed and hard to make ugly, which is why so many sites look the same. As a Squarespace developer in Dubai, I make it look like yours, then set up the lead capture and tracking it does not do for you, which is most of what Squarespace development in Dubai should cover.",
     metaTitle: "Squarespace Developer in Dubai (Freelance) | Bilal Shafqat",
     metaDescription:
       "Squarespace developer in Dubai for portfolio and brochure sites: design you can maintain, lead capture, and GA4 and Meta Pixel tracking.",
-    depthHeading: "How a Squarespace site is built in practice",
+    depthHeading: "How Squarespace development in Dubai works in practice",
     related: {
       heading: "Other CMS options",
       intro:
@@ -720,6 +720,13 @@ export const megaMenuGroups: MegaMenuGroup[] = [
         question: "Squarespace or WordPress?",
         answer:
           "Squarespace if you want a polished site you never have to maintain and it will stay small. WordPress if several people will publish often, you need custom content types such as listings, or you want full control of speed, code and hosting. WordPress gives you more and asks more of you in return.",
+      },
+      {
+        // Added 2026-12-07 for "squarespace development in dubai" (position
+        // 20) and "squarespace web development in dubai" (position 30).
+        question: "What does Squarespace web development in Dubai include?",
+        answer:
+          "Squarespace development in Dubai, done properly, covers more than choosing a template: the page plan and copy structure, the template adapted to your brand, custom CSS where the built-in controls stop, the enquiry forms and where they send leads, SEO settings on every page, and GA4 and Meta Pixel tracking tested before launch. You get the account in your own name and a short guide to updating it yourself.",
       },
       {
         // Added 2026-12-04 for "squarespace developers in dubai" (position 13).
