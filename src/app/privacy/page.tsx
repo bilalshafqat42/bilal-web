@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 // 13 October 2026: the lead-backup row was added (0ed36bc, roadmap 399).
 // 24 October 2026: cookie names and lifetimes added to the Google Analytics and
 // Meta rows, to match the rewritten cookie banner (audit batch 2).
-const LAST_UPDATED = "24 October 2026";
+const LAST_UPDATED = "7 December 2026";
 
 const rows = [
   {
@@ -42,6 +42,14 @@ const rows = [
     why: "So I can see which pages people actually read and which ones are not working.",
     optional:
       "Partly. The script loads on every page, but it is set to store nothing until you accept. Decline and it keeps storing nothing.",
+  },
+  {
+    // 7 December 2026: the anonymous contact-click counter
+    // (src/app/api/action/route.ts) and the page name added to WhatsApp messages.
+    what: "A count when you press WhatsApp, a phone number or an email address: which of the three, on which page, and the date. No cookie, no name, no IP address and nothing that identifies you or your device. A WhatsApp message also starts with the page you were on, which you can delete before sending",
+    where: "This site's own server",
+    why: "So I know how many people get in touch from each page, including people who decline cookies.",
+    optional: "It is anonymous, so there is nothing to decline or delete. You can also remove the page name from the WhatsApp message before you send it.",
   },
   {
     what: "Booking details when you open the calendar (name, email, and the answers you picked)",

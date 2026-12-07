@@ -103,6 +103,27 @@ function meta(
 }
 
 /**
+ * Counts a direct-contact click on this site's own server, for every visitor,
+ * whether or not they accepted cookies (2026-12-07). GA4 only reports visitors
+ * who accepted, so without this a WhatsApp click from anyone who declined was
+ * counted nowhere. Sends only the action and the page path: no cookie, no id.
+ * See src/app/api/action/route.ts.
+ */
+function countAction(action: "whatsapp" | "phone" | "email") {
+  if (typeof window === "undefined") return;
+  try {
+    const body = JSON.stringify({ a: action, p: window.location.pathname.slice(0, 200) });
+    // sendBeacon survives the page being left, which a WhatsApp or tel: click
+    // usually does. fetch with keepalive is the fallback.
+    if (!navigator.sendBeacon?.("/api/action", body)) {
+      void fetch("/api/action", { method: "POST", body, keepalive: true }).catch(() => {});
+    }
+  } catch {
+    /* counting must never break the click */
+  }
+}
+
+/**
  * A lead actually reached the CRM. This is the conversion worth bidding on.
  * Pass the same `eventId` sent to `/api/lead` for this submission so Meta
  * can dedupe against the server-side Conversions API event.
@@ -127,6 +148,7 @@ export function trackSchedule(source: string, topic?: string, eventId?: string) 
 
 /** Outbound WhatsApp click — a real intent signal that leaves the site. */
 export function trackWhatsApp(context: string, eventId?: string) {
+  countAction("whatsapp");
   track("whatsapp_click", { whatsapp_context: context });
   meta("Contact", { content_name: `whatsapp:${context}` }, eventId);
 }
@@ -134,12 +156,14 @@ export function trackWhatsApp(context: string, eventId?: string) {
 /** A phone number was tapped. `Contact` on Meta, like WhatsApp: both mean the
  *  visitor chose to reach out directly instead of filling in a form. */
 export function trackPhone(context: string) {
+  countAction("phone");
   track("phone_click", { contact_context: context });
   meta("Contact", { content_name: `phone:${context}` });
 }
 
 /** An email address was clicked. */
 export function trackEmail(context: string) {
+  countAction("email");
   track("email_click", { contact_context: context });
   meta("Contact", { content_name: `email:${context}` });
 }

@@ -4,7 +4,7 @@
   "metaTitle": "GA4 Data Manager: What It Is and How to Check It",
   "description": "GA4 Data Manager puts every data connection in one screen. What it shows, where to find it, and the mistake that counts conversions twice.",
   "published": "2026-11-09",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-07",
   "tags": [
     "Digital Marketing",
     "Paid Ads"
@@ -118,11 +118,47 @@
       "v": "Data Manager makes the check faster. It does not decide [[which events are worth tracking|/what-to-track-in-marketing-uae]] or whether the numbers match your CRM. That is still a person's job. As a [[freelance digital marketer in Dubai|/freelance-digital-marketer-vs-agency-dubai]], I check it first before any [[paid campaign|/services/paid-marketing]] goes live, because every decision after it depends on those numbers."
     },
     {
+      "t": "h2",
+      "v": "Frequently asked questions"
+    },
+    {
+      "t": "h3",
+      "v": "What is Data Manager in GA4?"
+    },
+    {
+      "t": "p",
+      "v": "Data Manager is one screen in GA4 Admin, launched in beta on 6 November 2026, that shows every data connection a property has: the website tag, linked Google products, imports and exports. It also lets you add a stream, connect a product, import first-party data and remove a connection you no longer use."
+    },
+    {
+      "t": "h3",
+      "v": "Where is Data Manager in GA4?"
+    },
+    {
+      "t": "p",
+      "v": "In Google Analytics, open Admin and select Data Manager in the left menu, just below My preferences. You need suitable permissions on the property to see it."
+    },
+    {
+      "t": "h3",
+      "v": "Do my existing data imports move to Data Manager?"
+    },
+    {
+      "t": "p",
+      "v": "They appear there automatically, but Google advises managing existing connections where they already live and using Data Manager for new ones. Setting up the same import again in Data Manager can count conversions twice."
+    },
+    {
+      "t": "h3",
+      "v": "How do I know if a GA4 data connection is broken?"
+    },
+    {
+      "t": "p",
+      "v": "A connection with a problem shows a broken state or a red indicator on the Data Manager map. Click it to read the summary and use the Fix button where Google offers one."
+    },
+    {
       "t": "p",
       "v": "Every fact in this article was checked against Google's Analytics help pages on 9 November 2026. Data Manager is in beta, so check the help page before you rely on a detail."
     }
   ],
-  "words": 940,
+  "words": 1087,
   "kind": "News",
   "image": {
     "src": "/blog/ga4-data-manager/card.jpg",

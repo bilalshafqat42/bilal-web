@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { trackWhatsApp } from "@/lib/analytics";
 import { SITE_PHONE_HREF } from "@/lib/contact";
 
@@ -34,7 +35,8 @@ type Props = {
    * having and "link3" is not.
    */
   context: string;
-  /** Prefilled message. Omit for a bare chat open. */
+  /** Prefilled message. Omit for the default greeting. The page path is
+   *  always appended. */
   message?: string;
   className?: string;
   children: React.ReactNode;
@@ -48,9 +50,13 @@ export default function WhatsAppLink({
   children,
   "aria-label": ariaLabel,
 }: Props) {
-  const href = message
-    ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
-    : `https://wa.me/${WHATSAPP_NUMBER}`;
+  // The page the chat started from, added to the prefilled message
+  // (2026-12-07), so the source is visible in the WhatsApp chat itself even
+  // for visitors who declined cookies and are invisible to GA4. The visitor
+  // sees it and can delete it before sending.
+  const pathname = usePathname() || "/";
+  const text = `${message || "Hi Bilal, I found you on bilalshafqat.com."} (Page: ${pathname})`;
+  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
   return (
     <a
