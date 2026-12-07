@@ -1151,9 +1151,9 @@ export const megaMenuGroups: MegaMenuGroup[] = [
   {
     slug: "ui-ux-design",
     title: "UI/UX Design",
-    headline: "A UI/UX designer in Dubai, judged on how the product gets used",
+    headline: "A freelance UI/UX designer in Dubai, judged on how the product gets used",
     intro:
-      "A mockup that wins approval and then confuses users has failed, which is the only test a UI/UX designer in Dubai should be judged on. UI and UX work here covers wireframing, prototyping and interface design for both web and mobile, with each platform's own conventions respected rather than one generic layout stretched across both. Designs hand off cleanly into development because the same person builds them.",
+      "A mockup that wins approval and then confuses users has failed, which is the only test a freelance UI/UX designer in Dubai should be judged on. UI and UX work here covers wireframing, prototyping and interface design for both web and mobile, with each platform's own conventions respected rather than one generic layout stretched across both. Designs hand off cleanly into development because the same person builds them.",
     // Narrowed 2026-10-02 from "Freelance Web & App Designer in Dubai". That
     // title tried to carry web design and product design at once, which is the
     // same mistake "Website & App Development" made and the reason mobile was

@@ -1542,7 +1542,7 @@ export const serviceDepth: Record<string, Depth> = {
   "ui-ux-design": {
     blocks: [
       {
-        heading: "What a UI/UX designer in Dubai hands a developer",
+        heading: "What a freelance UI/UX designer in Dubai hands a developer",
         paragraphs: [
           "A lot of interface design falls apart at handover. It looks right in the design file and then breaks in the browser, because the layout assumed one text length, the states were never drawn, and nobody decided what happens on a 360px screen.",
           "Because the same person builds it afterwards, the design is made against what the browser will actually do. Long names, empty states, error states and loading states are decided during design rather than improvised during development, which is where most of the visual drift between a mockup and a live site comes from.",
@@ -1582,6 +1582,13 @@ export const serviceDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
+      {
+        // Added 2026-12-07 for "freelance ui ux designer dubai" (position 19,
+        // keyword was in the title only).
+        question: "Why hire a freelance UI/UX designer in Dubai rather than a design agency?",
+        answer:
+          "You work directly with the person who designs the screens and then builds them, so decisions are not lost between a designer, a project manager and a developer. That suits most UI/UX design in Dubai for startups, property launches and service businesses. An agency is the better choice when you need several designers working at once. I have set out both sides in [freelance designer vs design agency](/freelance-designer-vs-design-agency).",
+      },
       {
         question: "What is the difference between UI design and UX design?",
         answer:
