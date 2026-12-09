@@ -26,6 +26,9 @@
     "audit": "node scripts/site-audit.mjs",
     "serp": "node scripts/serp-preview.mjs",
     "daily": "node scripts/daily.mjs",
+    "keywords": "node scripts/keyword-watch.mjs",
+    "morning": "zsh scripts/morning.sh --force",
+    "ranking-guard": "node scripts/ranking-guard.mjs",
     "cards": "node scripts/post-cards.mjs && node scripts/render-cards.mjs",
     "replay-leads": "node scripts/replay-leads.mjs"
   },

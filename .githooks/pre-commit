@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks commits that take a tracked keyword out of a title (scripts/ranking-guard.mjs).
+exec node scripts/ranking-guard.mjs
