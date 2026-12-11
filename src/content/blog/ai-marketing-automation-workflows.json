@@ -102,7 +102,7 @@
     },
     {
       "t": "p",
-      "v": "If you want help connecting the pieces, [[CRM and marketing automation|/services/crm-marketing-automation]] is the work I do most often for UAE businesses, and the [[marketing automation|/services/marketing-automation]] page shows the flows I build."
+      "v": "If you want help connecting the pieces, [[CRM and marketing automation|/services/crm-marketing-automation]] is the work I do most often for UAE businesses, and the [[marketing automation|/services/marketing-automation]] page shows the flows I build. If your CRM is HubSpot, [[HubSpot integration|/services/hubspot-integration]] covers connecting your website, ads and WhatsApp to it."
     },
     {
       "t": "h2",
@@ -141,7 +141,7 @@
       "v": "It can be, if you send only the fields a step needs, use business accounts with data settings you have checked, and have consent to contact people. Keep a person approving anything a customer will see."
     }
   ],
-  "words": 1021,
+  "words": 1037,
   "image": {
     "src": "/blog/ai-marketing-automation/card.jpg",
     "alt": "AI marketing automation card reading: let AI draft the work, keep a person on send",

@@ -95,7 +95,7 @@
     },
     {
       "t": "p",
-      "v": "None of this works unless each enquiry arrives in the CRM carrying where it came from. That means the campaign source and the ad click ID travel with the form, so a lead record says which campaign, which ad and which day, not just a name and a phone number."
+      "v": "None of this works unless each enquiry arrives in the CRM carrying where it came from. That means the campaign source and the ad click ID travel with the form, so a lead record says which campaign, which ad and which day, not just a name and a phone number. In HubSpot, that means the source reaching the contact record through the tracking code or hidden form fields, and it is the first thing I check in any [[HubSpot integration in Dubai|/services/hubspot-integration]]."
     },
     {
       "t": "p",
@@ -138,7 +138,7 @@
       "v": "Tracking is the first thing set up in any of my [[digital marketing services in Dubai|/services/digital-marketing]] projects, before a single dirham goes on ads."
     }
   ],
-  "words": 931,
+  "words": 963,
   "image": {
     "src": "/blog/what-to-track/card.jpg",
     "alt": "Quote card reading: your CRM is the only honest lead count, on marketing metrics to track",
