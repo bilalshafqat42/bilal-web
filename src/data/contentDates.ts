@@ -130,7 +130,7 @@ export const SERVICE_CONTENT_DATES: Record<string, string> = {
   // 2026-10-20: one buyer phrase each in a heading (and for SEO, the intro):
   // "freelance SEO consultant", "LinkedIn marketing services", "custom web
   // development in Dubai".
-  "linkedin-marketing": "2026-11-11",
+  "linkedin-marketing": "2026-12-14",
   "custom-web-development": "2026-10-20",
   // 2026-10-24 (roadmap 420): the Ubersuggest targets, one phrase each in a
   // heading or FAQ question. SEO also gained a "Local SEO in Dubai" section;

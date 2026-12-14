@@ -392,6 +392,20 @@ export const serviceDepth: Record<string, Depth> = {
           "The trap is going too broad to bring the price down, which removes the only reason to be on the platform. Narrow is the point. If the targeting is wide enough that Meta could have reached them, use Meta.",
         ],
       },
+      {
+        heading: "What my LinkedIn marketing services in Dubai include",
+        paragraphs: [
+          "Strategy first: who the buyer is by job title and company, what they need to believe before they reply, and whether LinkedIn is the right place to reach them at all. Then profile management for the founder or sales lead, because buyers check the person before they answer the company: a clear headline, an about section that says who you help, and a featured section that proves it. The company page gets the same treatment, so it looks active when someone clicks through.",
+          "On the paid side, that means campaigns built around one narrow audience at a time, lead gen forms with a qualifying question, and the LinkedIn Insight Tag on your website so people who visited your pricing or service pages can be retargeted on LinkedIn. Every lead reaches your CRM with the campaign attached, so you can see which ads produced conversations and which only produced clicks.",
+        ],
+      },
+      {
+        heading: "LinkedIn marketing for UAE businesses: the strategy, in the order I run it",
+        paragraphs: [
+          "Month one is groundwork: fix the profiles, write down the list of companies and job titles worth reaching, install tracking, and start posting twice a week from the founder's own profile. Month two looks at which posts earned replies and comments from the right people, and puts a small budget behind those to reach the rest of the list. Month three adds lead gen forms and retargeting for people who engaged but did not reply.",
+          "Leads from LinkedIn in Dubai rarely come from one post or one ad. They come from the same buyer seeing a credible person several times over a few weeks, then accepting a message that is specific to their company. A LinkedIn marketing strategy in Dubai is built so that every step makes the next one cheaper.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -408,6 +422,11 @@ export const serviceDepth: Record<string, Depth> = {
         question: "Is LinkedIn worth it in the UAE specifically?",
         answer:
           "For B2B and commercial property, yes, and the professional audience here is unusually concentrated. For consumer products, almost never. The question is not the market, it is whether the people you need can be described by job title.",
+      },
+      {
+        question: "Should I hire a LinkedIn marketing agency in Dubai or a freelancer?",
+        answer:
+          "An agency makes sense when you need a team producing content for several executives every week. For most small and mid-sized UAE businesses, the work is one or two profiles, a company page and a focused ad budget, and a freelancer who does the strategy and the setup personally is usually faster and better value. Either way, ask who will actually write the targeting and read the results.",
       },
     ],
   },
