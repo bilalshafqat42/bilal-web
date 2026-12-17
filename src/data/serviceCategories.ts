@@ -806,7 +806,7 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaTitle: "Custom Web Application Development in Dubai | Bilal Shafqat",
     metaDescription:
       "Custom web application development in Dubai in React, Next.js and MERN: portals, dashboards and calculators wired into your CRM and ads.",
-    depthHeading: "How custom web development in Dubai works in practice",
+    depthHeading: "How custom web application development in Dubai works in practice",
     related: {
       heading: "Not sure you need custom?",
       intro:

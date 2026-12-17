@@ -1516,7 +1516,7 @@ export const serviceDepth: Record<string, Depth> = {
         ],
       },
       {
-        heading: "The kind of work this covers",
+        heading: "Custom web application development for UAE businesses: the work it covers",
         paragraphs: [
           "Most of what I build sits where marketing meets sales. Broker portals with a web app and a mobile app sharing one back end, so agents see the same leads and listings wherever they are. Sales presentation applications for real estate, used in the room with a buyer; one of them, built for LEOS Developments and reading live unit availability from the CRM, is written up as a [case study](/portfolio/leos-developments/sales-app).",
           "And CRM-connected landing pages: campaign pages where every enquiry lands in HubSpot, Zoho or Salesforce with its source, its campaign and the listing it came from, and the conversion goes back to the ad platforms so they optimise towards real leads. These are small builds with an outsized effect, because they fix the measurement everything else depends on.",
