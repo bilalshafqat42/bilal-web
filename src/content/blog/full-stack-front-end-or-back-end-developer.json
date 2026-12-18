@@ -145,7 +145,7 @@
     },
     {
       "t": "p",
-      "v": "The one thing worth checking is whether the choice suits who will run the site afterwards. A custom build needs a developer for every change. A WordPress site lets your team edit pages themselves. That is a business decision rather than a technical one, and it should be yours."
+      "v": "The one thing worth checking is whether the choice suits who will run the site afterwards. A custom build needs a developer for every change. A WordPress site lets your team edit pages themselves, and so does a [[Wix website|/services/wix-development]], which suits smaller sites. That is a business decision rather than a technical one, and it should be yours."
     },
     {
       "t": "h2",
@@ -188,5 +188,5 @@
       "v": "Published 4 October 2026 by a Dubai-based freelance full stack developer."
     }
   ],
-  "words": 660
+  "words": 670
 }

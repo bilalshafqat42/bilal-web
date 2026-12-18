@@ -17,7 +17,7 @@
     },
     {
       "t": "p",
-      "v": "The short answer: if your team needs to change the site themselves every week without calling anyone, WordPress. If the site is a product rather than a brochure, or performance is a business requirement rather than a preference, Next.js. Most Dubai businesses asking me this question should use WordPress, and I say that as someone whose own site is built in Next.js."
+      "v": "The short answer: if your team needs to change the site themselves every week without calling anyone, WordPress. If the site is a product rather than a brochure, or performance is a business requirement rather than a preference, Next.js. Most Dubai businesses asking me this question should use WordPress, and I say that as someone whose own site is built in Next.js. For a small brochure site that rarely changes, [[Wix development in Dubai|/services/wix-development]] is often the simpler and cheaper answer."
     },
     {
       "t": "h2",
@@ -206,5 +206,5 @@
       "v": "Last updated 1 October 2026."
     }
   ],
-  "words": 906
+  "words": 925
 }

@@ -138,7 +138,7 @@
     },
     {
       "t": "p",
-      "v": "The one distinction worth noticing is that \"engineer\" is sometimes used to signal systems and scale rather than websites. If your project is a brochure site, that signal is not relevant to you."
+      "v": "The one distinction worth noticing is that \"engineer\" is sometimes used to signal systems and scale rather than websites. If your project is a brochure site, that signal is not relevant to you. A brochure site may not need custom code at all: a [[Wix developer in Dubai|/services/wix-development]] can often build it faster, on a platform your team can edit."
     },
     {
       "t": "h2",
@@ -202,5 +202,5 @@
       "v": "Published 4 October 2026 by a Dubai-based digital marketer who also builds the sites."
     }
   ],
-  "words": 896
+  "words": 923
 }
