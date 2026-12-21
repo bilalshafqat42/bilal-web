@@ -3687,7 +3687,7 @@ export const clients: Client[] = [
       cardImageFit: "contain",
       cardBlurb:
         "Texdale's Meta ads on Facebook and Instagram: a brand creative and one for each of eight product ranges, in the same identity as the website.",
-      headline: "Social media and Meta ads for a textile chemicals manufacturer",
+      headline: "Social media and Meta ads for a UK textile chemicals manufacturer",
       summary:
         "The creatives behind Texdale's Meta campaign on Facebook and Instagram: one for the brand and one for each of the eight product ranges, in the same identity as the website and the app, so an ad and the page it opens read as one company.",
       facts: [

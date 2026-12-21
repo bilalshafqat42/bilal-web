@@ -7,7 +7,7 @@
   "tags": [
     "UI UX Design"
   ],
-  "words": 725,
+  "words": 656,
   "blocks": [
     {
       "t": "h2",
@@ -89,42 +89,7 @@
     },
     {
       "t": "h2",
-      "v": "3. Stunning UI Design: Curated Inspiration for Developers",
-      "href": "https://www.stunningui.design/"
-    },
-    {
-      "t": "p",
-      "v": "Website: https://www.stunningui.design/"
-    },
-    {
-      "t": "p",
-      "v": "Stunning UI Design is a website dedicated to providing UI inspiration. From SaaS dashboards to e-commerce sites, this platform curates the best UI/UX trends from around the web."
-    },
-    {
-      "t": "h3",
-      "v": "Key Features:"
-    },
-    {
-      "t": "list",
-      "ordered": false,
-      "v": [
-        "Handpicked UI/UX inspiration",
-        "Categorised examples by industry",
-        "Mobile and desktop design references",
-        "Regular updates with new trends"
-      ]
-    },
-    {
-      "t": "h3",
-      "v": "Why You Should Bookmark It:"
-    },
-    {
-      "t": "p",
-      "v": "When you're stuck in a creative rut, this website helps you explore innovative design ideas and improve your UI/UX projects."
-    },
-    {
-      "t": "h2",
-      "v": "4. Teable.io: Aesthetic Table Components for Web Apps",
+      "v": "3. Teable.io: Aesthetic Table Components for Web Apps",
       "href": "https://teable.io/"
     },
     {
@@ -155,7 +120,7 @@
     },
     {
       "t": "h2",
-      "v": "5. Visactor.io: Data Visualisation Made Simple",
+      "v": "4. Visactor.io: Data Visualisation Made Simple",
       "href": "https://visactor.io/"
     },
     {
@@ -186,7 +151,7 @@
     },
     {
       "t": "h2",
-      "v": "6. Matcha.css: Elegant CSS Framework for Minimalist Designs",
+      "v": "5. Matcha.css: Elegant CSS Framework for Minimalist Designs",
       "href": "https://css.winterveil.net/"
     },
     {
@@ -221,7 +186,7 @@
     },
     {
       "t": "h2",
-      "v": "7. Magick.css: CSS Animations & Effects Library"
+      "v": "6. Magick.css: CSS Animations & Effects Library"
     },
     {
       "t": "p",
@@ -255,7 +220,7 @@
     },
     {
       "t": "h2",
-      "v": "8. 404 Illustrations: Creative Error Page Designs",
+      "v": "7. 404 Illustrations: Creative Error Page Designs",
       "href": "https://www.kapwing.com/404-illustrations"
     },
     {
@@ -330,7 +295,7 @@
     },
     {
       "t": "p",
-      "v": "Websites like Stunning UI Design and Teable.io are regularly updated with new content and features."
+      "v": "Websites like Teable.io and VisActor are regularly updated with new content and features."
     }
   ],
   "metaTitle": "Websites Every Developer Should Bookmark"
