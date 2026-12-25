@@ -129,6 +129,14 @@ const SAME_AS = [
   "https://www.youtube.com/@bilalshafqat42",
   "https://www.tiktok.com/@imbilalshafqat",
   "https://www.pinterest.com/bilalshafqat42/",
+  // Directory profiles, added 2026-12-25 once each one was corrected to the
+  // same facts as this site (freelance digital marketer, Dubai, seventeen
+  // years, no employer named) and each links back to bilalshafqat.com.
+  // Upwork, Fiverr and The Manifest are left out on purpose: none could be
+  // read and checked, and an unverified sameAs is worse than none.
+  "https://clutch.co/profile/bilal-shafqat",
+  "https://www.sortlist.com/agency/bilal-shafqat",
+  "https://contra.com/bilalshafqat",
 ];
 
 /** What the Person and the business are described as knowing.
