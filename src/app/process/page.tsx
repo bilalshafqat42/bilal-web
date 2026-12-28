@@ -86,6 +86,24 @@ const faqs = [
     answer:
       "Early, and in the first conversation rather than after a discovery phase you have paid for. You get a rough figure once I understand the scope, and an honest view of what is worth doing, which often includes telling you a smaller piece of work would solve the problem. What actually moves the number is set out on the pricing page.",
   },
+  // Confirmed by Bilal on 2026-12-28: a client can stop after any stage, pays
+  // for the stages completed and keeps what they produced.
+  {
+    question: "Can I stop after one stage?",
+    answer:
+      "Yes. You pay for the stages completed and keep everything produced in them. If you take the designs from stage two to another developer, the files are yours, and I will brief them so nothing gets lost in the handover.",
+  },
+];
+
+/**
+ * Tools at each stage. Confirmed by Bilal on 2026-12-28; every tool here is
+ * also named on a service page, so this adds no new claim about the stack.
+ */
+const stageTools: [string, string][] = [
+  ["01 Understand the brief", "Google Analytics (GA4), Google Search Console, your existing ad accounts and CRM"],
+  ["02 Plan and design", "Figma"],
+  ["03 Build and launch", "WordPress or Next.js, Google Tag Manager, Meta Ads and Google Ads"],
+  ["04 Optimise and scale", "GA4, Search Console, HubSpot or your own CRM"],
 ];
 
 const pageUrl = `${SITE_URL}/process`;
@@ -133,6 +151,48 @@ export default function ProcessPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdSafe(schema) }} />
       <main id="main" tabIndex={-1} className="flex-1">
         <Process />
+
+        {/* Communication rhythm and sign-off, confirmed by Bilal on 2026-12-28. */}
+        <section className="relative section-pad">
+          <div className="site-container">
+            <SectionHeading
+              eyebrow="Working together"
+              title="How we stay"
+              highlight="in touch"
+              align="left"
+            />
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted">
+              You get a short written update every week: what was done, what comes next and
+              anything I need from you. For quick questions in between, WhatsApp is the fastest
+              way to reach me. I work Gulf Standard Time, Monday to Friday.
+            </p>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
+              Every stage ends with something you can see and sign off: a written brief, designs
+              and a plan, the live work with tracking, then a monthly report. The next stage
+              starts only once you have approved the one before it.
+            </p>
+
+            <h3 className="mt-12 text-xl font-bold tracking-tight text-ink">Tools used at each stage</h3>
+            <div className="mt-5 max-w-3xl overflow-x-auto r-card border border-border">
+              <table className="w-full min-w-[34rem] border-collapse text-left text-base text-muted">
+                <thead>
+                  <tr className="border-b border-border bg-bg-soft">
+                    <th scope="col" className="px-5 py-3.5 font-semibold text-ink">Stage</th>
+                    <th scope="col" className="px-5 py-3.5 font-semibold text-ink">Tools</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {stageTools.map(([stage, tools]) => (
+                    <tr key={stage} className="border-b border-border/60 last:border-0">
+                      <th scope="row" className="px-5 py-3.5 align-top font-medium text-ink">{stage}</th>
+                      <td className="px-5 py-3.5 align-top leading-relaxed">{tools}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
 
         {/* Deliberately a pointer, not the models themselves. Engagement models
             live on the homepage and on /pricing; rendering the full block here
