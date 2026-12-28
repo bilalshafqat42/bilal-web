@@ -4,7 +4,7 @@
   "metaTitle": "How Much Does a Website Cost in Dubai? (2026)",
   "description": "How much does a website cost in Dubai in 2026? Website design and development costs, what moves the price and what the quote leaves out.",
   "published": "2026-10-01",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-28",
   "tags": [
     "Dubai",
     "Web Development",
@@ -82,7 +82,7 @@
     },
     {
       "t": "h2",
-      "v": "What each route actually costs"
+      "v": "Website price in Dubai: what each route actually costs"
     },
     {
       "t": "h3",
@@ -365,6 +365,14 @@
     },
     {
       "t": "h3",
+      "v": "Does a website cost more in Dubai than elsewhere in the UAE?"
+    },
+    {
+      "t": "p",
+      "v": "In my experience, not by much. Businesses in Abu Dhabi, Sharjah and the other emirates mostly hire from the same pool of Dubai freelancers and agencies, so the website development cost in the UAE follows the Dubai ranges above. Scope moves the price far more than the emirate does."
+    },
+    {
+      "t": "h3",
       "v": "كم تكلفة تطبيق الويب في دبي؟"
     },
     {
@@ -381,8 +389,8 @@
     },
     {
       "t": "p",
-      "v": "Last updated 4 December 2026. AED figures are general market guidance, not a quote and not a market survey."
+      "v": "Last updated 28 December 2026. AED figures are general market guidance, not a quote and not a market survey."
     }
   ],
-  "words": 2279
+  "words": 2343
 }
