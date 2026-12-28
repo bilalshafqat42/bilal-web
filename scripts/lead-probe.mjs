@@ -26,11 +26,20 @@
 const BASE = (process.env.BASE_URL || "http://localhost:3000").replace(/\/$/, "");
 const API = `${BASE}/api/lead`;
 
+// Phone is required since 2026-12-21 (src/lib/phone.ts). Every object body
+// gets a reserved-looking test number unless the case sets its own; a case
+// that sets `phone: undefined` sends none (JSON.stringify drops it).
+const PROBE_PHONE = "+971 50 000 0000";
+const withPhone = (body) =>
+  body && typeof body === "object" && !Array.isArray(body) && !("phone" in body)
+    ? { ...body, phone: PROBE_PHONE }
+    : body;
+
 const post = (body, ip = "203.0.113.1", headers = {}) =>
   fetch(API, {
     method: "POST",
     headers: { "Content-Type": "application/json", "X-Forwarded-For": ip, ...headers },
-    body: typeof body === "string" ? body : JSON.stringify(body),
+    body: typeof body === "string" ? body : JSON.stringify(withPhone(body)),
   });
 
 /**
@@ -89,6 +98,9 @@ const cases = [
   ["unknown timeline", 502, { name: "A", email: "a@example.invalid", timeline: "yesterday" }],
   ["missing name/email", 400, { message: "hi" }],
   ["bad email format", 400, { name: "A", email: "not-an-email" }],
+  ["missing phone", 400, { name: "A", email: "a@example.invalid", phone: undefined }],
+  ["bad phone", 400, { name: "A", email: "a@example.invalid", phone: "call me" }],
+  ["too-short phone", 400, { name: "A", email: "a@example.invalid", phone: "123" }],
   ["array body", 400, "[1,2,3]"],
   ["malformed JSON", 400, "{oops"],
   ["honeypot filled", 200, { name: "A", email: "a@example.invalid", hp_x7q: "x" }],

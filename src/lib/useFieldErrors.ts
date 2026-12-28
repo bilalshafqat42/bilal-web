@@ -1,6 +1,9 @@
 "use client";
 
 import { useCallback, useRef, useState, type FocusEvent, type FormEvent } from "react";
+import { isValidPhone, PHONE_MESSAGE } from "@/lib/phone";
+
+export { PHONE_PATTERN } from "@/lib/phone";
 
 type Field = HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
 
@@ -52,6 +55,9 @@ export function useFieldErrors(checks: Partial<Record<string, FieldCheck>> = NO_
       if (el.type === "email" && (el.validity.typeMismatch || (value && !EMAIL.test(value)))) {
         return "That email address doesn't look right. Try something like you@company.com.";
       }
+      // Same rule as the server (src/lib/phone.ts), so "123" is caught here
+      // rather than coming back as an error after pressing Send.
+      if (el.type === "tel" && value && !isValidPhone(value)) return PHONE_MESSAGE;
       if (el.validity.tooLong) return "That is longer than this field allows.";
       const own = checks[el.id];
       return own && value ? own(value) : "";

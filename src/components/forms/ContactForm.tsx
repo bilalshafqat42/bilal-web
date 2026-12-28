@@ -11,7 +11,7 @@ import Eyebrow from "@/components/ui/Eyebrow";
 import { secondaryButtonClass } from "@/components/ui/SecondaryButton";
 import Honeypot from "@/components/forms/Honeypot";
 import FieldError from "@/components/forms/FieldError";
-import { EMAIL_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
+import { EMAIL_PATTERN, PHONE_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
 
 /** "/portfolio/leos-developments/hadley-heights" -> "Portfolio / Leos Developments / Hadley Heights" */
 function prettyPath(path: string): string {
@@ -178,9 +178,10 @@ export default function ContactForm({ serviceOptions }: { serviceOptions: Servic
         </div>
         <div>
           <label htmlFor="phone" className="block text-xs font-medium uppercase tracking-wide text-muted">
-            Phone or WhatsApp
+            Phone or WhatsApp <span className="text-gold">*</span>
           </label>
-          <input id="phone" type="tel" value={values.phone} onChange={set("phone")} className={`mt-2 ${fieldClass}`} placeholder="+971 50 123 4567" autoComplete="tel" aria-describedby="phone-hint" />
+          <input id="phone" type="tel" pattern={PHONE_PATTERN} required value={values.phone} onChange={set("phone")} {...fieldProps("phone")} aria-describedby={errors.phone ? "phone-error" : "phone-hint"} className={`mt-2 ${fieldClass}`} placeholder="+971 50 123 4567" autoComplete="tel" maxLength={40} />
+          <FieldError id="phone" message={errors.phone} />
           <p id="phone-hint" className="mt-1.5 text-xs text-faint">With country code, e.g. +971 for the UAE.</p>
         </div>
         <div>

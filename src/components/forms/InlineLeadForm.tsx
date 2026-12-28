@@ -7,7 +7,7 @@ import { SITE_EMAIL } from "@/lib/contact";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
 import Honeypot from "@/components/forms/Honeypot";
 import FieldError from "@/components/forms/FieldError";
-import { EMAIL_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
+import { EMAIL_PATTERN, PHONE_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
 
 // Never displayed. Any failed send shows the panel below instead of the
 // server's text: on 2026-10-16 this form printed "Could not reach the lead
@@ -23,12 +23,15 @@ const NOT_SENT = "That didn't send.";
  * just read a page about UI/UX design has already told you what they want, so
  * asking them to restate it on another page is friction for no gain.
  *
- * Three fields only. The service is carried in a hidden value from the page it
- * sits on, so the enquiry arrives already labelled.
+ * Four fields only: name, email, phone (required since 2026-12-21, see
+ * src/lib/phone.ts) and an optional message. The service is carried in a
+ * hidden value from the page it sits on, so the enquiry arrives already
+ * labelled.
  */
 export default function InlineLeadForm({ service }: { service: string }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
   const [message, setMessage] = useState("");
   // No success state here: the button stays disabled while the push to
   // /thank-you lands, and a failed send (fallback or not) shows one message.
@@ -47,6 +50,7 @@ export default function InlineLeadForm({ service }: { service: string }) {
       fields: {
         name,
         email,
+        phone,
         service,
         message: message || `Enquiry from the ${service} page.`,
       },
@@ -84,6 +88,23 @@ export default function InlineLeadForm({ service }: { service: string }) {
           className="w-full rounded-xl surface-2 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-faint focus:border-gold/50 focus:ring-2 focus:ring-gold/20"
         />
         <FieldError id="inline-email" message={errors["inline-email"]} />
+      </div>
+      <div className="sm:col-span-2">
+        <input
+          id="inline-phone"
+          required
+          type="tel"
+          pattern={PHONE_PATTERN}
+          maxLength={40}
+          autoComplete="tel"
+          value={phone}
+          onChange={(e) => setPhone(e.target.value)}
+          {...fieldProps("inline-phone")}
+          placeholder="Phone or WhatsApp, with country code (+971 50 123 4567)"
+          aria-label="Your phone or WhatsApp number, with country code"
+          className="w-full rounded-xl surface-2 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-faint focus:border-gold/50 focus:ring-2 focus:ring-gold/20"
+        />
+        <FieldError id="inline-phone" message={errors["inline-phone"]} />
       </div>
       <textarea
         rows={3}

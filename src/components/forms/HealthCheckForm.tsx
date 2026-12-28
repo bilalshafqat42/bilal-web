@@ -11,7 +11,7 @@ import WhatsAppLink from "@/components/ui/WhatsAppLink";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Honeypot from "@/components/forms/Honeypot";
 import FieldError from "@/components/forms/FieldError";
-import { EMAIL_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
+import { EMAIL_PATTERN, PHONE_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
 
 const fieldClass =
   "w-full rounded-xl surface-2 px-4 py-3 text-sm text-ink placeholder:text-faint outline-none transition focus:border-gold/50 focus:ring-2 focus:ring-gold/20";
@@ -150,9 +150,10 @@ export default function HealthCheckForm() {
         </div>
         <div>
           <label htmlFor="hc-phone" className={labelClass}>
-            Phone or WhatsApp
+            Phone or WhatsApp <span className="text-gold">*</span>
           </label>
-          <input id="hc-phone" type="tel" value={values.phone} onChange={set("phone")} className={`mt-2 ${fieldClass}`} placeholder="+971 50 123 4567" autoComplete="tel" aria-describedby="hc-phone-hint" maxLength={40} />
+          <input id="hc-phone" type="tel" pattern={PHONE_PATTERN} required value={values.phone} onChange={set("phone")} {...fieldProps("hc-phone")} aria-describedby={errors["hc-phone"] ? "hc-phone-error" : "hc-phone-hint"} className={`mt-2 ${fieldClass}`} placeholder="+971 50 123 4567" autoComplete="tel" maxLength={40} />
+          <FieldError id="hc-phone" message={errors["hc-phone"]} />
           <p id="hc-phone-hint" className="mt-1.5 text-xs text-faint">With country code, e.g. +971 for the UAE.</p>
         </div>
         <div className="sm:col-span-2">

@@ -10,7 +10,7 @@ import WhatsAppLink from "@/components/ui/WhatsAppLink";
 import { useFocusTrap } from "@/lib/focusTrap";
 import Honeypot from "@/components/forms/Honeypot";
 import FieldError from "@/components/forms/FieldError";
-import { EMAIL_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
+import { EMAIL_PATTERN, PHONE_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
 
 const POPUP_MESSAGE =
   "Hi Bilal, I found you through bilalshafqat.com and wanted to ask about a project.";
@@ -248,17 +248,22 @@ export default function LeadFormPopup() {
 
                   <div>
                     <label htmlFor="lead-phone" className="text-xs font-medium text-muted">
-                      Phone (optional)
+                      Phone or WhatsApp
                     </label>
                     <input
                       id="lead-phone"
+                      {...fieldProps("lead-phone")}
+                      aria-describedby={errors["lead-phone"] ? "lead-phone-error" : "lead-phone-hint"}
                       name="phone"
                       type="tel"
+                      pattern={PHONE_PATTERN}
+                      maxLength={40}
                       autoComplete="tel"
+                      required
                       className="mt-1.5 w-full rounded-xl surface-2 px-4 py-2.5 text-sm text-ink placeholder:text-faint outline-none transition focus:border-gold/50 focus:ring-2 focus:ring-gold/20"
                       placeholder="+971 5X XXX XXXX"
-                      aria-describedby="lead-phone-hint"
                     />
+                    <FieldError id="lead-phone" message={errors["lead-phone"]} />
                     <p id="lead-phone-hint" className="mt-1 text-xs text-faint">With country code, e.g. +971 for the UAE.</p>
                   </div>
 

@@ -5,6 +5,7 @@ import { ALLOWED_SERVICES, ALLOWED_BUDGETS, ALLOWED_TIMELINES, ALLOWED_GOALS } f
 import { HEALTH_CHECK_SERVICE, HEALTH_CHECK_SOURCE } from "@/data/leadOptions";
 import { normaliseWebsite, WEBSITE_URL_MAX } from "@/lib/websiteUrl";
 import { HONEYPOT_FIELD } from "@/lib/honeypot";
+import { isValidPhone, PHONE_MESSAGE } from "@/lib/phone";
 
 /** Every answer from this route, success or refusal, carries `no-store`: a
  *  response about one person's enquiry must never be cached by a browser, a
@@ -437,7 +438,8 @@ export async function POST(request: Request) {
   // characters before it goes anywhere. Nothing below is used as received.
   const name = clean(body.name, LIMITS.name);
   const email = clean(body.email, LIMITS.email);
-  const phone = normalisePhone(clean(body.phone, LIMITS.phone));
+  const rawPhone = clean(body.phone, LIMITS.phone);
+  const phone = normalisePhone(rawPhone);
   const message = clean(body.message, LIMITS.message, true);
 
   if (!name || !email) {
@@ -451,6 +453,16 @@ export async function POST(request: Request) {
     logRejection("invalid_email", ip);
     return json(
       { success: false, error: "That email address doesn't look right." },
+      { status: 400 }
+    );
+  }
+  // Required on every form since 2026-12-21 (src/lib/phone.ts): an enquiry
+  // with an email only was rarely answered. The forms check the same rule, so
+  // only a stale cached form or a hand-made request reaches this.
+  if (!isValidPhone(rawPhone)) {
+    logRejection(rawPhone ? "invalid_phone" : "missing_phone", ip);
+    return json(
+      { success: false, error: PHONE_MESSAGE },
       { status: 400 }
     );
   }
