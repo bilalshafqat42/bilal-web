@@ -108,11 +108,11 @@ export default function Footer() {
           {/* Brand and contact. */}
           <div className="mb-10 max-w-sm md:col-span-2 md:mb-0 lg:col-span-1">
             <Image
-              src="/logo/bilal-square-light.svg"
+              src="/logo/full-logo-white.svg"
               alt="Bilal Shafqat"
-              width={382}
-              height={642}
-              className="h-14 w-auto"
+              width={546}
+              height={112}
+              className="h-10 w-auto"
             />
             <p className="mt-5 text-sm leading-relaxed text-muted">
               Bilal Shafqat is a{" "}

@@ -6,7 +6,8 @@ import { SITE_NAME } from "@/lib/site";
  * by Next. Until 2026-10-19 there was none, and /favicon.ico and the Apple
  * touch icon were missing too: each request got the 90KB 404 page.
  *
- * The icons are rendered from `public/logo/bs.svg` (the "Bs." mark), the same
+ * The icons are rendered from `public/logo/bs-favicon.svg` (the "B." tile, new
+ * logo 2026-12-28), the same
  * file as `src/app/icon.svg`. Regenerate them from that file if the mark
  * changes; do not hand-edit the PNGs.
  */

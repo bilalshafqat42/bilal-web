@@ -90,7 +90,7 @@ export const metadata: Metadata = {
     images: [OG_IMAGE_URL],
   },
   icons: {
-    icon: "/logo/bs.svg",
+    icon: "/logo/bs-favicon.svg",
     apple: "/apple-touch-icon.png",
   },
   // Search Console verification. Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION to the

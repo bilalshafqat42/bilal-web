@@ -478,15 +478,16 @@ export default function NavBar({ menu }: { menu: MenuColumn[] }) {
     >
       <div className="nav-shell mx-auto flex w-full items-center justify-between px-6 lg:px-10">
         <Link href="/" className="shrink-0" aria-label="Bilal Shafqat, home">
-          {/* The wordmark is white, so it needs a dark cut for the light bar.
-              Same file with the 15 white fills swapped; the gold badge is
-              untouched in both. */}
+          {/* New logo (2026-12-28): the "B." tile plus "Bilal Shafqat.".
+              full-loog.svg is the dark-ink original for the white bar;
+              full-logo-white.svg is the same file with the name and tile
+              inverted for the dark floating pill. */}
           <Image
             key={light ? "dark" : "light"}
-            src={light ? "/logo/bs-logo-dark.svg" : "/logo/bs-logo.svg"}
+            src={light ? "/logo/full-loog.svg" : "/logo/full-logo-white.svg"}
             alt="Bilal Shafqat"
-            width={161}
-            height={63}
+            width={546}
+            height={112}
             // Eager, not preloaded (was the deprecated `priority`). A preload
             // link for the logo on every page competed with each page's real
             // LCP image for the first bytes (audit batch 2, 2026-10-24).
@@ -655,10 +656,10 @@ export default function NavBar({ menu }: { menu: MenuColumn[] }) {
         >
           <div className="sticky top-0 flex h-[68px] items-center justify-between border-b border-border bg-bg px-6">
             <Image
-              src="/logo/bs-logo.svg"
+              src="/logo/full-logo-white.svg"
               alt="Bilal Shafqat"
-              width={161}
-              height={63}
+              width={546}
+              height={112}
               className="h-8 w-auto"
             />
             <button
