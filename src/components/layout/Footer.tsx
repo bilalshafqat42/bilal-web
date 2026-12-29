@@ -108,9 +108,9 @@ export default function Footer() {
           {/* Brand and contact. */}
           <div className="mb-10 max-w-sm md:col-span-2 md:mb-0 lg:col-span-1">
             <Image
-              src="/logo/full-logo-white.svg"
+              src="/logo/bilal-shafqat-logo-light.svg"
               alt="Bilal Shafqat"
-              width={546}
+              width={550}
               height={112}
               className="h-10 w-auto"
             />

@@ -777,11 +777,12 @@ main > .section-pad:not([class*="bg-"]) + .section-pad:not([class*="bg-"]) {
    lockup is shifted by `transform`. Neither counts as a layout shift. */
 .logo-intro {
   /* One size drives the whole lockup: the tile's height (--li-h). The rest is
-     the full logo's own proportions: tile 112, gap 20, name 414 wide and 64
-     tall. The lockup is 546/112 = 4.875 tiles wide, so on a 360px phone 16vw
-     (57.6px) gives 281px, inside the 328px between 16px gutters. */
+     the full logo's own proportions: tile 112, gap 28, name 410 wide on the
+     same 112-unit height. The lockup is 550/112 = 4.91 tiles wide, so on a
+     360px phone 16vw (57.6px) gives 283px, inside the 328px between 16px
+     gutters. */
   --li-h: min(4rem, 16vw);
-  --li-gap: calc(var(--li-h) * 20 / 112);
+  --li-gap: calc(var(--li-h) * 28 / 112);
   position: fixed;
   inset: 0;
   z-index: 90;
@@ -830,8 +831,8 @@ main > .section-pad:not([class*="bg-"]) + .section-pad:not([class*="bg-"]) {
 
 .logo-intro-word {
   display: block;
-  height: calc(var(--li-h) * 64 / 112);
-  width: calc(var(--li-h) * 414 / 112);
+  height: var(--li-h);
+  width: calc(var(--li-h) * 410 / 112);
 }
 
 @media (min-width: 640px) {
