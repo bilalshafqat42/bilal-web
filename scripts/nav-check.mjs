@@ -62,7 +62,7 @@ check(
 );
 
 const short = await page.eval(`[...document.querySelectorAll(".navbar-bar a, .navbar-bar button")]
-  .filter((e) => e.offsetParent && e.getBoundingClientRect().height < 56).map((e) => e.textContent.trim() || e.getAttribute("aria-label"))`);
+  .filter((e) => e.checkVisibility({ visibilityProperty: true }) && e.getBoundingClientRect().height < 56).map((e) => e.textContent.trim() || e.getAttribute("aria-label"))`);
 check("Every visible link and button in the bar is at least 56px tall", short.length === 0, short.join(", "));
 
 const panelState = () => page.eval(`(() => { const b = document.querySelector('button[aria-label="Services menu"]');
@@ -86,6 +86,31 @@ check("Focus ring in the light navbar: 3px ink, 3px gap", ring === "rgb(11, 11, 
 await press("Enter");
 let st = await panelState();
 check("Enter on the arrow opens the panel", st.expanded === "true" && st.visible === "visible", JSON.stringify(st));
+// Layout of the open menu: even spacing, a visible open state, and a panel
+// that lines up with the bar above it.
+// Wait out the 150ms colour fade first.
+await new Promise((r) => setTimeout(r, 300));
+const look = await page.eval(`(() => {
+  const textBox = (el) => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect(); };
+  const nav = document.querySelector('nav[aria-label="Main"]');
+  const arrow = nav.querySelector('button svg').getBoundingClientRect();
+  const work = textBox(nav.querySelector('a[href="/portfolio"]'));
+  const about = textBox(nav.querySelector('a[href="/about"]'));
+  const btn = nav.querySelector('button[aria-label="Services menu"]');
+  const panel = document.getElementById(btn.getAttribute("aria-controls")).getBoundingClientRect();
+  const bar = document.querySelector(".navbar-bar").getBoundingClientRect();
+  const logo = document.querySelector('.navbar-bar a[href="/"] img').getBoundingClientRect();
+  const first = textBox(document.getElementById(btn.getAttribute("aria-controls")).querySelector("a"));
+  return { gapA: Math.round(work.left - arrow.right), gapB: Math.round(about.left - work.right),
+    openBg: getComputedStyle(btn.parentElement).backgroundColor,
+    panelEdges: [Math.round(panel.left - bar.left), Math.round(bar.right - panel.right)],
+    textVsLogo: Math.round(first.left - logo.left) };
+})()`);
+check("Services, Work and About are evenly spaced", Math.abs(look.gapA - look.gapB) <= 2, `arrow>Work ${look.gapA}px, Work>About ${look.gapB}px`);
+check("Services shows a grey background while open", look.openBg === "rgb(240, 240, 242)", look.openBg);
+check("Panel is exactly the bar's width", look.panelEdges.join() === "0,0", look.panelEdges.join());
+check("Panel text lines up with the logo", Math.abs(look.textVsLogo) <= 1, `${look.textVsLogo}px`);
+
 await press("Tab");
 check("Tab after opening goes into the panel", (await active()) === "Paid Marketing", await active());
 await shot("desktop-services-panel");

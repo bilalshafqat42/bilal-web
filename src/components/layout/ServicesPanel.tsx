@@ -21,7 +21,8 @@ import { ChevronDown } from "lucide-react";
  * click anything).
  *
  * The panel positions against the floating bar, its nearest positioned
- * ancestor, so it is exactly the bar's width. Nothing between the two may be
+ * ancestor; `-inset-x-px` reaches over the bar's 1px border, so the two cards
+ * are exactly the same width. Nothing between the two may be
  * `relative`.
  */
 export default function ServicesPanel({ children }: { children: React.ReactNode }) {
@@ -67,7 +68,7 @@ export default function ServicesPanel({ children }: { children: React.ReactNode 
         aria-controls={panelId}
         aria-label="Services menu"
         onClick={() => setOpen((o) => !o)}
-        className="inline-flex h-14 w-7 items-center justify-center rounded-control text-brand-ink transition-colors hover:bg-brand-light-grey"
+        className="inline-flex h-14 items-center rounded-control pl-1 pr-3 text-brand-ink"
       >
         <ChevronDown
           size={18}
@@ -81,7 +82,7 @@ export default function ServicesPanel({ children }: { children: React.ReactNode 
         onClick={(e) => {
           if ((e.target as Element).closest("a")) setOpen(false);
         }}
-        className={`absolute inset-x-0 top-full mt-2 max-h-[calc(100dvh-7rem)] overflow-y-auto rounded-panel border border-brand-line bg-brand-white text-brand-ink shadow-float transition-[opacity,translate] duration-150 motion-reduce:transition-none ${
+        className={`absolute -inset-x-px top-full mt-2 max-h-[calc(100dvh-7rem)] overflow-y-auto rounded-panel border border-brand-line bg-brand-white text-brand-ink shadow-float transition-[opacity,translate] duration-150 motion-reduce:transition-none ${
           open ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
         }`}
       >

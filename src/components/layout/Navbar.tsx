@@ -25,9 +25,6 @@ import { primaryLinks } from "@/data/navigation";
  * centre (a three-column grid with equal outer columns), booking button
  * right. Below 1200px: logo and the Menu button, plus the booking button from
  * 768px. Below 768px the booking button moves to `MobileBookBar`.
- *
- * The file keeps its old name, `NavBar.tsx`: macOS file systems treat
- * `Navbar.tsx` as the same file.
  */
 export default function Navbar() {
   return (
@@ -39,17 +36,25 @@ export default function Navbar() {
 
         <nav aria-label="Main" className="hidden items-center gap-2 desk:flex">
           {primaryLinks.map((link) => {
-            // Services carries the panel's arrow, 8px from the word: the link
-            // gives up its right padding and the arrow button is narrow.
+            // Services and its arrow read as one item: one hover and one grey
+            // "open" background across both, and the arrow keeps the same
+            // 12px trailing space as Work and About, so all three sit evenly.
             const services = link.href === "/services";
             return (
-              <div key={link.href} className="flex items-center">
+              <div
+                key={link.href}
+                className={
+                  services
+                    ? "flex items-center rounded-control transition-colors hover:bg-brand-light-grey has-[[aria-expanded=true]]:bg-brand-light-grey"
+                    : "flex items-center"
+                }
+              >
                 <NavLink
                   href={link.href}
                   match={link.match}
                   dot
-                  className={`inline-flex h-14 items-center rounded-control font-display text-lg transition-colors hover:bg-brand-light-grey ${
-                    services ? "pl-3 pr-1" : "px-3"
+                  className={`inline-flex h-14 items-center rounded-control font-display text-lg transition-colors ${
+                    services ? "pl-3 pr-1" : "px-3 hover:bg-brand-light-grey"
                   }`}
                 >
                   {link.label}
