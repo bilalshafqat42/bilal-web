@@ -17,7 +17,7 @@
     },
     {
       "t": "p",
-      "v": "I build cross-platform, in React Native. I have tried to write this so you could use it to argue against me."
+      "v": "I build cross-platform, in [[React Native|/services/react-native-development]]. I have tried to write this so you could use it to argue against me."
     },
     {
       "t": "h2",
@@ -29,7 +29,7 @@
     },
     {
       "t": "p",
-      "v": "Build the app twice. Once for iOS in Swift, once for Android in Kotlin. Two codebases, often two developers, two sets of everything."
+      "v": "Build the app twice. Once for [[iOS|/services/ios-app-development]] in Swift, once for [[Android|/services/android-app-development]] in Kotlin. Two codebases, often two developers, two sets of everything."
     },
     {
       "t": "p",

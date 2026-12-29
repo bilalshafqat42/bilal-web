@@ -121,7 +121,7 @@ export default function Footer() {
                   keyword link on the site now backs the same page.
                   `py-1` grows the inline link's tap area without changing the
                   paragraph's line height. */}
-              <Link href="/freelance-digital-marketer-vs-agency-dubai" className="py-1 text-ink underline-offset-4 transition-colors hover:text-gold hover:underline">
+              <Link href="/freelance-digital-marketer-vs-agency-dubai" className="py-1 text-ink underline decoration-gold/50 underline-offset-4 transition-colors hover:text-gold">
                 freelance digital marketer in Dubai
               </Link>
               : paid marketing, websites and apps, design, and the CRM automation
