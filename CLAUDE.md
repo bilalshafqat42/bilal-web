@@ -54,6 +54,50 @@ Two rules they encode, both learned the hard way:
   satisfies the keyword "mobile app development dubai". Literal matching marked
   a page down for being written in English (roadmap 358).
 
+## Components and design rules
+
+The header, menus and buttons are shared components, so the design stays the
+same on every page. Do not hand-roll a copy.
+
+- **Button** (`src/components/ui/Button.tsx`): props `children`, `href`,
+  `variant` (`primary` yellow, `dark` ink, `light` grey), `size` (`md` 56px,
+  `lg` 64px), `fullWidth`, `data-cta`. With `href` it is a link (next/link for
+  internal routes); without it, a `<button>` with `type`, `onClick`, `disabled`.
+- **BookButton**: wraps Button. The text "Book a free consultation" and the
+  link `/appointment` are written only here; pages may override text, link and
+  `data-cta`.
+- **Logo**, **NavLink**, **ServicesPanel**, **MobileMenu**, **MobileBookBar**,
+  **Navbar**: in `src/components/ui` and `src/components/layout`. Navbar and
+  MobileBookBar are added once, in `src/app/layout.tsx`.
+- **Every menu and footer link lives in `src/data/navigation.ts`.** Add or
+  rename a link there, never inside a component.
+- Pages never pass colours, corners or font sizes to Button or BookButton.
+  `className` is for outside spacing (margin) only. `npm run button-check`
+  fails on anything else.
+- Colours use the `brand-` tokens in `globals.css` (`brand-ink`, `brand-yellow`
+  and so on), because plain `ink` is the site's light text colour. Yellow is
+  flat, never a gradient, and text on yellow is always ink.
+- Corners: `rounded-control` (12px) for controls, `rounded-panel` (20px) for
+  the navbar and panels. No pill shapes.
+- Fonts: Geist 500 for headings, logo, menu and buttons; Inter 400/500 for
+  body. Only those weights load, so bold renders at 500.
+- Server components by default. `"use client"` only where state is needed, and
+  keep those files small. Menu links must stay in the server HTML while closed.
+- No new packages without asking.
+
+Before and after any header, footer or layout change:
+
+```
+npm run seo-record -- --base <url> --out before     # main content, meta, links
+npm run seo-compare -- before after                 # fails on anything outside header/footer
+zsh scripts/lighthouse-median.sh <url> <label> / /services/seo   # 3 runs, median
+npm run screens -- --base <url> --out <label>       # 1440/1280/1024/768/390
+npm run nav-check -- --base <url>                   # keyboard, menus, booking bar
+```
+
+Records go in `.seo-records/` (ignored by Git). A Lighthouse drop of more than
+3 points must be explained before going live.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know

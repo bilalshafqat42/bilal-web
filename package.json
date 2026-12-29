@@ -30,7 +30,12 @@
     "morning": "zsh scripts/morning.sh --force",
     "ranking-guard": "node scripts/ranking-guard.mjs",
     "cards": "node scripts/post-cards.mjs && node scripts/render-cards.mjs",
-    "replay-leads": "node scripts/replay-leads.mjs"
+    "replay-leads": "node scripts/replay-leads.mjs",
+    "seo-record": "node scripts/seo-record.mjs",
+    "seo-compare": "node scripts/seo-compare.mjs",
+    "button-check": "node scripts/button-check.mjs",
+    "screens": "node scripts/screens.mjs",
+    "nav-check": "node scripts/nav-check.mjs"
   },
   "dependencies": {
     "gsap": "^3.15.1",

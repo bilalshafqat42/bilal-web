@@ -1,5 +1,5 @@
 import type { Accent, Faq } from "./types";
-import { serviceMenuColumns, type MenuColumn } from "./menu";
+import { serviceMenuSlugs } from "./navigation";
 import { yearsExperience } from "@/lib/site";
 
 /**
@@ -7,10 +7,9 @@ import { yearsExperience } from "@/lib/site";
  * at their sections.
  *
  * Split out of `pillars.ts` on 2026-10-13, which had grown to 1,312 lines. The
- * menu and the page still read from one array here, so they cannot describe
- * different things. What changed is that the client never imports it: the
- * header receives `buildServiceMenu()` as props instead. `pillars.ts`
- * re-exports everything below, so existing imports keep working.
+ * client never imports it. Which of these pages are in the Services menu is
+ * decided by `navigation.ts` (2026-12-29), which also holds the menu labels.
+ * `pillars.ts` re-exports everything below, so existing imports keep working.
  */
 
 export type MegaMenuItem = {
@@ -31,15 +30,6 @@ export type MegaMenuGroup = {
   intro: string;
   metaTitle: string;
   metaDescription: string;
-  /** The "Typical timeline" line in the Services menu preview rail.
-   *
-   *  **Only set where this site already publishes the answer**, and each one
-   *  below names the FAQ it is condensed from. A timeline is a service promise:
-   *  inventing one would be the same fault as the prototype's fabricated
-   *  "Recent work" figures, which were dropped for the same reason. Seven of
-   *  the fifteen have no published answer and show no timeline rather than a
-   *  guessed one. */
-  railTimeline?: string;
   faqs: Faq[];
   items: MegaMenuItem[];
   /** The page this one sits under, by slug. Added 2026-10-16 with the CMS and
@@ -101,7 +91,7 @@ export function categoryAncestors(slug: string): MegaMenuGroup[] {
  *  it: they are reached from the CMS hub, its siblings and the footer, so the
  *  menu keeps one entry per buyer decision rather than one per tool. */
 export function isInServiceMenu(slug: string): boolean {
-  return serviceMenuColumns.some((c) => c.slugs.includes(slug));
+  return serviceMenuSlugs.has(slug);
 }
 
 /** Service pages listed in the menu, in data order. What /services shows as
@@ -186,7 +176,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Freelance paid marketing in Dubai across Google, Meta, TikTok and LinkedIn, with conversion tracking from day one and cost per lead reporting.",
     // Condensed from "How long before the numbers mean anything?"
-    railTimeline: "Two to four weeks before the numbers mean anything",
     faqs: [
       {
         question: "Which platforms do you manage?",
@@ -247,7 +236,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Google Ads in Dubai managed by a freelancer, with tracking built before the spend starts and reporting in enquiries rather than clicks.",
     // Condensed from "How soon will I see results?"
-    railTimeline: "Clicks immediately, useful conclusions in weeks",
     faqs: [
       {
         question: "What budget do I need to start?",
@@ -477,7 +465,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Web development in Dubai by a freelance web developer: Next.js and WordPress sites, landing pages and custom tools, built around the ads.",
     // Condensed from "How long does a website take?"
-    railTimeline: "Landing page two weeks, a full site four to eight",
     faqs: [
       {
         question: "What do you build with?",
@@ -869,7 +856,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Mobile app development in Dubai: React Native for iOS and Android, with the back end, analytics and launch campaign built in. Real client work.",
     // Condensed from "How long does an app take?"
-    railTimeline: "Months rather than weeks, scope decides",
     // 2026-10-19: "mobile app developer dubai" (720 a month) is given to this
     // page rather than to the article on choosing one or the iOS and Android
     // pages, which split it between them. The intro's last sentence and this
@@ -1333,7 +1319,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Freelance graphic designer in Dubai: logo design, colour and typography systems, brand guidelines, company profiles and pitch decks.",
     // Condensed from "How long does a brand project take?"
-    railTimeline: "Two to four weeks for an identity with guidelines",
     faqs: [
       {
         question: "Do we need a full rebrand?",
@@ -1676,7 +1661,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Freelance SEO consultant in Dubai covering technical SEO, local search and AI visibility, measured against enquiries rather than rankings.",
     // Condensed from "How long does SEO take in Dubai?"
-    railTimeline: "Weeks for technical fixes, six to twelve months for rankings",
     faqs: [
       {
         question: "Can you get me to number one?",
@@ -1887,7 +1871,6 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     metaDescription:
       "Freelance video editor in Dubai, plus conversion rate optimisation, landing page audits and A/B testing on the pages that video sends traffic to.",
     // Condensed from "How long does a video take?"
-    railTimeline: "Days from supplied footage, not weeks",
     faqs: [
       {
         question: "What kind of video do you edit?",
@@ -1912,41 +1895,3 @@ export const megaMenuGroups: MegaMenuGroup[] = [
     ],
   },
 ];
-
-/**
- * The Services menu as the header renders it: three columns, each service
- * reduced to the handful of fields the menu and its preview rail read.
- *
- * Server-side only. The result is passed to the header as props, so the client
- * receives roughly fifteen titles and sentences rather than this whole file.
- * A slug in `serviceMenuColumns` with no matching group is dropped, as the
- * header did before.
- */
-export function buildServiceMenu(): MenuColumn[] {
-  return serviceMenuColumns.map((column) => ({
-    title: column.title,
-    services: column.slugs.flatMap((slug) => {
-      const group = getCategoryBySlug(slug);
-      if (!group) return [];
-      return [
-        {
-          slug: group.slug,
-          title: group.title,
-          accent: group.accent,
-          summary: firstSentence(group.intro),
-          points: group.items.slice(0, 3).map((item) => item.title),
-          ...(group.railTimeline ? { timeline: group.railTimeline } : {}),
-          ...(column.subLabels?.[slug] ? { subLabel: column.subLabels[slug] } : {}),
-        },
-      ];
-    }),
-  }));
-}
-
-/** The first sentence of a page's intro, which is written as a standalone
- *  opening line on every one of the fifteen. Split on a full stop followed by
- *  whitespace, so "Next.js" and "4.6x" survive. */
-function firstSentence(text: string): string {
-  const match = text.match(/^.*?[.?!](?=\s|$)/);
-  return (match ? match[0] : text).trim();
-}

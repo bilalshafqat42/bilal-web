@@ -20,3 +20,7 @@ _incoming
 # of these would be a year of noise in the history for no benefit.
 .seo-snapshots/
 .post-cards/
+
+# Before/after SEO records from `npm run seo-record`. Measurements of a build,
+# kept across branch switches so a "before" survives the change it measures.
+.seo-records/

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import Nav from "@/components/layout/Nav";
+import { Geist, Inter } from "next/font/google";
+import Navbar from "@/components/layout/Navbar";
+import MobileBookBar from "@/components/layout/MobileBookBar";
 import Footer from "@/components/layout/Footer";
 import LeadFormPopup from "@/components/forms/LeadFormPopup";
 import SiteEvents from "@/components/seo/SiteEvents";
@@ -13,6 +15,15 @@ import ContactClickTracker from "@/components/seo/ContactClickTracker";
 import RouteHistory from "@/components/seo/RouteHistory";
 import { SITE_URL, OG_IMAGES, OG_IMAGE_URL, HOME_TITLE, HOME_DESCRIPTION as SITE_DESCRIPTION } from "@/lib/site";
 import "./globals.css";
+
+/* Self-hosted by next/font: the files are fetched once at build time and
+ * served from this site, so no visitor's browser calls Google. Only the
+ * weights the design uses (Geist 500; Inter 400 and 500), `swap` so text shows
+ * at once in the fallback face, and the size-adjusted fallback next/font
+ * generates keeps the swap from shifting the layout. Exposed as CSS variables
+ * and picked up by --font-display and --font-sans in globals.css. */
+const geist = Geist({ subsets: ["latin"], weight: "500", display: "swap", variable: "--font-geist" });
+const inter = Inter({ subsets: ["latin"], weight: ["400", "500"], display: "swap", variable: "--font-inter" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -138,7 +149,7 @@ export default function RootLayout({
     // switches it off during a route change unless this attribute is present,
     // so every page change smooth-scrolled to the top (Next 16 upgrade guide,
     // "Scroll Behavior Override"; audit batch 2).
-    <html lang="en" className="h-full antialiased" data-scroll-behavior="smooth">
+    <html lang="en" className={`${geist.variable} ${inter.variable} h-full antialiased`} data-scroll-behavior="smooth">
       <body className="min-h-full flex flex-col bg-bg text-ink">
         {/* The logo splash. First in <body> so it arrives in the first bytes
          * of HTML, before the page it covers can paint. In the layout, not the
@@ -175,17 +186,16 @@ export default function RootLayout({
          *
          * They were imported individually into all 17 page templates plus
          * `DisciplinePage`, so every client-side navigation unmounted and
-         * remounted them: the `.header-enter` drop-in from item 199 replayed on
-         * every route change and the floating-pill state from item 201 reset,
-         * which is not what a persistent header does. Rendering them around
-         * `{children}` keeps one instance for the life of the visit, so the
-         * entrance plays once, as designed.
+         * remounted them. Rendering them around `{children}` keeps one
+         * instance for the life of the visit, and no page can carry its own
+         * copy. The phone booking bar is here for the same reason.
          *
          * `not-found.tsx` gets them from here too, which is why it no longer
          * renders its own. */}
-        <Nav />
+        <Navbar />
         {children}
         <Footer />
+        <MobileBookBar />
         <SpotlightSearch />
         <WhatsAppFloat />
         <LeadFormPopup />

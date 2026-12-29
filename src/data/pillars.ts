@@ -6,7 +6,7 @@ import type { MegaMenuItem } from "./serviceCategories";
 // the 2026-10-13 split. New code should import from the module that owns the
 // thing: `types.ts`, `menu.ts` (client-safe) or `serviceCategories.ts`.
 export type { Accent, Faq, LedgerTag } from "./types";
-export { accentClasses, serviceMenuColumns, type ServiceMenuColumn } from "./menu";
+export { accentClasses } from "./menu";
 export * from "./serviceCategories";
 
 export type PillarSection = {

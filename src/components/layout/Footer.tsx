@@ -1,6 +1,15 @@
 import Link from "next/link";
-import Image from "next/image";
-import { megaMenuGroups, serviceMenuColumns, subPagesOf } from "@/data/pillars";
+import Logo from "@/components/ui/Logo";
+import SearchButton from "@/components/ui/SearchButton";
+import {
+  footerBuildLinks,
+  footerCompanyLinks,
+  footerMarketingLinks,
+  footerWorkLinks,
+  privacyLink,
+  specialistLinks,
+  type NavItem,
+} from "@/data/navigation";
 import SocialLinks from "@/components/ui/SocialLinks";
 import CtaButton from "@/components/ui/CtaButton";
 import FooterWordmark from "@/components/layout/FooterWordmark";
@@ -39,51 +48,15 @@ import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_HREF, SITE_PHONE_ALT, SITE_PHONE_ALT
  * text, not links, and stated on /about).
  */
 
-/** The two Services columns: Marketing as the menu orders it, then Design and
- *  Development together so the two columns are close in height. */
-function menuLinks(title: string) {
-  const column = serviceMenuColumns.find((c) => c.title === title);
-  return (column?.slugs ?? [])
-    .map((slug) => megaMenuGroups.find((g) => g.slug === slug))
-    .filter((g): g is NonNullable<typeof g> => Boolean(g))
-    .map((g) => ({ label: g.title, href: `/services/${g.slug}` }));
-}
-
-const marketingLinks = menuLinks("Marketing");
-const buildLinks = [...menuLinks("Design"), ...menuLinks("Development")];
-
-/** Pages reached only from their hub and here: derived, so a new platform page
- *  appears without this file being touched. */
-const platformLinks = serviceMenuColumns
-  .flatMap((c) => c.slugs)
-  .flatMap((slug) => subPagesOf(slug))
-  .filter((g, i, all) => all.findIndex((x) => x.slug === g.slug) === i)
-  .map((g) => ({ label: g.shortTitle ?? g.title, href: `/services/${g.slug}` }));
-
-const workLinks = [
-  { label: "Homemaid", href: "/portfolio/homemaid" },
-  { label: "AKS Chemicals", href: "/portfolio/aks-chemicals" },
-  { label: "Texdale", href: "/portfolio/texdale" },
-  { label: "NextGen HR", href: "/portfolio/nextgen-hr" },
-  { label: "Real estate marketing", href: "/real-estate-marketing" },
-  { label: "All work", href: "/portfolio" },
-];
-
-const companyLinks = [
-  { label: "About", href: "/about" },
-  { label: "Process", href: "/process" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Writing", href: "/blog" },
-  { label: "FAQ", href: "/faq" },
-  { label: "Free website health check", href: "/free-website-health-check" },
-  { label: "Contact", href: "/contact" },
-];
+/* Every link list comes from `src/data/navigation.ts` (2026-12-29), the same
+ * file the header reads. The two service columns are the menu's five groups,
+ * two and three to a column; the Platforms row is the 14 specialist pages. */
 
 // Every link is at least 24px tall (WCAG 2.5.8), as the old footer was.
 const LINK =
   "inline-flex min-h-6 items-center text-sm text-muted transition-colors hover:text-gold";
 
-function LinkList({ links }: { links: { label: string; href: string }[] }) {
+function LinkList({ links }: { links: NavItem[] }) {
   return (
     <ul className="space-y-2 md:mt-5">
       {links.map((l) => (
@@ -107,13 +80,7 @@ export default function Footer() {
         <div className="grid gap-x-10 md:grid-cols-2 md:gap-y-12 lg:grid-cols-[1.35fr_2fr_0.9fr_0.9fr]">
           {/* Brand and contact. */}
           <div className="mb-10 max-w-sm md:col-span-2 md:mb-0 lg:col-span-1">
-            <Image
-              src="/logo/bilal-shafqat-logo-light.svg"
-              alt="Bilal Shafqat"
-              width={550}
-              height={112}
-              className="h-10 w-auto"
-            />
+            <Logo tone="light" height={40} />
             <p className="mt-5 text-sm leading-relaxed text-muted">
               Bilal Shafqat is a{" "}
               {/* Points at the vs-agency article since 2026-12-03: Google ranks
@@ -155,33 +122,31 @@ export default function Footer() {
               so the phone footer is four short rows, not 30 links. */}
           <div className="grid gap-x-10 md:col-span-2 md:grid-cols-2 lg:col-span-1">
             <FooterSection title="Marketing">
-              <LinkList links={marketingLinks} />
+              <LinkList links={footerMarketingLinks} />
             </FooterSection>
             <FooterSection title="Design & Development">
-              <LinkList links={buildLinks} />
+              <LinkList links={footerBuildLinks} />
             </FooterSection>
           </div>
           <FooterSection title="Work">
-            <LinkList links={workLinks} />
+            <LinkList links={footerWorkLinks} />
           </FooterSection>
           <FooterSection title="Company">
-            <LinkList links={companyLinks} />
+            <LinkList links={footerCompanyLinks} />
           </FooterSection>
         </div>
 
         {/* Platform pages, one quiet row. */}
-        {platformLinks.length ? (
-          <div className="mt-14 border-t border-border pt-6">
-            <p className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
-              <span className="mr-1 text-faint">Platforms</span>
-              {platformLinks.map((l) => (
-                <Link key={l.href} href={l.href} className={LINK}>
-                  {l.label}
-                </Link>
-              ))}
-            </p>
-          </div>
-        ) : null}
+        <div className="mt-14 border-t border-border pt-6">
+          <p className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+            <span className="mr-1 text-faint">Platforms</span>
+            {specialistLinks.map((l) => (
+              <Link key={l.href} href={l.href} className={LINK}>
+                {l.label}
+              </Link>
+            ))}
+          </p>
+        </div>
 
         {/* Legal and social. `sm:pr-14` keeps the icons out from under the
             WhatsApp button. */}
@@ -191,9 +156,12 @@ export default function Footer() {
               January and costs no JavaScript. */}
           <p className="flex flex-wrap items-center gap-x-5 gap-y-1">
             <span>© {new Date().getFullYear()} {SITE_NAME}</span>
-            <Link href="/privacy" className="inline-flex min-h-6 items-center transition-colors hover:text-gold">
-              Privacy Policy
+            <Link href={privacyLink.href} className="inline-flex min-h-6 items-center transition-colors hover:text-gold">
+              {privacyLink.label}
             </Link>
+            {/* The visible way into site search, which the header no longer
+                carries (2026-12-29). Cmd+K still opens it from anywhere. */}
+            <SearchButton className="inline-flex min-h-6 items-center transition-colors hover:text-gold" />
           </p>
           <SocialLinks />
         </div>
