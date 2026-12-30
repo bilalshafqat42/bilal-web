@@ -58,7 +58,7 @@
     },
     {
       "t": "p",
-      "v": "Native means building twice, once for each platform, in each platform's own language. Cross-platform means building once in something like React Native and shipping to both."
+      "v": "Native means building twice, once for each platform, in each platform's own language. Cross-platform means building once in something like [[React Native|/services/react-native-development]] and shipping to both."
     },
     {
       "t": "p",
@@ -94,7 +94,7 @@
     },
     {
       "t": "p",
-      "v": "Structure and flow first, then the interface. App design is not web design shrunk down. The patterns differ, iOS and Android have their own conventions, and the amount of screen you are designing for is small enough that every decision shows."
+      "v": "Structure and flow first, then the interface. App design is not web design shrunk down. The patterns differ, [[iOS|/services/ios-app-development]] and [[Android|/services/android-app-development]] have their own conventions, and the amount of screen you are designing for is small enough that every decision shows."
     },
     {
       "t": "h3",
@@ -179,7 +179,7 @@
     },
     {
       "t": "p",
-      "v": "App projects normally cost more than a website, because there is an app, a back end and two app stores to deal with. I quote a fixed price after a free call, based on the scope and your budget."
+      "v": "App projects normally cost more than a website, because there is an app, a [[back end|/services/app-backend-development]] and two app stores to deal with. I quote a fixed price after a free call, based on the scope and your budget."
     },
     {
       "t": "h2",

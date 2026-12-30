@@ -52,7 +52,7 @@
     },
     {
       "t": "p",
-      "v": "iOS and Android differ in navigation, permissions, notifications, background behaviour and what each store will allow. Even with one shared codebase, both have to be understood."
+      "v": "[[iOS|/services/ios-app-development]] and [[Android|/services/android-app-development]] differ in navigation, permissions, notifications, background behaviour and what each store will allow. Even with one shared codebase, both have to be understood."
     },
     {
       "t": "h3",
@@ -151,7 +151,7 @@
     },
     {
       "t": "p",
-      "v": "A React developer can learn React Native quickly and much of their knowledge transfers. What does not transfer is everything in the list above: releases, permissions, store review, offline behaviour. Ask specifically about those, not about the language."
+      "v": "A React developer can learn [[React Native|/services/react-native-development]] quickly and much of their knowledge transfers. What does not transfer is everything in the list above: releases, permissions, store review, offline behaviour. Ask specifically about those, not about the language."
     },
     {
       "t": "h3",
@@ -159,7 +159,7 @@
     },
     {
       "t": "p",
-      "v": "Cross-platform, usually one. Native, usually two, one per platform. Either way you also need a back-end, so check whether your developer covers it or whether that is a second hire."
+      "v": "Cross-platform, usually one. Native, usually two, one per platform. Either way you also need a [[back-end|/services/app-backend-development]], so check whether your developer covers it or whether that is a second hire."
     },
     {
       "t": "h3",

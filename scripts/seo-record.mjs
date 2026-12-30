@@ -39,7 +39,11 @@ const decode = (s) =>
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 
-const clean = (s) => decode(s.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+// Inline tags (a link inside a sentence, bold, code) join their text to the
+// words around them without a space, as a browser shows it: "back-end</a>,"
+// reads "back-end,". Every other tag separates words.
+const INLINE = /<\/?(?:a|abbr|b|code|em|i|kbd|mark|small|span|strong|sub|sup|time|u)\b[^>]*>/gi;
+const clean = (s) => decode(s.replace(INLINE, "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 
 const attr = (tag, name) => {
   const m = tag.match(new RegExp(`\\s${name}=(?:"([^"]*)"|'([^']*)')`, "i"));

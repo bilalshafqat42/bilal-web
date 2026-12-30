@@ -52,7 +52,7 @@
     },
     {
       "t": "p",
-      "v": "The front end is only half the build. The [[back end|/services/app-backend-development]] holds the data, the admin panel your team will use every day and the integrations. A developer who can't explain how a lead from your app will reach HubSpot, Zoho or Salesforce on day one is not the right hire for a marketing-driven product."
+      "v": "The front end is only half the build. The [[back end|/services/app-backend-development]] holds the data, the admin panel your team will use every day and the integrations. A developer who can't explain how a lead from your app will reach HubSpot, [[Zoho|/services/zoho-crm-integration]] or [[Salesforce|/services/salesforce-integration]] on day one is not the right hire for a marketing-driven product."
     },
     {
       "t": "h2",
