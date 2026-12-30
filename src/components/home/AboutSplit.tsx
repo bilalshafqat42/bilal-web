@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { useEffect, useRef, type CSSProperties } from "react";
 import { ArrowRight } from "lucide-react";
-import CtaButton from "@/components/ui/CtaButton";
 import { aboutFacts as FACTS } from "@/data/home";
 import { yearsExperience } from "@/lib/site";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * "About me", arriving over the pinned hero as you scroll.
@@ -408,7 +408,7 @@ export default function AboutSplit() {
               data-reveal
               className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8"
             >
-              <CtaButton href="/appointment">Book a free consultation</CtaButton>
+              <BookButton />
               <Link
                 href="/about"
                 className="tap-target group inline-flex items-center gap-2 text-sm font-semibold text-ink transition-opacity hover:opacity-70"

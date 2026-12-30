@@ -199,7 +199,7 @@ export default function HealthCheckForm() {
             <WhatsAppLink
               context="health-check-fallback"
               message={fallbackMessage()}
-              className="btn-primary mt-4 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold"
+              className="btn-primary mt-4 inline-flex items-center gap-2 rounded-control px-5 py-2.5 text-sm font-display"
             >
               <MessageCircle size={15} /> Send on WhatsApp
             </WhatsAppLink>
@@ -214,7 +214,7 @@ export default function HealthCheckForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="btn-primary mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold transition-shadow disabled:opacity-60 sm:w-auto"
+        className="btn-primary mt-6 inline-flex w-full items-center justify-center gap-2 rounded-control px-6 py-3.5 text-sm font-display disabled:opacity-60 sm:w-auto"
       >
         {status === "submitting" ? (
           <>

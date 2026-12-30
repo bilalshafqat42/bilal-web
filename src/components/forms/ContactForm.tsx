@@ -8,7 +8,6 @@ import { useLeadSubmit, TURNSTILE_ENABLED } from "@/lib/useLeadSubmit";
 import { CONTACT_OTHER_OPTION } from "@/data/leadOptions";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
 import Eyebrow from "@/components/ui/Eyebrow";
-import { secondaryButtonClass } from "@/components/ui/SecondaryButton";
 import Honeypot from "@/components/forms/Honeypot";
 import FieldError from "@/components/forms/FieldError";
 import { EMAIL_PATTERN, PHONE_PATTERN, useFieldErrors } from "@/lib/useFieldErrors";
@@ -125,7 +124,8 @@ export default function ContactForm({ serviceOptions }: { serviceOptions: Servic
         </p>
         <WhatsAppLink
           context="contact-form-success"
-          className={secondaryButtonClass("sm", "mt-6")}
+          button
+          className="mt-6"
         >
           <MessageCircle size={15} /> Message on WhatsApp
         </WhatsAppLink>
@@ -225,7 +225,7 @@ export default function ContactForm({ serviceOptions }: { serviceOptions: Servic
               <WhatsAppLink
                 context="contact-form-fallback"
                 message={fallbackMessage()}
-                className="btn-primary inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold"
+                className="btn-primary inline-flex items-center gap-2 rounded-control px-5 py-2.5 text-sm font-display"
               >
                 <MessageCircle size={15} /> Send on WhatsApp
               </WhatsAppLink>
@@ -243,7 +243,7 @@ export default function ContactForm({ serviceOptions }: { serviceOptions: Servic
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="btn-primary mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold transition-shadow disabled:opacity-60 sm:w-auto"
+        className="btn-primary mt-6 inline-flex w-full items-center justify-center gap-2 rounded-control px-6 py-3.5 text-sm font-display disabled:opacity-60 sm:w-auto"
       >
         {status === "submitting" ? (
           <>

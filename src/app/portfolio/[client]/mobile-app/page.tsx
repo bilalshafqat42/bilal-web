@@ -7,13 +7,13 @@ import { WorkProof } from "@/components/portfolio/ProofLoop";
 import Contact from "@/components/sections/Contact";
 import Reveal from "@/components/ui/Reveal";
 import FaqSection from "@/components/ui/FaqSection";
-import CtaButton from "@/components/ui/CtaButton";
 import PageOpener from "@/components/layout/PageOpener";
 import { getClient, routableClients, SHOW_DRAFTS } from "@/data/caseStudies";
 import { SITE_URL as SITE, jsonLdSafe } from "@/lib/schema";
 import { OG_IMAGES } from "@/lib/ogImage";
 import { clientContentDate } from "@/data/contentDates";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The mobile app case study.
@@ -189,7 +189,7 @@ export default async function MobileAppCaseStudy({ params }: Props) {
           actions={
             <div className="w-full">
               <div className="flex flex-wrap items-center gap-6">
-                <CtaButton href="/appointment">Book a free consultation</CtaButton>
+                <BookButton />
                 <Link
                   href="#screens"
                   className="tap-target inline-flex items-center gap-1.5 text-sm font-semibold text-ink underline decoration-1 underline-offset-[6px] transition-opacity hover:opacity-80"

@@ -7,7 +7,6 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Reveal, { RevealStagger, RevealItem } from "@/components/ui/Reveal";
 import FaqSection from "@/components/ui/FaqSection";
 import PageOpener from "@/components/layout/PageOpener";
-import CtaButton from "@/components/ui/CtaButton";
 import {
   disciplines,
   getDiscipline,
@@ -20,6 +19,7 @@ import { groupByDeliverable, deliverableAnchor, type Item } from "@/lib/portfoli
 import { SITE_URL, breadcrumbNode, faqNode, graph, ref, ID, jsonLdSafe } from "@/lib/schema";
 import { OG_IMAGES, OG_IMAGE_URL } from "@/lib/ogImage";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * One component behind every `/portfolio/{discipline}` page.
@@ -275,7 +275,7 @@ export default function DisciplinePage({ slug }: { slug: string }) {
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
               {/* Worded for the service this cut proves (2026-11-17), from the
                   service page it links to. */}
-              <CtaButton href={bookingHref(consultSlug)}>{consultLabel(consultSlug)}</CtaButton>
+              <BookButton href={bookingHref(consultSlug)}>{consultLabel(consultSlug)}</BookButton>
               <Link
                 href={d.serviceHref}
                 className="tap-target text-sm font-semibold text-ink underline decoration-gold/50 decoration-2 underline-offset-4 transition-colors hover:text-gold"

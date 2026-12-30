@@ -9,11 +9,11 @@ import ContactForm from "@/components/forms/ContactForm";
 import { pillars } from "@/data/pillars";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
 import SocialLinks from "@/components/ui/SocialLinks";
-import CtaButton from "@/components/ui/CtaButton";
 import { SITE_URL, breadcrumbNode, graph, ref, ID, jsonLdSafe } from "@/lib/schema";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_HREF, SITE_PHONE_ALT, SITE_PHONE_ALT_HREF } from "@/lib/contact";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 export const metadata: Metadata = pageMetadata({
   // "Digital Marketer & Developer" until 2026-10-13: two identities of equal
@@ -363,12 +363,12 @@ export default function ContactPage() {
                   {/* `/appointment`, not WhatsApp. This was the only "Book a
                       free consultation" on the site pointing somewhere else:
                       the label promised a booking and opened a chat window,
-                      bypassing the calendar entirely. `CtaButton` rather than a
+                      bypassing the calendar entirely. `BookButton` rather than a
                       hand-rolled `btn-primary`, so it cannot drift from the
                       other nine pages that use it. */}
                   <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-                    <CtaButton href="/appointment">Book a free consultation</CtaButton>
-                    <SecondaryButton href="/services">Browse services</SecondaryButton>
+                    <BookButton />
+                    <Button href="/services" variant="light" data-cta="secondary">Browse services</Button>
                   </div>
                 </div>
               </div>

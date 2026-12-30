@@ -1,10 +1,10 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import SocialLinks from "@/components/ui/SocialLinks";
-import CtaButton from "@/components/ui/CtaButton";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_HREF } from "@/lib/contact";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 export default function Contact() {
   return (
@@ -31,8 +31,8 @@ export default function Contact() {
               </p>
 
               <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-                <CtaButton href="/appointment">Book a free consultation</CtaButton>
-                <SecondaryButton href={`tel:${SITE_PHONE_HREF}`}>Call / WhatsApp</SecondaryButton>
+                <BookButton />
+                <Button href={`tel:${SITE_PHONE_HREF}`} variant="light" data-cta="secondary">Call / WhatsApp</Button>
               </div>
 
               <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted">

@@ -2,9 +2,8 @@ import Link from "next/link";
 import Image from "next/image";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Reveal from "@/components/ui/Reveal";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import type { WorkCard, WorkImage } from "@/data/workCards";
+import Button from "@/components/ui/Button";
 
 /**
  * The portfolio section, reusable on any page: a heading, project cards in an
@@ -159,9 +158,7 @@ export default function WorkShowcase({
               </div>
               {cta ? (
                 // The site's own outline button (2026-11-13), not a one-off.
-                <SecondaryButton href={cta.href} size="sm" className="hidden lg:inline-flex">
-                  All work
-                </SecondaryButton>
+                <div className="hidden lg:block"><Button href={cta.href} variant="light" data-cta="secondary">All work</Button></div>
               ) : null}
             </div>
           </Reveal>
@@ -185,10 +182,10 @@ export default function WorkShowcase({
           </div>
 
           {cta ? (
-            // The site's gold CtaButton (2026-11-13), the same button every
+            // The site's yellow Button (2026-12-30; CtaButton before), the same button every
             // other section closes with.
             <div className="mt-16 flex justify-center lg:mt-20">
-              <CtaButton href={cta.href}>{cta.label}</CtaButton>
+              <Button href={cta.href} data-cta="primary">{cta.label}</Button>
             </div>
           ) : null}
         </div>

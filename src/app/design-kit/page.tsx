@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import PageOpener from "@/components/layout/PageOpener";
 import Eyebrow from "@/components/ui/Eyebrow";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import Tag from "@/components/ui/Tag";
 import Surface from "@/components/ui/Surface";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -12,6 +10,8 @@ import BookingPanel from "@/components/portfolio/BookingPanel";
 import { WorkCardView } from "@/components/portfolio/WorkShowcase";
 import { cardsFor } from "@/data/workCards";
 import Spec from "./Spec";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The design kit: every shared component and style on one page, drawn by the
@@ -150,16 +150,16 @@ export default function DesignKitPage() {
       <Block n="04" title="Buttons" note="Two buttons, two sizes each. Gold for the main action, outline for the second one. Large beside heroes and section endings, small inside cards.">
         <div className="grid gap-10 sm:grid-cols-2">
           <Spec show="box">
-            <CtaButton href="/appointment">Book a free consultation</CtaButton>
+            <BookButton />
           </Spec>
           <Spec show="box">
-            <CtaButton href="/appointment" size="sm">Book a free consultation</CtaButton>
+            <BookButton />
           </Spec>
           <Spec show="box">
-            <SecondaryButton href="/portfolio">See the work</SecondaryButton>
+            <Button href="/portfolio" variant="light" data-cta="secondary">See the work</Button>
           </Spec>
           <Spec show="box">
-            <SecondaryButton href="/portfolio" size="sm">See the work</SecondaryButton>
+            <Button href="/portfolio" variant="light" data-cta="secondary">See the work</Button>
           </Spec>
         </div>
       </Block>

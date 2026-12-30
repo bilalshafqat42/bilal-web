@@ -1,6 +1,6 @@
 # Components
 
-Grouped by role. Import with the alias, e.g. `@/components/ui/CtaButton`.
+Grouped by role. Import with the alias, e.g. `@/components/ui/Button`.
 
 | Folder | What lives there |
 | --- | --- |

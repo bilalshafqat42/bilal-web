@@ -11,11 +11,11 @@ import {
   type NavItem,
 } from "@/data/navigation";
 import SocialLinks from "@/components/ui/SocialLinks";
-import CtaButton from "@/components/ui/CtaButton";
 import FooterWordmark from "@/components/layout/FooterWordmark";
 import FooterSection from "@/components/layout/FooterSection";
 import { SITE_NAME } from "@/lib/site";
 import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_HREF, SITE_PHONE_ALT, SITE_PHONE_ALT_HREF } from "@/lib/contact";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The site footer, rebuilt 2026-11-16 because Bilal said it looked like a mess.
@@ -113,9 +113,7 @@ export default function Footer() {
               <li className="text-muted">Second base in Pakistan, same working week</li>
             </ul>
 
-            <CtaButton href="/appointment" size="sm" className="mt-7">
-              Book a free consultation
-            </CtaButton>
+            <BookButton className="mt-7" />
           </div>
 
           {/* Link columns. Below `md` each folds into a row (`FooterSection`),

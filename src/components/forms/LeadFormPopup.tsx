@@ -150,7 +150,7 @@ export default function LeadFormPopup() {
         // action at once is the wrong ask, and on a phone the banner covered
         // this button outright (roadmap 213.35). It returns as soon as the
         // visitor answers, either way.
-        className="btn-primary fixed bottom-6 right-6 z-40 inline-flex max-md:hidden items-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold shadow-lg shadow-black/30 transition-shadow hover:shadow-xl floating-enquiry"
+        className="btn-primary fixed bottom-6 right-6 z-40 inline-flex max-md:hidden items-center gap-2 rounded-control px-5 py-3.5 text-sm font-display shadow-float floating-enquiry"
         aria-haspopup="dialog"
         // The visible label is hidden below 640px, which left the button with
         // no accessible name on phones (audit 2026-10-14).
@@ -193,7 +193,7 @@ export default function LeadFormPopup() {
                 <button
                   type="button"
                   onClick={closeAndReset}
-                  className="mt-6 btn-primary inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold"
+                  className="mt-6 btn-primary inline-flex items-center gap-2 rounded-control px-6 py-2.5 text-sm font-display"
                 >
                   Close
                 </button>
@@ -299,7 +299,7 @@ export default function LeadFormPopup() {
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="btn-primary mt-1 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold disabled:opacity-60"
+                    className="btn-primary mt-1 inline-flex items-center justify-center gap-2 rounded-control px-6 py-3 text-sm font-display disabled:opacity-60"
                   >
                     {status === "submitting" ? (
                       <>

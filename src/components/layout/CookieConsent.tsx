@@ -52,13 +52,15 @@ export default function CookieConsent() {
       {/* `relative` so the mobile close button below positions against this
           card rather than against the fixed wrapper, where it landed a few
           pixels off (roadmap 213.35). */}
-      <div className="glass-nav pointer-events-auto relative mx-auto flex max-w-4xl flex-col gap-4 r-card border border-border p-5 shadow-2xl shadow-black/40 sm:flex-row sm:items-center sm:gap-6 sm:p-6">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15">
+      <div className="glass-nav pointer-events-auto relative mx-auto flex max-w-4xl flex-col gap-3 r-card border border-border p-4 shadow-2xl shadow-black/40 sm:flex-row sm:items-center sm:gap-6 sm:p-6">
+        {/* Hidden on phones (2026-12-30): the icon took a row of its own there,
+            pushing the banner over the hero. */}
+        <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 sm:flex">
           <Cookie size={19} className="text-gold" />
         </span>
 
         <div className="flex-1">
-          <p id="consent-title" className="text-sm font-semibold text-ink">
+          <p id="consent-title" className="pr-8 text-sm font-semibold text-ink sm:pr-0">
             Cookies and campaign tracking
           </p>
           {/* Rewritten 2026-10-24 (audit batch 2). The old text said the data
@@ -82,13 +84,13 @@ export default function CookieConsent() {
         <div className="flex shrink-0 items-center gap-3">
           <button
             onClick={() => choose("denied")}
-            className="rounded-full border border-border px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-white/5"
+            className="rounded-control border border-border px-5 py-2.5 font-display text-sm text-ink transition-colors hover:bg-white/5"
           >
             Decline
           </button>
           <button
             onClick={() => choose("granted")}
-            className="btn-primary rounded-full px-5 py-2.5 text-sm font-semibold"
+            className="btn-primary rounded-control px-5 py-2.5 text-sm font-display"
           >
             Accept
           </button>
@@ -100,7 +102,7 @@ export default function CookieConsent() {
           type="button"
           onClick={() => choose("denied")}
           aria-label="Close and decline"
-          className="absolute right-1 top-1 inline-flex h-10 w-10 items-center justify-center rounded-full text-muted transition-colors hover:text-ink sm:hidden"
+          className="absolute right-1 top-1 inline-flex h-10 w-10 items-center justify-center rounded-control text-muted transition-colors hover:text-ink sm:hidden"
         >
           <X size={16} aria-hidden="true" />
         </button>

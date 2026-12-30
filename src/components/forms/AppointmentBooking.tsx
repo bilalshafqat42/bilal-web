@@ -170,7 +170,7 @@ export default function AppointmentBooking({
               <button
                 type="button"
                 onClick={() => setShowCal(true)}
-                className="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold"
+                className="btn-primary inline-flex w-full items-center justify-center gap-2 rounded-control px-6 py-3.5 text-sm font-display"
               >
                 Show available times
                 <ArrowRight size={16} />
@@ -212,7 +212,7 @@ export default function AppointmentBooking({
       </p>
       <Link
         href="/contact#enquiry"
-        className="btn-primary mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold"
+        className="btn-primary mt-4 inline-flex w-full items-center justify-center gap-2 rounded-control px-6 py-3.5 text-sm font-display"
       >
         Send me the details <ArrowRight size={16} />
       </Link>

@@ -514,13 +514,16 @@ main > .section-pad:not([class*="bg-"]) + .section-pad:not([class*="bg-"]) {
   box-shadow: 0 24px 60px -24px rgba(242, 201, 76, 0.25);
 }
 
+/* Form, cookie and popup buttons that are not `Button`. Flat yellow with ink
+   text since 2026-12-30, the same colours as `Button` variant="primary". */
 .btn-primary {
-  background: linear-gradient(92deg, #f2c94c, #f7a53b);
-  color: #14140f;
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-ink);
+  transition: background-color 150ms;
 }
 
 .btn-primary:hover {
-  box-shadow: 0 14px 40px -12px rgba(247, 165, 59, 0.55);
+  background-color: var(--color-brand-yellow-hover);
 }
 
 /* Blob glow */
@@ -1668,13 +1671,22 @@ html:has([aria-modal="true"]) .consent-banner {
 html {
   scroll-padding-top: 6rem;
 }
+/* From 1024px, `.site-container` content starts 2.5rem in (and is centred
+   at 90rem max). The bar sits 1.0625rem (17px: 1px border plus the 16px
+   `pl-4`) outside that line, so the logo starts exactly where the page
+   content does. Before 2026-12-30 the logo was 41px further in at 1440. */
+@media (min-width: 64rem) {
+  .navbar-bar {
+    inset-inline: 1.4375rem;
+  }
+}
 @media (min-width: 75rem) {
   .site-header {
     height: 5.5rem;
   }
   .navbar-bar {
     top: 1rem;
-    inset-inline: max(4rem, calc((100vw - 90rem) / 2 + 2.5rem));
+    inset-inline: max(1.4375rem, calc((100vw - 90rem) / 2 + 1.4375rem));
   }
   html {
     scroll-padding-top: 6.5rem;

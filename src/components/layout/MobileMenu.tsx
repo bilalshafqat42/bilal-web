@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { Menu, X } from "lucide-react";
 
 /**
  * The phone and tablet menu: the "Menu" / "Close" button and the panel under
@@ -66,8 +67,11 @@ export default function MobileMenu({ children }: { children: React.ReactNode }) 
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((o) => !o)}
-        className="inline-flex h-14 items-center rounded-control px-4 font-display text-lg text-brand-ink transition-colors hover:bg-brand-light-grey desk:hidden"
+        className="inline-flex h-14 items-center gap-2 rounded-control px-4 font-display text-lg text-brand-ink transition-colors hover:bg-brand-light-grey desk:hidden"
       >
+        {/* The three-line icon is what most people look for (2026-12-30). The
+            word stays as the button's name; the icon is decoration. */}
+        {open ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
         {open ? "Close" : "Menu"}
       </button>
       <div

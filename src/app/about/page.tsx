@@ -6,13 +6,13 @@ import { ArrowRight, CheckCircle2, Code2, Palette, Target } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import SocialLinks from "@/components/ui/SocialLinks";
 import { homeDisciplines, accentClasses, type Accent } from "@/data/pillars";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import PageOpener from "@/components/layout/PageOpener";
 import WhoIWorkWith from "@/components/sections/WhoIWorkWith";
 import { SITE_URL, breadcrumbNode, graph, ref, ID, jsonLdSafe } from "@/lib/schema";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { industriesWorkedIn } from "@/data/industries";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 export const metadata: Metadata = pageMetadata({
   // Led with "Freelance Marketer & Developer" until 2026-10-13. The site sells
@@ -145,8 +145,8 @@ export default function AboutPage() {
           actions={
             <div className="w-full">
               <div className="flex flex-wrap items-center gap-4">
-                <CtaButton href="/appointment">Book a free consultation</CtaButton>
-                <SecondaryButton href="/portfolio">View my work</SecondaryButton>
+                <BookButton />
+                <Button href="/portfolio" variant="light" data-cta="secondary">View my work</Button>
               </div>
               <SocialLinks className="mt-8" />
             </div>
@@ -408,7 +408,7 @@ export default function AboutPage() {
                     Tell me what you&apos;re trying to achieve and I&apos;ll come back
                     with next steps, not a generic proposal deck.
                   </p>
-                  <CtaButton href="/appointment" className="mt-9">Book a free consultation</CtaButton>
+                  <BookButton className="mt-9" />
                 </div>
               </div>
             </Reveal>

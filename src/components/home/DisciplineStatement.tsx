@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import RotatingDiscipline from "@/components/home/RotatingDiscipline";
-import CtaButton from "@/components/ui/CtaButton";
 import { yearsExperience } from "@/lib/site";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The breadth statement that opens the homepage, in tentwenty's shape.
@@ -111,9 +111,7 @@ export default function DisciplineStatement() {
                 2026-10-19). Same target as the header and hero CTAs. In the
                 flow from the server render, so it moves nothing (no CLS) and
                 adds no JavaScript. Desktop already has the header button. */}
-            <CtaButton href="/appointment" className="mt-6 lg:hidden">
-              Book a free consultation
-            </CtaButton>
+            <div className="lg:hidden"><BookButton className="mt-6" /></div>
 
             <hr className="mt-6 border-t border-black/10" />
 

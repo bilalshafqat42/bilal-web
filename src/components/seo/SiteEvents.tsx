@@ -7,7 +7,7 @@ import { track } from "@/lib/analytics";
  * Click tracking for the whole site from one listener (added 2026-11-19), so
  * no page or component has to remember to call `track` itself.
  *
- * - `cta_click`: any CtaButton or SecondaryButton (they carry `data-cta`), and
+ * - `cta_click`: any Button or BookButton that carries `data-cta`, and
  *   any other link to the booking, contact or health-check pages, with the
  *   button text, where it goes and the page it was on.
  * - `filter_select`: the /portfolio discipline filter and the /blog topic links.

@@ -1,7 +1,7 @@
 import Reveal from "@/components/ui/Reveal";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { bookingHref, consultLabel } from "@/data/consult";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * A booking panel inside a case study, worded for one service.
@@ -11,7 +11,7 @@ import { bookingHref, consultLabel } from "@/data/consult";
  * sub-pages. The button says which consultation it books ("Book a free website
  * consultation") and opens /appointment with that service pre-selected; the
  * second button goes to the service page itself. Type and buttons are the
- * site's own (`t-h3`, `CtaButton`, `SecondaryButton`), so it reads as part of
+ * site's own (`t-h3`, `BookButton`, `Button`), so it reads as part of
  * the page rather than as a banner.
  */
 export default function BookingPanel({
@@ -34,8 +34,8 @@ export default function BookingPanel({
               <p className="mt-3 text-base leading-relaxed text-muted">{body}</p>
             </div>
             <div className="flex shrink-0 flex-wrap items-center gap-4">
-              <CtaButton href={bookingHref(service)}>{consultLabel(service)}</CtaButton>
-              <SecondaryButton href={`/services/${service}`}>About this service</SecondaryButton>
+              <BookButton href={bookingHref(service)}>{consultLabel(service)}</BookButton>
+              <Button href={`/services/${service}`} variant="light" data-cta="secondary">About this service</Button>
             </div>
           </div>
         </Reveal>

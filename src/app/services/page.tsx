@@ -9,8 +9,8 @@ import ClientLogoRow from "@/components/portfolio/ClientLogoRow";
 import { megaMenuGroups, accentClasses, spellCount, menuGroups, subPagesOf } from "@/data/pillars";
 import { SITE_URL, breadcrumbNode, graph, ref, ID, jsonLdSafe } from "@/lib/schema";
 import Eyebrow from "@/components/ui/Eyebrow";
-import CtaButton from "@/components/ui/CtaButton";
 import { HEALTH_CHECK_PATH } from "@/data/healthCheck";
+import Button from "@/components/ui/Button";
 
 /** Read from the data, never typed as a word. See `spellCount` — the page said
  *  "eight" above nine cards for as long as the ninth category existed. */
@@ -206,9 +206,7 @@ export default function ServicesPage() {
                   outside with no logins. You get the top fixes by email.
                 </p>
               </div>
-              <CtaButton href={HEALTH_CHECK_PATH} size="sm" className="shrink-0 self-start md:self-auto">
-                Get the free check
-              </CtaButton>
+              <div className="shrink-0 self-start md:self-auto"><Button href={HEALTH_CHECK_PATH} data-cta="primary">Get the free check</Button></div>
             </div>
           </div>
         </section>

@@ -1,8 +1,8 @@
 import Link from "next/link";
-import CtaButton from "@/components/ui/CtaButton";
 import FaqSection from "@/components/ui/FaqSection";
 import Surface from "@/components/ui/Surface";
 import { homeFaqs as faqs } from "@/data/home";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The questions people ask before booking, answered on the page.
@@ -59,9 +59,7 @@ export default function HomeFaq() {
             Tell me the business and the number you want to move. You will get a
             recommended approach and a price range, whether or not you hire me.
           </p>
-          <CtaButton href="/appointment" className="mt-6">
-            Book a free consultation
-          </CtaButton>
+          <BookButton className="mt-6" />
         </Surface>
       }
       faqs={faqs.map((f) => ({ question: f.q, answer: f.a }))}

@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { homeDisciplines } from "@/data/pillars";
-import CtaButton from "@/components/ui/CtaButton";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The three disciplines, as a ledger of rows rather than a card deck.
@@ -110,7 +110,7 @@ export default function CapabilityLedger() {
         </ul>
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-6">
-          <CtaButton href="/appointment">Book a free consultation</CtaButton>
+          <BookButton />
           <Link
             href="/portfolio"
             className="tap-target inline-flex items-center gap-2 text-sm font-semibold text-gold transition-opacity hover:opacity-80"

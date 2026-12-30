@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { Check, Clock, Mail } from "lucide-react";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { SITE_PHONE, SITE_PHONE_HREF } from "@/lib/contact";
+import Button from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Thank you | Bilal Shafqat",
@@ -94,8 +93,8 @@ export default async function ThankYouPage({ searchParams }: PageProps) {
             </ul>
 
             <div className="mt-11 flex flex-wrap items-center justify-center gap-4">
-              <CtaButton href="/portfolio">See my work while you wait</CtaButton>
-              <SecondaryButton href="/faq">Read the FAQ</SecondaryButton>
+              <Button href="/portfolio" data-cta="primary">See my work while you wait</Button>
+              <Button href="/faq" variant="light" data-cta="secondary">Read the FAQ</Button>
             </div>
 
             <p className="mt-9 text-sm text-muted">

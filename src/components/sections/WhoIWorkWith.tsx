@@ -4,8 +4,8 @@ import { useState, useId } from "react";
 import { ChevronDown } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal, { RevealStagger, RevealItem } from "@/components/ui/Reveal";
-import CtaButton from "@/components/ui/CtaButton";
 import { audiences, type Audience } from "@/data/home";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * Who I work with.
@@ -97,7 +97,7 @@ export default function WhoIWorkWith() {
         <Reveal className="mt-14 text-center">
           <div>
             <p className="mx-auto max-w-xl text-muted">Let&apos;s discuss your goals and find the right engagement model.</p>
-            <CtaButton href="/appointment" className="mt-5">Book a free consultation</CtaButton>
+            <BookButton className="mt-5" />
           </div>
         </Reveal>
       </div>

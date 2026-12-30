@@ -136,7 +136,7 @@ export default function InlineLeadForm({ service }: { service: string }) {
           <WhatsAppLink
             context="inline-form-fallback"
             message={`Hi Bilal, I tried the enquiry form on your ${service} page.\n\n${message || "I'd like to talk about this."}${name ? `\n\n${name}` : ""}`}
-            className="btn-primary mt-4 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold"
+            className="btn-primary mt-4 inline-flex items-center gap-2 rounded-control px-5 py-2.5 text-sm font-display"
           >
             <MessageCircle size={15} /> Send on WhatsApp
           </WhatsAppLink>
@@ -146,7 +146,7 @@ export default function InlineLeadForm({ service }: { service: string }) {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold disabled:opacity-60 sm:col-span-2"
+        className="btn-primary inline-flex items-center justify-center gap-2 rounded-control px-6 py-3.5 text-sm font-display disabled:opacity-60 sm:col-span-2"
       >
         {status === "submitting" ? (
           <>

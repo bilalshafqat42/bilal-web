@@ -18,8 +18,6 @@ import { pageMetadata } from "@/lib/site";
 import PageOpener from "@/components/layout/PageOpener";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import FaqSection from "@/components/ui/FaqSection";
 import JsonLd from "@/components/seo/JsonLd";
 import HealthCheckForm from "@/components/forms/HealthCheckForm";
@@ -30,6 +28,7 @@ import {
   HEALTH_CHECK_POINTS,
   HEALTH_CHECK_SUMMARY,
 } from "@/data/healthCheck";
+import Button from "@/components/ui/Button";
 
 /* "Website audit" is in the title and description, "health check" everywhere
  * a visitor is asked to act. Roadmap hard rule: the site-wide CTA never says
@@ -120,8 +119,8 @@ export default function HealthCheckPage() {
           }
           actions={
             <>
-              <CtaButton href="#request">Request the free check</CtaButton>
-              <SecondaryButton href="#checks">See the ten checks</SecondaryButton>
+              <Button href="#request" data-cta="primary">Request the free check</Button>
+              <Button href="#checks" variant="light" data-cta="secondary">See the ten checks</Button>
             </>
           }
         />

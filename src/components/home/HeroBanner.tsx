@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import CtaButton from "@/components/ui/CtaButton";
 import PortraitReveal from "@/components/home/PortraitReveal";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { heroStats as STATS, heroRecent as RECENT } from "@/data/home";
 import { yearsExperience } from "@/lib/site";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * Homepage banner: headline, portrait, proof bar, recent work.
@@ -126,11 +126,11 @@ export default function HeroBanner() {
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-8 lg:mt-14">
-            <CtaButton href="/appointment">Book a free consultation</CtaButton>
+            <BookButton />
             {/* Bordered pill on mobile, plain underlined link at desktop, as
                 designed: at phone width two stacked pills read as a pair of
                 equal choices, which is the right hierarchy on a small screen. */}
-            <SecondaryButton href="/portfolio" className="sm:rounded-none sm:border-0 sm:px-0 sm:py-0 sm:underline sm:decoration-1 sm:underline-offset-[6px] sm:hover:bg-transparent sm:hover:opacity-80">See the work</SecondaryButton>
+            <Button href="/portfolio" variant="light" data-cta="secondary">See the work</Button>
           </div>
         </div>
 

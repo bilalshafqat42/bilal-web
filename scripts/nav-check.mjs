@@ -54,7 +54,20 @@ await decline();
 
 const bar = await page.eval(`(() => { const r = document.querySelector(".navbar-bar").getBoundingClientRect();
   return { top: r.top, left: r.left, right: innerWidth - r.right, height: r.height }; })()`);
-check("Desktop bar: 16px from top, 64px from sides, 72px tall", bar.top === 16 && bar.left === 64 && bar.right === 64 && bar.height === 72, JSON.stringify(bar));
+check("Desktop bar: 16px from top, even sides, 72px tall", bar.top === 16 && bar.left === bar.right && bar.height === 72, JSON.stringify(bar));
+
+// Since 2026-12-30 the logo starts exactly where the page content does (40px
+// in at 1440, the `.site-container` gutter). Checked at 1440, at 1920 where
+// the content is centred, and at 1024 below the desktop menu.
+for (const w of [1440, 1920, 1024]) {
+  if (w !== 1440) await page.open(`${BASE}/services/seo`, w);
+  const edges = await page.eval(`(() => {
+    const logo = document.querySelector(".navbar-bar a img, .navbar-bar a svg").getBoundingClientRect().left;
+    const h1 = document.querySelector("main h1").getBoundingClientRect().left;
+    return { logo: Math.round(logo), h1: Math.round(h1) }; })()`);
+  check(`${w}px: logo lines up with the page heading`, Math.abs(edges.logo - edges.h1) <= 1, JSON.stringify(edges));
+}
+await page.open(`${BASE}/services/seo`, 1440);
 
 check(
   "Services is current under /services/seo (aria-current=true)",

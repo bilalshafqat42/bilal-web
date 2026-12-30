@@ -1,12 +1,12 @@
-import { Check, ArrowRight } from "lucide-react";
+import { Check } from "lucide-react";
 import Reveal, { RevealStagger, RevealItem } from "@/components/ui/Reveal";
 import ClientLogoRow from "@/components/portfolio/ClientLogoRow";
-import CtaButton from "@/components/ui/CtaButton";
 import { caseStudyCount } from "@/data/caseStudyUrls";
 
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { resultStatsFor, resultMethod as METHOD } from "@/data/home";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The proof wall — the single proof section on the homepage.
@@ -132,12 +132,8 @@ export default function Results() {
               </p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-              <SecondaryButton href="/portfolio" className="group">View case studies
-                <ArrowRight
-                  size={15}
-                  className="shrink-0 transition-transform group-hover:translate-x-1"
-                /></SecondaryButton>
-              <CtaButton href="/appointment">Book a free consultation</CtaButton>
+              <Button href="/portfolio" variant="light" data-cta="secondary">View case studies</Button>
+              <BookButton />
             </div>
           </div>
         </Reveal>

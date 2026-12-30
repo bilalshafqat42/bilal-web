@@ -17,7 +17,7 @@ import type { MouseEventHandler, ReactNode } from "react";
  * `<a>` for anything else (`tel:`, `mailto:`, another site). Without `href`
  * it is a real `<button>`.
  *
- * Variants: `primary` yellow with ink text (booking only), `dark` ink with
+ * Variants: `primary` yellow with ink text (booking and enquiries), `dark` ink with
  * white text, `light` light grey with ink text. Sizes: `md` 56px tall, `lg`
  * 64px. Flat colours, no gradients, 12px corners.
  */
@@ -59,7 +59,7 @@ type AsButton = Common & {
 export type ButtonProps = AsLink | AsButton;
 
 const BASE =
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-control px-8 font-display text-lg " +
+  "inline-flex items-center justify-center gap-2 text-balance rounded-control px-8 py-3 text-center font-display text-lg " +
   "transition-colors duration-150 motion-reduce:transition-none " +
   "disabled:cursor-not-allowed disabled:opacity-60";
 
@@ -69,7 +69,10 @@ const VARIANT: Record<Variant, string> = {
   light: "bg-brand-light-grey text-brand-ink hover:bg-brand-line",
 };
 
-const SIZE: Record<Size, string> = { md: "h-14", lg: "h-16" };
+// Minimum heights, not fixed ones (2026-12-30): a long label such as "Book a
+// free mobile app development consultation" wraps to two lines on a phone
+// instead of running off the screen. One line is still exactly 56 or 64px.
+const SIZE: Record<Size, string> = { md: "min-h-14", lg: "min-h-16" };
 
 /** A route on this site goes through the client router; nothing else does. */
 const isRoute = (href: string) => href.startsWith("/") && !href.startsWith("//");
@@ -79,23 +82,35 @@ export default function Button(props: ButtonProps) {
   const cls = `${BASE} ${VARIANT[variant]} ${SIZE[size]} ${fullWidth ? "w-full" : ""} ${className}`.trim();
   const data = { "data-cta": props["data-cta"], "aria-label": props["aria-label"] };
 
+  // The `{" "}` after each button is deliberate (2026-12-30). Two buttons side
+  // by side are adjacent inline elements, so without it their words run
+  // together in the page text ("Book a free consultationSee the work") that
+  // search engines read. The old CtaButton's arrow icon happened to separate
+  // them. A trailing space after a button takes no room on screen: a flex
+  // parent ignores it and a line end collapses it.
   if (props.href !== undefined) {
     const { href, target, rel, onClick } = props;
     return isRoute(href) ? (
-      <Link href={href} className={cls} onClick={onClick} {...data}>
-        {children}
-      </Link>
+      <>
+        <Link href={href} className={cls} onClick={onClick} {...data}>
+          {children}
+        </Link>{" "}
+      </>
     ) : (
-      <a href={href} className={cls} target={target} rel={rel} onClick={onClick} {...data}>
-        {children}
-      </a>
+      <>
+        <a href={href} className={cls} target={target} rel={rel} onClick={onClick} {...data}>
+          {children}
+        </a>{" "}
+      </>
     );
   }
 
   const { type = "button", onClick, disabled } = props;
   return (
-    <button type={type} className={cls} onClick={onClick} disabled={disabled} {...data}>
-      {children}
-    </button>
+    <>
+      <button type={type} className={cls} onClick={onClick} disabled={disabled} {...data}>
+        {children}
+      </button>{" "}
+    </>
   );
 }

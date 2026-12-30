@@ -11,7 +11,7 @@ import Button, { type ButtonProps } from "@/components/ui/Button";
  *   <BookButton size="lg" fullWidth />
  *   <BookButton href="/contact">Talk to me first</BookButton>
  *
- * `data-cta` defaults to "primary", the value `CtaButton` has always sent, so
+ * `data-cta` defaults to "primary", the value the old `CtaButton` always sent, so
  * swapping one for the other leaves the GA4 reports unchanged.
  */
 type Props = {

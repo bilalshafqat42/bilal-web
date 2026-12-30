@@ -8,7 +8,6 @@ import { ServiceProof } from "@/components/portfolio/ProofLoop";
 import Reveal from "@/components/ui/Reveal";
 import FaqSection from "@/components/ui/FaqSection";
 import PageOpener from "@/components/layout/PageOpener";
-import SecondaryButton, { secondaryButtonClass } from "@/components/ui/SecondaryButton";
 import FurtherReading from "@/components/article/FurtherReading";
 import {
   megaMenuGroups,
@@ -23,13 +22,14 @@ import { serviceDepth } from "@/data/serviceDepth";
 import TrackView from "@/components/seo/TrackView";
 import InlineLeadForm from "@/components/forms/InlineLeadForm";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
-import CtaButton from "@/components/ui/CtaButton";
 import ClientLogoRow from "@/components/portfolio/ClientLogoRow";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, serviceNode, faqNode, breadcrumbNode } from "@/lib/schema";
 import { OG_IMAGES } from "@/lib/ogImage";
 import Eyebrow from "@/components/ui/Eyebrow";
 import LinkedText from "@/components/ui/LinkedText";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * One contextual link to the homepage from each marketing service page, added
@@ -162,8 +162,8 @@ export default async function ServiceCategoryPage({ params }: PageProps) {
           actions={
             <div className="w-full">
               <div className="flex flex-wrap items-center gap-4">
-                <CtaButton href={bookingHref(category.slug)}>{consultLabel(category.slug)}</CtaButton>
-                <SecondaryButton href="/portfolio">See related work</SecondaryButton>
+                <BookButton href={bookingHref(category.slug)}>{consultLabel(category.slug)}</BookButton>
+                <Button href="/portfolio" variant="light" data-cta="secondary">See related work</Button>
                 {/* The third option, and the one a first-time visitor usually
                     wants before either of the others. */}
                 <Link
@@ -375,10 +375,10 @@ export default async function ServiceCategoryPage({ params }: PageProps) {
 
               <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-border pt-5">
                 <span className="text-sm text-muted">Prefer another way?</span>
-                <SecondaryButton href={bookingHref(category.slug)} size="sm">Book a call <ArrowRight size={14} /></SecondaryButton>
+                <Button href={bookingHref(category.slug)} variant="light" data-cta="secondary">Book a call</Button>
                 <WhatsAppLink
                   context={`service-page:${category.slug}`}
-                  className={secondaryButtonClass("sm")}
+                  button
                 >
                   WhatsApp
                 </WhatsAppLink>

@@ -1,10 +1,10 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pillars } from "@/data/pillars";
-import CtaButton from "@/components/ui/CtaButton";
 import PageOpener from "@/components/layout/PageOpener";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import NotFoundEvent from "@/components/seo/NotFoundEvent";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 export const metadata: Metadata = {
   title: "Page not found | Bilal Shafqat",
@@ -44,12 +44,12 @@ export default function NotFound() {
           }
           actions={
             <>
-              <CtaButton href="/appointment">Start a conversation</CtaButton>
+              <BookButton>Start a conversation</BookButton>
               {/* The likeliest thing a visitor landing on a dead blog URL
                   actually wants, so it sits beside the commercial CTA rather
                   than in the footer. */}
-              <SecondaryButton href="/blog">Read the articles</SecondaryButton>
-              <SecondaryButton href="/portfolio">See recent work</SecondaryButton>
+              <Button href="/blog" variant="light" data-cta="secondary">Read the articles</Button>
+              <Button href="/portfolio" variant="light" data-cta="secondary">See recent work</Button>
             </>
           }
         />

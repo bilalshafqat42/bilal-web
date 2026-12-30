@@ -13,18 +13,18 @@ import Reveal from "@/components/ui/Reveal";
 import { CaptureFrame, GalleryGrid, FactStrip } from "@/components/portfolio/CaseStudyParts";
 import { getClient, routableClients, SHOW_DRAFTS } from "@/data/caseStudies";
 import { clientContentDate } from "@/data/contentDates";
-import CtaButton from "@/components/ui/CtaButton";
 import FaqSection from "@/components/ui/FaqSection";
 import DeviceFrame from "@/components/portfolio/DeviceFrame";
 import { jsonLdSafe } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import CaseStudyShowcase from "@/components/portfolio/CaseStudyShowcase";
 import LinkedText from "@/components/ui/LinkedText";
 import { bookingHref, consultLabel } from "@/data/consult";
 import BookingPanel from "@/components/portfolio/BookingPanel";
 import CaseStudyStory from "@/components/portfolio/CaseStudyStory";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 const SITE = SITE_URL;
 
@@ -622,10 +622,8 @@ export default async function ClientCaseStudy({ params }: Props) {
                     <span className="text-gradient">Let&apos;s talk.</span>
                   </h2>
                   <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-                    <CtaButton href={bookingHref(c.ctaService ?? "digital-marketing")}>
-                      {consultLabel(c.ctaService ?? "digital-marketing")}
-                    </CtaButton>
-                    <SecondaryButton href="/portfolio">See all work</SecondaryButton>
+                    <BookButton href={bookingHref(c.ctaService ?? "digital-marketing")}>{consultLabel(c.ctaService ?? "digital-marketing")}</BookButton>
+                    <Button href="/portfolio" variant="light" data-cta="secondary">See all work</Button>
                   </div>
                 </div>
               </div>

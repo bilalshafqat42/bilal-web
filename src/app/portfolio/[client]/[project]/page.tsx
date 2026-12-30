@@ -18,11 +18,11 @@ import CaseStudyStory from "@/components/portfolio/CaseStudyStory";
 import { CaptureFrame, GalleryGrid, FactStrip } from "@/components/portfolio/CaseStudyParts";
 import { getProject, routableClients, SHOW_DRAFTS } from "@/data/caseStudies";
 import { clientContentDate } from "@/data/contentDates";
-import CtaButton from "@/components/ui/CtaButton";
 import DeviceFrame from "@/components/portfolio/DeviceFrame";
 import { jsonLdSafe } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 const SITE = SITE_URL;
 
@@ -415,9 +415,7 @@ export default async function ProjectCaseStudy({ params }: Props) {
                   <h2 className="t-h2 mt-4 text-ink">
                     {p.ctaLead ?? `Need this for your ${p.kind ?? "launch"}?`} <span className="text-gradient">Let&apos;s talk.</span>
                   </h2>
-                  <CtaButton href={bookingHref(p.service ?? "digital-marketing")} className="mt-9">
-                    {consultLabel(p.service ?? "digital-marketing")}
-                  </CtaButton>
+                  <BookButton href={bookingHref(p.service ?? "digital-marketing")} className="mt-9">{consultLabel(p.service ?? "digital-marketing")}</BookButton>
                 </div>
               </div>
             </Reveal>

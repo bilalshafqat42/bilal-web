@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ChevronRight, ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import Image from "next/image";
 import ArticleBody from "@/components/article/ArticleBody";
 import ShareRow from "@/components/article/ShareRow";
@@ -9,7 +9,6 @@ import ArticleToc from "@/components/article/ArticleToc";
 import ArticleRail from "@/components/article/ArticleRail";
 import { tocOf } from "@/lib/headingIds";
 import PageOpener from "@/components/layout/PageOpener";
-import CtaButton from "@/components/ui/CtaButton";
 import Reveal from "@/components/ui/Reveal";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, articleNode, breadcrumbNode, faqNode } from "@/lib/schema";
@@ -28,8 +27,9 @@ import { topicHref } from "@/components/article/TopicChips";
 import { blogPosts } from "@/data/blogPosts";
 import { serviceForArticle } from "@/data/articleServices";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { HEALTH_CHECK_PATH } from "@/data/healthCheck";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The recovered articles, at the root of the domain.
@@ -292,9 +292,8 @@ export default async function ArticlePage({ params }: PageProps) {
                       entirely: the articles carry the impressions and nothing
                       pointed from them at a commercial page. */}
                   <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-                    <CtaButton href="/appointment">Book a free consultation</CtaButton>
-                    <SecondaryButton href={service.href}>See {service.label}
-                      <ChevronRight size={15} /></SecondaryButton>
+                    <BookButton />
+                    <Button href={service.href} variant="light" data-cta="secondary">See {service.label}</Button>
                   </div>
                   {/* A third, smaller step for a reader not ready to book: the
                       free health check still arrives as a lead. A line, not a

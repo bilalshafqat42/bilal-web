@@ -1,8 +1,7 @@
-import { ArrowRight } from "lucide-react";
-import CtaButton from "@/components/ui/CtaButton";
 import { processSteps } from "@/data/process";
 import Eyebrow from "@/components/ui/Eyebrow";
-import SecondaryButton from "@/components/ui/SecondaryButton";
+import Button from "@/components/ui/Button";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The four delivery stages, as a timeline.
@@ -52,8 +51,7 @@ export default function ProcessCompact() {
             </p>
           </div>
 
-          <SecondaryButton href="/process" className="group shrink-0 self-start lg:self-auto">See the full process
-            <ArrowRight size={15} className="shrink-0 transition-transform group-hover:translate-x-1" /></SecondaryButton>
+          <div className="shrink-0 self-start lg:self-auto"><Button href="/process" variant="light" data-cta="secondary">See the full process</Button></div>
         </div>
 
         <ol className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
@@ -132,7 +130,7 @@ export default function ProcessCompact() {
               did not agree to give.
             </p>
           </div>
-          <CtaButton href="/appointment">Book a free consultation</CtaButton>
+          <BookButton />
         </div>
       </div>
     </section>

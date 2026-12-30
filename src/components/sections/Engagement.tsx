@@ -1,9 +1,8 @@
 import { Info } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
-import CtaButton from "@/components/ui/CtaButton";
-import SecondaryButton from "@/components/ui/SecondaryButton";
 import { engagementModels as models, engagementRows as rows, type Model } from "@/data/home";
+import Button from "@/components/ui/Button";
 
 /**
  * The four engagement models, as one comparison table.
@@ -129,13 +128,9 @@ export default function Engagement({
                 {/* The kit's small buttons (design kit check, 2026-11-17); these were
     hand-made at 44 and 46px. */}
 {m.featured ? (
-  <CtaButton href={m.cta.href} size="sm" className="mt-6 w-full justify-between">
-    {m.cta.label}
-  </CtaButton>
+  <Button href={m.cta.href} data-cta="primary" fullWidth className="mt-6">{m.cta.label}</Button>
 ) : (
-  <SecondaryButton href={m.cta.href} size="sm" className="mt-6 w-full">
-    {m.cta.label}
-  </SecondaryButton>
+  <Button href={m.cta.href} variant="light" data-cta="secondary" fullWidth className="mt-6">{m.cta.label}</Button>
 )}
               </li>
             ))}
@@ -227,13 +222,9 @@ export default function Engagement({
                       {/* The kit's small buttons (design kit check, 2026-11-17); these were
     hand-made at 44 and 46px. */}
 {m.featured ? (
-  <CtaButton href={m.cta.href} size="sm" className="w-full justify-between">
-    {m.cta.label}
-  </CtaButton>
+  <Button href={m.cta.href} data-cta="primary" fullWidth>{m.cta.label}</Button>
 ) : (
-  <SecondaryButton href={m.cta.href} size="sm" className="w-full">
-    {m.cta.label}
-  </SecondaryButton>
+  <Button href={m.cta.href} variant="light" data-cta="secondary" fullWidth>{m.cta.label}</Button>
 )}
                     </td>
                   ))}

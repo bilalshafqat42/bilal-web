@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import PageOpener from "@/components/layout/PageOpener";
 
 import Reveal from "@/components/ui/Reveal";
-import CtaButton from "@/components/ui/CtaButton";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, breadcrumbNode, ID, ref } from "@/lib/schema";
 import { OG_IMAGES } from "@/lib/ogImage";
@@ -12,6 +11,7 @@ import { blogPosts, listPostOf } from "@/data/blogPosts";
 import { blogPageSlice, totalBlogPages } from "@/lib/blogPagination";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { yearsExperience, BLOG_TITLE, BLOG_DESCRIPTION } from "@/lib/site";
+import BookButton from "@/components/ui/BookButton";
 
 export const metadata: Metadata = {
   title: BLOG_TITLE,
@@ -142,7 +142,7 @@ export default function BlogIndexPage() {
                   <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted">
                     {yearsExperience()} years across marketing, design and development, as one point of contact.
                   </p>
-                  <CtaButton href="/appointment" className="mt-9">Book a free consultation</CtaButton>
+                  <BookButton className="mt-9" />
                 </div>
               </div>
             </Reveal>

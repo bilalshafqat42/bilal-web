@@ -4,10 +4,10 @@ import Reveal from "@/components/ui/Reveal";
 import FaqSection from "@/components/ui/FaqSection";
 import PageOpener from "@/components/layout/PageOpener";
 import { faqGroups, allFaqs } from "@/data/faqs";
-import CtaButton from "@/components/ui/CtaButton";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, faqNode, breadcrumbNode } from "@/lib/schema";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 
 export const metadata: Metadata = pageMetadata({
@@ -99,7 +99,7 @@ export default function FaqPage() {
                     A first conversation costs nothing and often ends with me
                     telling you a smaller piece of work would do the job.
                   </p>
-                  <CtaButton href="/appointment" className="mt-9">Book a free consultation</CtaButton>
+                  <BookButton className="mt-9" />
                 </div>
               </div>
             </Reveal>

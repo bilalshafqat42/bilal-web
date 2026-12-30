@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { trackWhatsApp } from "@/lib/analytics";
 import { SITE_PHONE_HREF } from "@/lib/contact";
+import Button from "@/components/ui/Button";
 
 /**
  * Every outbound WhatsApp link on the site.
@@ -39,6 +40,10 @@ type Props = {
    *  always appended. */
   message?: string;
   className?: string;
+  /** Show it as the shared light grey `Button` (2026-12-30). `className` is
+   *  then outside spacing only, as for any Button. No `data-cta`, so a press
+   *  still sends `whatsapp_click` alone, as the old outlined copy did. */
+  button?: boolean;
   children: React.ReactNode;
   "aria-label"?: string;
 };
@@ -47,6 +52,7 @@ export default function WhatsAppLink({
   context,
   message,
   className,
+  button,
   children,
   "aria-label": ariaLabel,
 }: Props) {
@@ -57,6 +63,22 @@ export default function WhatsAppLink({
   const pathname = usePathname() || "/";
   const text = `${message || "Hi Bilal, I found you on bilalshafqat.com."} (Page: ${pathname})`;
   const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+  if (button) {
+    return (
+      <Button
+        href={href}
+        variant="light"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={ariaLabel}
+        onClick={() => trackWhatsApp(context)}
+        className={className}
+      >
+        {children}
+      </Button>
+    );
+  }
 
   return (
     <a

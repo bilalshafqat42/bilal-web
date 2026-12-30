@@ -4,12 +4,12 @@ import { pageMetadata } from "@/lib/site";
 import PageOpener from "@/components/layout/PageOpener";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
-import CtaButton from "@/components/ui/CtaButton";
 import FaqSection from "@/components/ui/FaqSection";
 import Contact from "@/components/sections/Contact";
 import { clients } from "@/data/caseStudies";
 import { SITE_URL, breadcrumbNode, faqNode, graph, ref, ID, jsonLdSafe } from "@/lib/schema";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 /**
  * The off-plan property vertical page.
@@ -200,7 +200,7 @@ export default function RealEstateMarketingPage() {
           }
           actions={
             <>
-              <CtaButton href="/appointment">Book a free consultation</CtaButton>
+              <BookButton />
               <Link
                 href="/portfolio/leos-developments"
                 className="tap-target inline-flex items-center gap-1.5 text-sm font-semibold text-gold transition-opacity hover:opacity-80"

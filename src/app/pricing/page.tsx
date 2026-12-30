@@ -4,12 +4,12 @@ import PageOpener from "@/components/layout/PageOpener";
 import { Minus, Plus } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import FaqSection from "@/components/ui/FaqSection";
-import CtaButton from "@/components/ui/CtaButton";
 import Engagement from "@/components/sections/Engagement";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, faqNode, breadcrumbNode } from "@/lib/schema";
 import { OG_IMAGES } from "@/lib/ogImage";
 import Eyebrow from "@/components/ui/Eyebrow";
+import BookButton from "@/components/ui/BookButton";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Pricing in Dubai: How I Quote",
@@ -275,7 +275,7 @@ export default function PricingPage() {
                     Usually within a business day. No pitch deck, no discovery
                     process you have to sit through first.
                   </p>
-                  <CtaButton href="/appointment" className="mt-9">Get a quote</CtaButton>
+                  <BookButton className="mt-9">Get a quote</BookButton>
                 </div>
               </div>
             </Reveal>
