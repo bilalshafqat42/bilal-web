@@ -1,0 +1,222 @@
+{
+  "/portfolio/4direction/4direction-website.avif": {
+    "square": {
+      "src": "/portfolio/4direction/4direction-website-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/4direction/4direction-website-top.avif",
+      "width": 1440,
+      "height": 1728
+    }
+  },
+  "/portfolio/aks-chemicals/aks-chemicals-mobile.avif": {
+    "square": {
+      "src": "/portfolio/aks-chemicals/aks-chemicals-mobile-square.avif",
+      "size": 776
+    },
+    "top": {
+      "src": "/portfolio/aks-chemicals/aks-chemicals-mobile-top.avif",
+      "width": 776,
+      "height": 931
+    }
+  },
+  "/portfolio/aks-chemicals/aks-chemicals-website.avif": {
+    "square": {
+      "src": "/portfolio/aks-chemicals/aks-chemicals-website-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/aks-chemicals/aks-chemicals-website-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/homemaid/homemaid-mobile.avif": {
+    "square": {
+      "src": "/portfolio/homemaid/homemaid-mobile-square.avif",
+      "size": 558
+    },
+    "top": {
+      "src": "/portfolio/homemaid/homemaid-mobile-top.avif",
+      "width": 558,
+      "height": 670
+    }
+  },
+  "/portfolio/homemaid/homemaid-website.avif": {
+    "square": {
+      "src": "/portfolio/homemaid/homemaid-website-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/homemaid/homemaid-website-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/homemaid/screens/ar-mobile.avif": {
+    "square": {
+      "src": "/portfolio/homemaid/screens/ar-mobile-square.avif",
+      "size": 780
+    },
+    "top": {
+      "src": "/portfolio/homemaid/screens/ar-mobile-top.avif",
+      "width": 780,
+      "height": 936
+    }
+  },
+  "/portfolio/homemaid/screens/book-mobile.avif": {
+    "square": {
+      "src": "/portfolio/homemaid/screens/book-mobile-square.avif",
+      "size": 780
+    },
+    "top": {
+      "src": "/portfolio/homemaid/screens/book-mobile-top.avif",
+      "width": 780,
+      "height": 936
+    }
+  },
+  "/portfolio/homemaid/screens/painting-mobile.avif": {
+    "square": {
+      "src": "/portfolio/homemaid/screens/painting-mobile-square.avif",
+      "size": 780
+    },
+    "top": {
+      "src": "/portfolio/homemaid/screens/painting-mobile-top.avif",
+      "width": 780,
+      "height": 936
+    }
+  },
+  "/portfolio/leos/cavendish/landing-page/cavendish-web.avif": {
+    "square": {
+      "src": "/portfolio/leos/cavendish/landing-page/cavendish-web-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/leos/cavendish/landing-page/cavendish-web-top.avif",
+      "width": 1041,
+      "height": 1249
+    }
+  },
+  "/portfolio/leos/cavendish/mobile-app/cavendish-mobile-app.avif": {
+    "square": {
+      "src": "/portfolio/leos/cavendish/mobile-app/cavendish-mobile-app-square.avif",
+      "size": 367
+    },
+    "top": {
+      "src": "/portfolio/leos/cavendish/mobile-app/cavendish-mobile-app-top.avif",
+      "width": 367,
+      "height": 440
+    }
+  },
+  "/portfolio/leos/hadley-heights/landing-page/hadley-heights-landing-page.avif": {
+    "square": {
+      "src": "/portfolio/leos/hadley-heights/landing-page/hadley-heights-landing-page-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/leos/hadley-heights/landing-page/hadley-heights-landing-page-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/leos/landing-page/leos-landing-page.avif": {
+    "square": {
+      "src": "/portfolio/leos/landing-page/leos-landing-page-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/leos/landing-page/leos-landing-page-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-landing-page.avif": {
+    "square": {
+      "src": "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-landing-page-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-landing-page-top.avif",
+      "width": 1041,
+      "height": 1249
+    }
+  },
+  "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-mobile.avif": {
+    "square": {
+      "src": "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-mobile-square.avif",
+      "size": 366
+    },
+    "top": {
+      "src": "/portfolio/leos/weybridge-gardens-2/landing-page/weybridge-mobile-top.avif",
+      "width": 366,
+      "height": 439
+    }
+  },
+  "/portfolio/leos/weybridge-gardens/landing-page/weybridge-gardens-landing-page.avif": {
+    "square": {
+      "src": "/portfolio/leos/weybridge-gardens/landing-page/weybridge-gardens-landing-page-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/leos/weybridge-gardens/landing-page/weybridge-gardens-landing-page-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/nextgen-hr/nextgen-hr-website-mobile.avif": {
+    "square": {
+      "src": "/portfolio/nextgen-hr/nextgen-hr-website-mobile-square.avif",
+      "size": 450
+    },
+    "top": {
+      "src": "/portfolio/nextgen-hr/nextgen-hr-website-mobile-top.avif",
+      "width": 450,
+      "height": 540
+    }
+  },
+  "/portfolio/nextgen-hr/nextgen-hr-website.avif": {
+    "square": {
+      "src": "/portfolio/nextgen-hr/nextgen-hr-website-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/nextgen-hr/nextgen-hr-website-top.avif",
+      "width": 1440,
+      "height": 1728
+    }
+  },
+  "/portfolio/texdale/texdale-website-mobile.avif": {
+    "square": {
+      "src": "/portfolio/texdale/texdale-website-mobile-square.avif",
+      "size": 600
+    },
+    "top": {
+      "src": "/portfolio/texdale/texdale-website-mobile-top.avif",
+      "width": 600,
+      "height": 720
+    }
+  },
+  "/portfolio/texdale/texdale-website.avif": {
+    "square": {
+      "src": "/portfolio/texdale/texdale-website-square.avif",
+      "size": 800
+    },
+    "top": {
+      "src": "/portfolio/texdale/texdale-website-top.avif",
+      "width": 1600,
+      "height": 1920
+    }
+  },
+  "/portfolio/the-scene-popup/whatsapp-message.avif": {
+    "square": {
+      "src": "/portfolio/the-scene-popup/whatsapp-message-square.avif",
+      "size": 608
+    },
+    "top": {
+      "src": "/portfolio/the-scene-popup/whatsapp-message-top.avif",
+      "width": 608,
+      "height": 730
+    }
+  }
+}

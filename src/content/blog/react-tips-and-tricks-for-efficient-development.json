@@ -305,7 +305,7 @@
     },
     {
       "t": "p",
-      "v": "React Fragments help reduce unnecessary DOM nodes, making your page load faster and your component structure cleaner."
+      "v": "React Fragments help reduce unnecessary DOM nodes, making your page load faster and your [[component structure|/structuring-your-react-app-like-a-pro]] cleaner."
     },
     {
       "t": "h3",

@@ -370,7 +370,7 @@
     },
     {
       "t": "p",
-      "v": "These are the building blocks of modern JavaScript, especially in libraries like React, Vue, and Node.js. Mastering these makes you a faster developer and your code more readable."
+      "v": "These are the building blocks of modern JavaScript, especially in libraries like React, Vue, and [[Node.js|/learn-node-js-from-scratch]]. Mastering these makes you a faster developer and your code more readable."
     }
   ],
   "metaTitle": "Top 10 JavaScript Array Methods You Should Know"

@@ -13,6 +13,7 @@
     "warm": "node scripts/warm-images.mjs",
     "image-variants": "node scripts/image-variants.mjs",
     "image-check": "node scripts/image-variants-check.mjs",
+    "capture-crops": "node scripts/capture-crops.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "search-check": "tsx scripts/search-check.mjs",
     "related-check": "tsx scripts/related-check.mjs",

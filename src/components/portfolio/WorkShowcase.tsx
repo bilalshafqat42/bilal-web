@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { captureCrops } from "@/lib/captureCrops";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Reveal from "@/components/ui/Reveal";
 import type { WorkCard, WorkImage } from "@/data/workCards";
@@ -87,7 +88,11 @@ export function WorkCardView({
    *  `tall` is the 5:6 frame from the 2026-11-12 redesign. */
   frame?: "tall" | "landscape";
 }) {
-  const img = (kind === "wide" ? card.wide : frame === "tall" ? card.portrait : undefined) ?? card.image;
+  const chosen = (kind === "wide" ? card.wide : frame === "tall" ? card.portrait : undefined) ?? card.image;
+  // A full-page capture shown from the top: use the cut of its top
+  // (scripts/capture-crops.mjs), not a strip of the whole page.
+  const top = chosen.focus === "top" ? captureCrops[chosen.src]?.top : undefined;
+  const img = top ? { ...chosen, ...top } : chosen;
   return (
     <Link href={card.href} className="group block">
       <div

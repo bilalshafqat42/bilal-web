@@ -13,6 +13,7 @@ import {
 } from "@/data/disciplines";
 import type { Item } from "@/lib/portfolioItems";
 import Eyebrow from "@/components/ui/Eyebrow";
+import { captureCrops } from "@/lib/captureCrops";
 
 /**
  * The proof loop, as two blocks.
@@ -87,17 +88,22 @@ function ProofThumbs({ items, side }: { items: Item[]; side: boolean }) {
   }
   return (
     <span className="grid grid-cols-3 gap-2">
-      {items.slice(0, 3).map((it) => (
-        <Image
-          key={it.key}
-          src={it.src}
-          alt=""
-          width={it.width}
-          height={it.height}
-          sizes={side ? "(min-width: 1280px) 150px, (min-width: 640px) 12vw, 29vw" : "(min-width: 640px) 15vw, 29vw"}
-          className="aspect-square h-auto w-full r-chip object-cover"
-        />
-      ))}
+      {items.slice(0, 3).map((it) => {
+        // A full-page capture is shown as its centre square: use the square
+        // cut of it (scripts/capture-crops.mjs), not a strip of the whole page.
+        const sq = captureCrops[it.src]?.square;
+        return (
+          <Image
+            key={it.key}
+            src={sq?.src ?? it.src}
+            alt=""
+            width={sq?.size ?? it.width}
+            height={sq?.size ?? it.height}
+            sizes={side ? "(min-width: 1280px) 150px, (min-width: 640px) 12vw, 29vw" : "(min-width: 640px) 15vw, 29vw"}
+            className="aspect-square h-auto w-full r-chip object-cover"
+          />
+        );
+      })}
     </span>
   );
 }

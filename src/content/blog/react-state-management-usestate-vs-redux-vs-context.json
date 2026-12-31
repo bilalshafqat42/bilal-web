@@ -155,7 +155,7 @@
     },
     {
       "t": "p",
-      "v": "Redux is an external state management library used for complex React apps with multiple shared states and advanced logic."
+      "v": "Redux is an external state management library used for [[complex React apps|/structuring-your-react-app-like-a-pro]] with multiple shared states and advanced logic."
     },
     {
       "t": "h3",
@@ -348,7 +348,7 @@
     },
     {
       "t": "p",
-      "v": "Redux Toolkit is fully typed, so it works well with TypeScript, and it is still Redux: the same store, actions and DevTools, with less code."
+      "v": "Redux Toolkit is fully typed, so it works well with [[TypeScript|/how-javascript-developers-can-learn-typescript]], and it is still Redux: the same store, actions and DevTools, with less code."
     },
     {
       "t": "h2",
